@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://www.marieleapouliquen.com/sitemap.xml
 Sitemap: https://www.marieleapouliquen.com/arty/sitemap.xml
+Sitemap: https://www.marieleapouliquen.com/wiki-cap-nature/sitemap.xml
