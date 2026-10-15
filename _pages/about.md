@@ -43,7 +43,7 @@ body_class: page-accordion
 
 <div class="job-entry">
   <p class="job-period"><em>2024 — auj.</em></p>
-  <h4>Doctorante en Sciences de l'Environnement · École Doctorale Espaces, Sociétés, Civilisations</h4>
+  <h4>Doctorante en Sciences de l'Environnement · CNRS · Université de Rennes</h4>
 </div>
 
 <div class="job-entry">
