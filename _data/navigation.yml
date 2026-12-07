@@ -16,6 +16,10 @@
 - title: Recherche
   url: /recherche/
 
-- title: Wiki Cap Nature
+- title: 2022-23 Géosons
+  url: https://marieleapouliquen.github.io/geosons/
+  external: true
+
+- title: 2024-27 Cap Nature
   url: https://marieleapouliquen.github.io/wiki-cap-nature/
   external: true
