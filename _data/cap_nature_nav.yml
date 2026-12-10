@@ -1,9 +1,7 @@
 # Sous-menu des pages Cap Nature (/cap-nature/)
 - title: Présentation
   url: /cap-nature/
-- title: Atelier "Ecoacoustique"
-  url: /cap-nature/atelier-oiseaux/
-- title: Atelier "Caméras Thermiques"
-  url: /cap-nature/atelier-thermique/
+- title: Les Ateliers
+  url: /cap-nature/ateliers/
 - title: Partenaires
   url: /cap-nature/partenaires/

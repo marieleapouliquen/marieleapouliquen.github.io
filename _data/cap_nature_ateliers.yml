@@ -1,0 +1,37 @@
+# Les deux ateliers Cap Nature (page /cap-nature/ateliers/). Contenu détaillé : _includes/cap-nature/atelier-<id>.html
+- id: bioacoustique
+  nom: "Atelier Bioacoustique"
+  titre: "À l'écoute des oiseaux et du paysage sonore"
+  lead: "Notre atelier d'écoacoustique participative invite les participant·es à mener une enquête sensible et instrumentée sur le paysage sonore et les oiseaux présents dans l'environnement."
+  image: "/assets/cap-nature/img/atelier-kerinou.jpg"
+  alt: "Élèves à l'écoute des oiseaux avec une parabole et un smartphone"
+  toc:
+    - id: bio-definition
+      label: "Qu'est-ce qu'un paysage sonore ?"
+    - id: bio-outils
+      label: "Les outils de terrain"
+    - id: bio-preparation
+      label: "Avant l'atelier"
+    - id: bio-ressources
+      label: "Pour aller plus loin"
+- id: microclimat
+  nom: "Atelier Microclimat"
+  titre: "Rendre la chaleur visible : explorer les microclimats à la caméra thermique"
+  lead: "Cet atelier de thermographie infrarouge invite les participant·es à observer, avec une caméra thermique connectée au smartphone, les échanges de chaleur invisibles entre bâtiments, végétation, eau et corps vivants — et à percevoir leur environnement proche comme un système thermique en interaction."
+  image: "/assets/cap-nature/img/thermique/arbres-immeubles-thermique.jpg"
+  alt: "Image thermique d'arbres et d'immeubles"
+  toc:
+    - id: micro-enjeu
+      label: "Pourquoi s'intéresser à la chaleur ?"
+    - id: micro-objectifs
+      label: "Objectifs pédagogiques"
+    - id: micro-outils
+      label: "Voir la chaleur : la caméra thermique"
+    - id: micro-preparation
+      label: "Avant l'atelier"
+    - id: micro-deroulement
+      label: "Déroulement de l'atelier"
+    - id: micro-physique
+      label: "Concepts de physique (pour aller + loin)"
+    - id: micro-ressources
+      label: "Ressources"

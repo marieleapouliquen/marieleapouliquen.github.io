@@ -1,29 +1,4 @@
----
-lang: fr
-permalink: /cap-nature/atelier-thermique/
-full_width: true
-layout: cap-nature-page
-title: "Rendre la chaleur visible : explorer les microclimats à la caméra thermique"
-description: "Atelier de thermographie infrarouge : observer les microclimats urbains avec une caméra thermique"
-lead: "Cet atelier de thermographie infrarouge invite les participant·es à observer, avec une caméra thermique connectée au smartphone, les échanges de chaleur invisibles entre bâtiments, végétation, eau et corps vivants — et à percevoir leur environnement proche comme un système thermique en interaction."
-toc:
-  - id: enjeu
-    label: "Pourquoi s'intéresser à la chaleur ?"
-  - id: objectifs
-    label: "Objectifs pédagogiques"
-  - id: outils
-    label: "Voir la chaleur : la caméra thermique"
-  - id: preparation
-    label: "Avant l'atelier"
-  - id: deroulement
-    label: "Déroulement de l'atelier"
-  - id: physique
-    label: "Concepts de physique (pour aller + loin)"
-  - id: ressources
-    label: "Ressources"
----
-
-<section id="enjeu" class="page-section">
+<section id="micro-enjeu" class="page-section">
   <h2>Pourquoi s'intéresser à la chaleur ?</h2>
 
   <figure class="reflexion-gallery" style="margin-top: 1.5rem;">
@@ -101,7 +76,7 @@ toc:
 </section>
 
 
-<section id="objectifs" class="page-section">
+<section id="micro-objectifs" class="page-section">
   <h2>Les objectifs pédagogiques de l'atelier</h2>
   <p>Cet atelier articule deux familles d'objectifs, à la croisée des sciences humaines et de la physique.</p>
 
@@ -122,7 +97,7 @@ toc:
 </section>
 
 
-<section id="outils" class="page-section">
+<section id="micro-outils" class="page-section">
   <h3>La caméra thermique FLIR One</h3>
   <p>Pour cet atelier, nous utilisons des caméras infrarouges portables <a href="https://www.flir.fr/products/flir-one-pro/" target="_blank" rel="noopener">FLIR One</a> qui se branchent directement sur le smartphone (selon les modèles, par port USB-C ou Lightning). Compactes, peu coûteuses et simples d'usage, elles permettent de concentrer l'attention sur l'observation plutôt que sur le réglage de l'instrument.</p>
   <p>Le modèle utilisé combine un capteur thermique et une caméra visible : la technologie <strong>MSX</strong> superpose les contours de l'image visible sur l'image thermique, ce qui rend les motifs de chaleur plus faciles à situer. Caractéristiques de notre matériel : résolution thermique 80 × 60 pixels, sensibilité d'environ 0,1 °C, précision nominale ±3 °C, émissivité réglée sur 0,95 (valeur adaptée à la plupart des surfaces naturelles et mates).</p>
@@ -146,7 +121,7 @@ toc:
 </section>
 
 
-<section id="preparation" class="page-section">
+<section id="micro-preparation" class="page-section">
   <h2>Avant l'atelier</h2>
   <ul>
     <li>Choisissez un site présentant des surfaces thermiquement variées : bâtiments, sols minéraux, végétation, et si possible un plan d'eau. Une cour, un campus ou un parc bordé de bâti conviennent bien.</li>
@@ -172,7 +147,7 @@ toc:
 </section>
 
 
-<section id="deroulement" class="page-section">
+<section id="micro-deroulement" class="page-section">
   <h2>Déroulement de l'atelier</h2>
 
   <h3>1. Introduction en salle (30 min environ)</h3>
@@ -273,10 +248,10 @@ toc:
 </section>
 
 
-<section id="physique" class="page-section">
+<section id="micro-physique" class="page-section">
   <h2>Concepts de physique (pour aller + loin)</h2>
 
-    <details id="concepts" class="disclosure">
+    <details id="micro-concepts" class="disclosure">
     <summary>
       <span class="disclosure-title">Les concepts-clés</span>
       <span class="disclosure-hint">(Cliquez pour déplier)</span>
@@ -319,7 +294,7 @@ toc:
     </div>
   </details>
 
-  <details id="emissivite" class="disclosure">
+  <details id="micro-emissivite" class="disclosure">
     <summary>
       <span class="disclosure-title">Comprendre la mesure : flux thermique, émissivité et température</span>
       <span class="disclosure-hint">(Cliquez pour déplier)</span>
@@ -336,28 +311,28 @@ toc:
 
           <div class="tb-row tb-row-main">
             <label for="tb-flux-in">Flux infrarouge mesuré</label>
-            <input id="tb-flux-in" type="range" min="200" max="1050" step="5" value="420" />
-            <output id="tb-flux-out">420 W/m²</output>
+            <input id="micro-tb-flux-in" type="range" min="200" max="1050" step="5" value="420" />
+            <output id="micro-tb-flux-out">420 W/m²</output>
           </div>
 
           <div class="tb-row tb-row-main">
             <label for="tb-emis-set">Émissivité réglée sur la caméra</label>
-            <input id="tb-emis-set" type="range" min="0.05" max="1" step="0.01" value="0.95" />
-            <output id="tb-emis-set-out">0,95</output>
+            <input id="micro-tb-emis-set" type="range" min="0.05" max="1" step="0.01" value="0.95" />
+            <output id="micro-tb-emis-set-out">0,95</output>
           </div>
 
-          <div class="tb-match" id="tb-match">Réglage adapté à : surfaces mates courantes</div>
+          <div class="tb-match" id="micro-tb-match">Réglage adapté à : surfaces mates courantes</div>
 
           <div class="tb-chain">
             <div class="tb-box">
               <div class="tb-box-label">Flux mesuré</div>
-              <div class="tb-box-value" id="tb-flux-disp">—</div>
+              <div class="tb-box-value" id="micro-tb-flux-disp">—</div>
               <div class="tb-box-formula">ce que capte la caméra</div>
             </div>
             <span class="tb-arrow">→</span>
-            <div class="tb-box" id="tb-result-box">
+            <div class="tb-box" id="micro-tb-result-box">
               <div class="tb-box-label">Température de brillance</div>
-              <div class="tb-box-value" id="tb-bril">—</div>
+              <div class="tb-box-value" id="micro-tb-bril">—</div>
               <div class="tb-box-formula">selon l’émissivité réglée</div>
             </div>
           </div>
@@ -393,7 +368,7 @@ toc:
 
 
 
-<section id="ressources" class="page-section">
+<section id="micro-ressources" class="page-section">
   <h2>Quelques ressources</h2>
 
   <h3>Sur la thermographie en éducation</h3>

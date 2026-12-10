@@ -593,3 +593,29 @@
 /* Blocs ouverts (anciens dépliants) */
 .cn .cn-block { margin: 2.2rem 0 0 0; }
 .cn .cn-block > h3 { margin-top: 0; }
+
+/* ---------- Page « Les Ateliers » : deux volets, l'un s'étend au clic ---------- */
+.cn .ateliers { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--color-border); }
+.cn .ateliers.is-open { grid-template-columns: 1fr; border-bottom: none; }
+.cn .ateliers.is-open .atelier:not(.is-open) { display: none; }
+.cn .atelier-full { display: none; }
+.cn .ateliers.is-open .atelier.is-open .atelier-teaser { display: none; }
+.cn .ateliers.is-open .atelier.is-open .atelier-full { display: block; }
+.cn .atelier + .atelier .atelier-teaser { border-left: 1px solid var(--color-border); }
+.cn .atelier-teaser { display: flex; flex-direction: column; height: 100%; color: var(--color-text); text-decoration: none; background: var(--color-bg); transition: background 0.2s ease; }
+.cn .atelier-teaser:hover { background: var(--mint); color: var(--color-text); }
+.cn .atelier-teaser-img { display: block; aspect-ratio: 16 / 10; background-size: cover; background-position: center; }
+.cn .atelier-teaser-body { display: flex; flex-direction: column; gap: 0.7rem; padding: 2rem 2.5rem 2.5rem 2.5rem; flex: 1; }
+.cn .atelier-eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); margin: 0; }
+.cn .atelier-teaser-title { font-family: var(--font-serif); font-size: 1.7rem; line-height: 1.2; color: var(--teal-dark); }
+.cn .atelier-teaser-lead { color: var(--color-muted); line-height: 1.55; }
+.cn .atelier-teaser .btn { margin-top: auto; align-self: flex-start; }
+.cn .atelier-teaser:hover .btn { text-decoration: underline; }
+.cn .atelier-back { margin: 0 0 1.2rem 0; font-size: 0.9rem; }
+.cn .atelier-back a { text-decoration: none; }
+.cn .atelier-full .content > .atelier-eyebrow { margin-bottom: 0.4rem; }
+@media (max-width: 800px) {
+  .cn .ateliers { grid-template-columns: 1fr; }
+  .cn .atelier + .atelier .atelier-teaser { border-left: none; border-top: 1px solid var(--color-border); }
+  .cn .atelier-teaser-body { padding: 1.5rem; }
+}

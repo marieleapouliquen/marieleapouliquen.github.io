@@ -39,46 +39,6 @@ show_photo_credits: false
     </div> 
   </section>
 
-<section class="section-full-bleed" style="background-color: #F7F4E9; border-bottom: 0.2px solid #e2e6d8; padding: 0rem 0; margin: 0; overflow: hidden;">
-  <div class="cn-container">
-    <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
-
-      <div style="display: grid; grid-template-columns: 1.8fr 1.2fr; gap: 2.5rem; align-items: stretch;">
-        
-        <div>
-          <h2>Cap Nature : une approche par l'expérimentation instrumentée</h2>
-          
-
-          
-          <div class="card-grid" style="margin-top: 1.5rem;">
-            <a class="card" href="{{ '/cap-nature/atelier-oiseaux/' | relative_url }}">
-              <span class="card-title">Atelier · Écoacoustique</span>
-              <span class="card-desc">Initiation à l'écoute des oiseaux et des paysages sonores</span>
-              <span class="btn">Découvrir l'atelier →</span>
-            </a>
-
-            <a class="card" href="{{ '/cap-nature/atelier-thermique/' | relative_url }}">
-              <span class="card-title">Atelier · Caméras thermiques</span>
-              <span class="card-desc">Voir l'environnement autrement : explorer la chaleur invisible avec des caméras thermiques.</span>
-              <span class="btn">Découvrir l'atelier →</span>
-            </a>
-          </div>
-          
-          <p style="margin-top: 2rem; font-size: 0.9rem;">Pour toute question, collaboration ou réutilisation, n'hésitez pas à contacter : <a href="mailto:marie-lea.pouliquen@univ-rennes.fr">marie-lea.pouliquen@univ-rennes.fr</a>.</p>
-        </div>
-
-        <div style="width: 100%; position: relative;">
-          <img src="{{ '/assets/cap-nature/img/atelier-kerinou.jpg' | relative_url }}"  
-               alt="Élèves sur le terrain manipulant des capteurs en lisière de forêt"  
-               style="width: 100%; height: 100%; min-height: 380px; object-fit: cover; border-radius: 4px; border: 1px solid var(--color-border); display: block;">
-        </div>
-
-      </div>
-
-    </div>
-  </div> 
-</section>
-
   <section class="section-full-bleed" style="background-color: #ffffff; padding: 2.5rem 0; margin: 0;">
     <div class="cn-container">
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
