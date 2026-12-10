@@ -619,3 +619,6 @@
   .cn .atelier + .atelier .atelier-teaser { border-left: none; border-top: 1px solid var(--color-border); }
   .cn .atelier-teaser-body { padding: 1.5rem; }
 }
+
+/* Page sans sommaire latéral (Partenaires) */
+.cn .page-wrapper--single { grid-template-columns: minmax(0, 1fr); }
