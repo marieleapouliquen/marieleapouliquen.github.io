@@ -34,20 +34,3 @@ description: Conférences, synthèses et fiches de médiation scientifique
   </article>
 {% endfor %}
 </div>
-
-## Fiches Terra Klima (2020) {#fiches}
-
-<p class="fiches-intro">Ces fiches de médiation sur le climat ont été publiées en 2020 sur la première version du site <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a>, dont la page présente aussi les modules de cours et les outils interactifs. Elles sont restaurées ici à partir des archives ; certaines illustrations n'ont pas pu être retrouvées.</p>
-
-<div class="fiches-themes">
-{% for t in site.data.fiches_themes %}
-  <section class="fiches-theme">
-    <h3>{{ t.titre }}</h3>
-    <ul>
-    {% assign fs = site.fiches | where: "theme", t.id | sort: "date" %}
-    {% for f in fs %}<li><a href="{{ f.url | relative_url }}">{{ f.title }}</a></li>{% endfor %}
-    </ul>
-  </section>
-{% endfor %}
-</div>
-
