@@ -63,10 +63,6 @@ Ma thèse explore cette question à la croisée de la sociologie, de la psycholo
   </div>
 </div>
 
-<figure class="cap-nature-banner">
-  <img src="{{ '/assets/img/projet-cap-nature-banner.jpg' | relative_url }}" alt="Atelier Cap Nature au Lycée Lesven, Brest" loading="lazy">
-</figure>
-
 <div class="wiki-cta-wrapper">
   <a href="https://marieleapouliquen.github.io/wiki-cap-nature/" target="_blank" rel="noopener" class="wiki-cta">
     Accéder au Wiki du projet
@@ -81,6 +77,13 @@ Ma thèse explore cette question à la croisée de la sociologie, de la psycholo
   <p class="pub-authors">Pouliquen, M.-L. (2026)</p>
   <p class="pub-venue">Journal of Geoscience Education, 1–10</p>
   <a class="external-link" href="https://doi.org/10.1080/10899995.2026.2752391" target="_blank" rel="noopener">doi:10.1080/10899995.2026.2752391 ↗</a>
+</div>
+
+<div class="publication">
+  <p class="pub-title">Aerosols on the Tropical Island of La Réunion (21°S, 55°E): Assessment of Climatology, Origin of Variability and Trend</p>
+  <p class="pub-authors">Duflot, V., Bègue, N., Pouliquen, M.-L., Goloub, P., &amp; Metzger, J.-M. (2022)</p>
+  <p class="pub-venue">Remote Sensing, 14(19), 4945</p>
+  <a class="external-link" href="https://doi.org/10.3390/rs14194945" target="_blank" rel="noopener">doi:10.3390/rs14194945 ↗</a>
 </div>
 
 ## Mon parcours
