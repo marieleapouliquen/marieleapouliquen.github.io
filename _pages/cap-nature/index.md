@@ -18,13 +18,7 @@ title: "Les Ateliers Cap Nature"
     </div>
   </section>
 
-  <section id="ateliers" class="section-full-bleed" style="background-color: #ffffff; padding: 1.5rem 0 1.5rem 0; margin: 0;">
-    <div class="cn-container">
-      <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
-        <h2 class="cn-lead-title" style="margin: 0; padding: 0;">Les Ateliers</h2>
-      </div>
-    </div>
-  </section>
+  <div id="ateliers" style="height: 1.5rem;"></div>
 
 {% include cap-nature/accordeon.html %}
 
