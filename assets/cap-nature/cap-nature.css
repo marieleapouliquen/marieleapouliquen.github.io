@@ -688,3 +688,13 @@
 .cn .main-nav a.active { color: #1d4a26; font-weight: 600; background: #eaf4ec; border: 1px solid #a9d0b2; border-radius: 999px; }
 .cn .main-nav a { border: 1px solid transparent; border-radius: 999px; }
 .cn .main-nav a:hover { background: #eaf4ec; color: #1d4a26; }
+
+/* ---------- Accordéon restreint à la largeur de l'en-tête (du titre du site au sélecteur FR | EN) ---------- */
+.cn .acc { --acc-left: 2.5rem; max-width: var(--readw); margin: 0 2rem 0 var(--cn-left); border: 1px solid var(--color-border); border-radius: 6px; overflow: hidden; }
+.cn .acc-inner, .cn .acc-panel + .acc-panel .acc-inner { max-width: none; padding: 2.4rem 2.5rem 3rem 2.5rem; }
+.cn .acc-panel:first-child:not(.is-active) .acc-label { padding-left: 2rem; }
+@media (max-width: 800px) {
+  .cn .acc { margin: 0 1rem; }
+  .cn .acc-inner, .cn .acc-panel + .acc-panel .acc-inner { padding: 1.8rem 1.3rem 2.5rem 1.3rem; }
+  .cn .acc-panel:first-child:not(.is-active) .acc-label { padding-left: 1.5rem; }
+}
