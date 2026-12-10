@@ -1,0 +1,55 @@
+# Publications — une entrée par article, la plus récente en premier.
+# authors : liste dans l'ordre de l'article ; « me » est mis en évidence.
+- title: "Making microclimates visible: an infrared thermography field activity to support climate learning and nature connectedness on an urban campus"
+  authors: ["Marie-Léa Pouliquen"]
+  venue: "Journal of Geoscience Education"
+  details: "1–10"
+  year: 2026
+  month: "nov."
+  doi: "10.1080/10899995.2026.2752391"
+  abstract: >-
+    Understanding local climate processes is a key challenge in undergraduate Earth science education.
+    Concepts such as surface energy balance and heat transfer are often taught through abstract
+    models, making it difficult for students to connect thermodynamic theory to the environments they
+    inhabit. At the same time, fostering students’ sense of connection to the natural world is an
+    increasingly recognized goal of environmental education, yet rarely integrated into climate science
+    curricula. To address both dimensions, we designed a field activity using smartphone-connected
+    infrared (IR) thermography cameras. Through inquiry- and place-based investigation, the activity
+    invites students to observe and interpret the thermal signatures of buildings, vehicles, vegetation,
+    and water surfaces on their urban campus—connecting these to concepts of emissivity, brightness
+    temperature, heat transfer, and surface energy balance—and to perceive the campus as a
+    thermodynamic ecosystem. We implemented this two-hour activity in an undergraduate climate
+    science course (n = 28) and evaluated its effects on both students’ knowledge and their nature
+    connectedness using a pre–post design. The evaluation showed a large gain in knowledge of
+    thermal processes (Hedges’ g = 1.04, 95% CI [0.58, 1.50], p < .001) and a smaller increase in nature
+    connectedness (g = 0.43, 95% CI [0.04, 0.82], p = .038); the two gains were not correlated. These
+    results suggest that field-based IR thermography is a promising tool for supporting students’ climate
+    literacy and may also help foster a sense of connection to the natural world.
+
+- title: "Aerosols on the Tropical Island of La Réunion (21°S, 55°E): Assessment of Climatology, Origin of Variability and Trend"
+  authors: ["Valentin Duflot", "Nelson Bègue", "Marie-Léa Pouliquen", "Philippe Goloub", "Jean-Marc Metzger"]
+  venue: "Remote Sensing"
+  details: "14(19), 4945"
+  year: 2022
+  month: "oct."
+  doi: "10.3390/rs14194945"
+  abstract: >-
+    Aerosols are essential climate variables that need to be observed at a global scale to monitor the
+    evolution of the atmospheric composition and potential climate impacts. We used the measurements
+    performed over the May 2007–December 2019 period by a ground-based sun photometer installed at the
+    island of La Réunion (21°S, 55°E), together with a linear regression fitting model, to assess the
+    climatology and types of aerosols reaching this observation site located in a sparsely documented
+    pristine area, and the forcings responsible for the variability of the observed aerosol optical depth
+    (AOD) and related trend. The climatology of the aerosol optical depth (AOD) at 440 nm (AOD440) and
+    Ångström exponent between 500 and 870 nm (α) revealed that sea salts could be considered as the
+    La Réunion AOD440 and α baselines (0.06 ± 0.03 and 0.61 ± 0.40, respectively, from December to
+    August), which were mainly modulated by biomass burning (BB) plumes passing over La Réunion
+    (causing a doubling of AOD440 and α up to 0.13 ± 0.07 and 1.06 ± 0.34, respectively, in October).
+    This was confirmed by the retrieved aerosol volume size distributions showing that the coarse-mode
+    (fine-mode) dominated the total volume concentration for AOD440 lower (higher) than 0.2 with a mean
+    radius equal to 3 μm (0.15 μm). The main contribution to the AOD440 variability over La Réunion was
+    evaluated to be the BB activity (67.4 ± 28.1%), followed by marine aerosols (16.3 ± 4.2%) and
+    large-scale atmospheric structures (5.5 ± 1.7%). The calculated trend for AOD440 equaled
+    0.02 ± 0.01 per decade (2.6 ± 1.3% per year). These results provide a scientific reference base for
+    upcoming studies dedicated to the quantification of the impact of wildfire emissions on the
+    southwestern Indian Ocean’s atmospheric composition and radiative balance.

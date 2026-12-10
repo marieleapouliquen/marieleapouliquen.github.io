@@ -46,22 +46,6 @@ body_class: page-accordion
   </a>
 </div>
 
-## Publications
-
-<div class="publication">
-  <p class="pub-title">Making microclimates visible: an infrared thermography field activity to support climate learning and nature connectedness on an urban campus</p>
-  <p class="pub-authors">Pouliquen, M.-L. (2026)</p>
-  <p class="pub-venue">Journal of Geoscience Education, 1–10</p>
-  <a class="external-link" href="https://doi.org/10.1080/10899995.2026.2752391" target="_blank" rel="noopener">doi:10.1080/10899995.2026.2752391 ↗</a>
-</div>
-
-<div class="publication">
-  <p class="pub-title">Aerosols on the Tropical Island of La Réunion (21°S, 55°E): Assessment of Climatology, Origin of Variability and Trend</p>
-  <p class="pub-authors">Duflot, V., Bègue, N., Pouliquen, M.-L., Goloub, P., &amp; Metzger, J.-M. (2022)</p>
-  <p class="pub-venue">Remote Sensing, 14(19), 4945</p>
-  <a class="external-link" href="https://doi.org/10.3390/rs14194945" target="_blank" rel="noopener">doi:10.3390/rs14194945 ↗</a>
-</div>
-
 ## Mon parcours
 
 <div class="job-list">
