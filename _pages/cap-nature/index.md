@@ -47,12 +47,8 @@ show_photo_credits: false
         
         <div>
           <h2>Cap Nature : une approche par l'expérimentation instrumentée</h2>
-          <p>Cap Nature est développé dans le cadre du travail de thèse de <a href="https://marieleapouliquen.github.io/recherche/" target="_blank" rel="noopener">Marie-Léa Pouliquen</a> portant sur le lien des jeunes au vivant et sur l'usage des capteurs environnementaux comme outils d'attention au milieu naturel<sup><a href="#ref7">7</a></sup>.</p> 
           
-          <p>Pour en savoir plus sur <a href="{{ '/cap-nature/partenaires/' | relative_url }}" target="_blank" rel="noopener">le projet de recherche</a>. Voir aussi : <a href="https://terra-forma-web.osug.fr/Les-ateliers-Cap-Nature-Presentation-du-cycle-d-automne-2025" target="_blank" rel="noopener">les Ateliers Cap Nature : Cycle d'automne 2025</a>.</p>
 
-          <h3>Le wiki des Ateliers</h3>
-          <p>Ce wiki rassemble les ressources pour mener les ateliers Cap Nature : protocoles d'observation, prise en main des capteurs, fiches d'activité et pistes pédagogiques. Le wiki documente chaque atelier pas à pas pour qu'un·e animateur·rice, un·e enseignant·e ou un collectif puisse s'en emparer et l'adapter à son contexte éducatif.</p>
           
           <div class="card-grid" style="margin-top: 1.5rem;">
             <a class="card" href="{{ '/cap-nature/atelier-oiseaux/' | relative_url }}">
@@ -95,31 +91,11 @@ show_photo_credits: false
           <li id="ref4">Concept proposé par Kahn &amp; Friedman (1995) et nommé « shifting baseline syndrome » par D. Pauly, « Anecdotes and the shifting baseline syndrome of fisheries », <em>Trends in Ecology &amp; Evolution</em>, 10(10), 1995, p. 430. <a href="https://doi.org/10.1016/S0169-5347(00)89171-5" target="_blank" rel="noopener">https://doi.org/10.1016/S0169-5347(00)89171-5</a>. Voir aussi la fiche OFB : <a href="https://ofb.gouv.fr/amnesie-environnementale-et-la-diminution-des-experiences-de-nature" target="_blank" rel="noopener">« L'amnésie environnementale et la diminution des expériences de nature »</a>.</li>
           <li id="ref5">G. Barragan-Jason et al., « Human–nature connectedness as a pathway to sustainability: a global meta-analysis », <em>Conservation Letters</em>, 15(1), 2022, e12852. <a href="https://doi.org/10.1111/conl.12852" target="_blank" rel="noopener">https://doi.org/10.1111/conl.12852</a></li>
           <li id="ref6">C. D. Ives et al., « Human–nature connection: a multidisciplinary review », <em>Current Opinion in Environmental Sustainability</em>, 26-27, 2017, p. 106-113. <a href="https://doi.org/10.1016/j.cosust.2017.05.005" target="_blank" rel="noopener">https://doi.org/10.1016/j.cosust.2017.05.005</a></li>
-          <li id="ref7"> Van Tilbeurgh V., Calvez M. et Longuevergne L., « Le monitoring participatif, un dispositif entre production de données et implication des publics», <em>Revue d'Anthropologie des Connaissances</em>, 16-4, 2022, <a href="https://doi.org/10.4000/rac.29245" target="_blank" rel="noopener">https://doi.org/10.4000/rac.29245</a></li>
         </ol>
 
       </div>
     </div>
   </section>
 
-  <section class="section-full-bleed" style="background-color: #ffffff; padding: 2rem 0; margin: 0;">
-    <div class="cn-container">
-      <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
-        
-        <h2>Ils soutiennent le projet</h2>
-        <div class="partner-banner">
-          <img src="{{ '/assets/cap-nature/img/logos/univ-rennes.png' | relative_url }}" alt="Université de Rennes">
-          <img src="{{ '/assets/cap-nature/img/logos/rennes2.png' | relative_url }}" alt="Université Rennes 2">
-          <img src="{{ '/assets/cap-nature/img/logos/cnrs.png' | relative_url }}" alt="CNRS">
-          <img src="{{ '/assets/cap-nature/img/logos/terraforma.png' | relative_url }}" alt="Terra Forma">
-          <img src="{{ '/assets/cap-nature/img/logos/interreg.png' | relative_url }}" alt="Interreg North Sea — Blue Transition">
-          <img src="{{ '/assets/cap-nature/img/logos/cdb.png' | relative_url }}" alt="Collège Doctoral de Bretagne">
-          <img src="{{ '/assets/cap-nature/img/logos/eso.png' | relative_url }}" alt="Espaces et Sociétés">
-          <img src="{{ '/assets/cap-nature/img/logos/geos.png' | relative_url }}" alt="Géosciences Rennes">
-          <img src="{{ '/assets/cap-nature/img/logos/sete.png' | relative_url }}" alt="Station d'Ecologie Théorique et Expérimentale">    
-        </div>
-      </div>
-    </div>
-</section>
 
 </div>

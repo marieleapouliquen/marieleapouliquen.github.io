@@ -99,7 +99,7 @@
   padding: 1.2rem 0;
 }
 .cn .cn-header-inner {
-  max-width: var(--maxw);
+  max-width: var(--max-width, 1150px);  /* même largeur que l'en-tête du site : aligné sur le nom */
   margin: 0 auto;
   padding: 0 2rem;
   display: flex;
