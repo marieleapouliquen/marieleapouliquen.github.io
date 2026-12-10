@@ -10,7 +10,7 @@ description: Marie-Léa Pouliquen
     <h1>Marie-Léa Pouliquen</h1>
   </header>
 
-  <p class="home-tagline">Doctorante en sciences environnementales · CNRS / Université de Rennes</p>
+  <p class="home-tagline">Doctorante en sciences de la Terre et de l'environnement · Université de Rennes</p>
 
 <div class="home-banner" role="img" aria-label="Paysage forestier"></div>
 
