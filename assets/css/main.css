@@ -1862,3 +1862,7 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 
 /* Pages pleine largeur (Cap Nature) */
 .site-main--full { padding: 0 0 3rem 0; }
+
+
+/* Onglet actif du menu principal en vert (même vert que le sélecteur FR | EN) */
+.site-nav a.active { color: #1d4a26; font-weight: 600; text-decoration: underline; text-decoration-color: #a9d0b2; text-decoration-thickness: 2px; text-underline-offset: 6px; }

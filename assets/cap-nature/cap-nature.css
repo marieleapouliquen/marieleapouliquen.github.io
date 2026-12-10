@@ -26,7 +26,7 @@
   --font-mono:         'SF Mono', Consolas, Monaco, monospace;
 
   --maxw:              1000px;  
-  --readw:             820px;  
+  --readw:             900px;  
   --text-base:         15px;
   --line-height:       1.6;
 }
@@ -626,8 +626,8 @@
 @keyframes acc-fade { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .cn .acc-panel, .cn .acc-cover { transition: none; } .cn .acc-panel.is-active .acc-content { animation: none; } }
 /* Alignement sur le titre du site (« Marie-Léa Pouliquen ») */
-.cn .acc-inner { max-width: calc(var(--readw, 820px) + var(--acc-left)); padding: 2.4rem 2.5rem 3.5rem var(--acc-left); }
-.cn .acc-panel + .acc-panel .acc-inner { padding-left: max(2rem, calc(var(--acc-left) - var(--acc-strip))); max-width: calc(var(--readw, 820px) + var(--acc-left) - var(--acc-strip)); }
+.cn .acc-inner { max-width: calc(var(--readw, 900px) + var(--acc-left) + 2.5rem); padding: 2.4rem 2.5rem 3.5rem var(--acc-left); }
+.cn .acc-panel + .acc-panel .acc-inner { padding-left: max(2rem, calc(var(--acc-left) - var(--acc-strip))); max-width: calc(var(--readw, 900px) + var(--acc-left) - var(--acc-strip) + 2.5rem); }
 .cn .acc-title { font-size: 1.9rem; margin: 0.2rem 0 1.6rem 0; }
 .cn .acc-close { cursor: pointer; text-decoration: none; font-size: 0.9rem; color: var(--teal); margin-bottom: 1.4rem; display: inline-block; }
 .cn .acc-close:hover { text-decoration: underline; }
@@ -671,3 +671,20 @@
 .cn .acc { scroll-margin-top: 90px; }
 .cn .acc-panel, .cn .acc-panel [id] { scroll-margin-top: 90px; }
 @media (max-width: 800px) { .cn .acc.has-active .acc-panel:first-child:not(.is-active) .acc-label { padding-left: 1.5rem; } }
+
+
+/* ---------- Largeur unifiée des pages Cap Nature ----------
+   Toutes les pages (Les Ateliers, Reconnecter…, En images, contenu de l'accordéon) partagent la même colonne :
+   alignée à gauche sur le titre du site, 900 px de large au maximum. */
+.cn { --cn-left: max(2rem, calc((100vw - var(--max-width, 1150px)) / 2 + 2rem)); }
+.cn .cn-container, .cn .section-full-bleed > .cn-container { max-width: none; margin: 0; padding: 0 2rem 0 var(--cn-left); }
+.cn .cn-page-content, .cn .section-full-bleed .cn-page-content { max-width: var(--readw); margin: 0; }
+.cn .page-wrapper--single { max-width: none; padding: 2rem 2rem 2rem var(--cn-left); }
+.cn .page-wrapper--single .content, .cn .gallery-page { max-width: var(--readw); margin: 0; }
+
+/* ---------- Onglets actifs en vert (comme le sélecteur FR | EN) et sous-menu identifiable ---------- */
+.cn .cn-header { background: #f3f8f4; border-top: 1px solid #dbe9de; border-bottom: 1px solid #dbe9de; box-shadow: inset 0 6px 8px -8px rgba(29, 74, 38, 0.25); padding: 0.9rem 0; }
+.cn .brand-title { font-size: 1.15rem !important; }
+.cn .main-nav a.active { color: #1d4a26; font-weight: 600; background: #eaf4ec; border: 1px solid #a9d0b2; border-radius: 999px; }
+.cn .main-nav a { border: 1px solid transparent; border-radius: 999px; }
+.cn .main-nav a:hover { background: #eaf4ec; color: #1d4a26; }

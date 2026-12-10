@@ -12,7 +12,7 @@ title: "Les Ateliers Cap Nature"
     <div class="cn-container">
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
         
-        <h2 style="margin-top: 0; padding-top: 0;"><strong>Cap Nature</strong> est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure, en faisant des capteurs environnementaux des outils d'attention et de découverte du milieu naturel.</h2>
+        <h1 style="margin-top: 0; padding-top: 0;"><strong>Cap Nature</strong> est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure.</h1>
 
       </div>
     </div>
