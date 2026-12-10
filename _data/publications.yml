@@ -1,11 +1,11 @@
-# Publications — une entrée par article, la plus récente en premier.
-# authors : liste dans l'ordre de l'article ; « me » est mis en évidence.
+# Publications — une entrée par article, la plus récente en premier (regroupées par année sur la page).
+# authors : ligne d'auteurs telle qu'elle s'affiche.
+# abstract : résumé original (anglais) ; resume : résumé en français.
 - title: "Making microclimates visible: an infrared thermography field activity to support climate learning and nature connectedness on an urban campus"
-  authors: ["Marie-Léa Pouliquen"]
+  authors: "Pouliquen, M.-L."
   venue: "Journal of Geoscience Education"
   details: "1–10"
   year: 2026
-  month: "nov."
   doi: "10.1080/10899995.2026.2752391"
   abstract: >-
     Understanding local climate processes is a key challenge in undergraduate Earth science education.
@@ -25,13 +25,33 @@
     connectedness (g = 0.43, 95% CI [0.04, 0.82], p = .038); the two gains were not correlated. These
     results suggest that field-based IR thermography is a promising tool for supporting students’ climate
     literacy and may also help foster a sense of connection to the natural world.
+  resume: >-
+    Comprendre les processus climatiques locaux constitue un enjeu majeur de l'enseignement des sciences
+    de la Terre au premier cycle universitaire. Des notions comme le bilan énergétique de surface ou les
+    transferts de chaleur sont souvent enseignées à travers des modèles abstraits, si bien que les
+    étudiants peinent à relier la théorie thermodynamique aux environnements qu'ils habitent.
+    Parallèlement, développer le sentiment de connexion des étudiants à la nature est un objectif de plus
+    en plus reconnu de l'éducation à l'environnement, mais rarement intégré aux enseignements de sciences
+    du climat. Pour répondre à ces deux enjeux, nous avons conçu une activité de terrain utilisant des
+    caméras de thermographie infrarouge (IR) connectées à un smartphone. Fondée sur une démarche
+    d'investigation ancrée dans le lieu, l'activité invite les étudiants à observer et à interpréter les
+    signatures thermiques des bâtiments, des véhicules, de la végétation et des plans d'eau de leur campus
+    urbain — en les reliant aux notions d'émissivité, de température de brillance, de transfert de chaleur
+    et de bilan énergétique de surface — et à percevoir le campus comme un écosystème thermodynamique.
+    Nous avons mis en œuvre cette activité de deux heures dans un cours de sciences du climat de premier
+    cycle (n = 28) et évalué ses effets sur les connaissances des étudiants et sur leur connexion à la
+    nature selon un protocole pré-test / post-test. L'évaluation montre un gain important de
+    connaissances sur les processus thermiques (g de Hedges = 1,04 ; IC 95 % [0,58 ; 1,50] ; p < 0,001)
+    et une hausse plus modérée de la connexion à la nature (g = 0,43 ; IC 95 % [0,04 ; 0,82] ;
+    p = 0,038) ; les deux gains ne sont pas corrélés. Ces résultats suggèrent que la thermographie IR sur
+    le terrain est un outil prometteur pour soutenir la culture climatique des étudiants, et qu'elle peut
+    aussi contribuer à développer un sentiment de connexion au monde naturel.
 
 - title: "Aerosols on the Tropical Island of La Réunion (21°S, 55°E): Assessment of Climatology, Origin of Variability and Trend"
-  authors: ["Valentin Duflot", "Nelson Bègue", "Marie-Léa Pouliquen", "Philippe Goloub", "Jean-Marc Metzger"]
+  authors: "Duflot, V., Bègue, N., Pouliquen, M.-L., Goloub, P., & Metzger, J.-M."
   venue: "Remote Sensing"
   details: "14(19), 4945"
   year: 2022
-  month: "oct."
   doi: "10.3390/rs14194945"
   abstract: >-
     Aerosols are essential climate variables that need to be observed at a global scale to monitor the
@@ -53,3 +73,24 @@
     0.02 ± 0.01 per decade (2.6 ± 1.3% per year). These results provide a scientific reference base for
     upcoming studies dedicated to the quantification of the impact of wildfire emissions on the
     southwestern Indian Ocean’s atmospheric composition and radiative balance.
+  resume: >-
+    Les aérosols sont des variables climatiques essentielles qui doivent être observées à l'échelle
+    mondiale pour suivre l'évolution de la composition atmosphérique et ses impacts potentiels sur le
+    climat. Nous avons utilisé les mesures réalisées de mai 2007 à décembre 2019 par un photomètre solaire
+    au sol installé sur l'île de La Réunion (21°S, 55°E), associées à un modèle de régression linéaire,
+    pour établir la climatologie et les types d'aérosols atteignant ce site d'observation situé dans une
+    zone préservée et peu documentée, ainsi que les forçages responsables de la variabilité de l'épaisseur
+    optique des aérosols (AOD) observée et de sa tendance. La climatologie de l'épaisseur optique à 440 nm
+    (AOD440) et du coefficient d'Ångström entre 500 et 870 nm (α) montre que les sels marins peuvent être
+    considérés comme le niveau de base de l'AOD440 et de α à La Réunion (respectivement 0,06 ± 0,03 et
+    0,61 ± 0,40, de décembre à août), principalement modulé par les panaches de combustion de biomasse
+    (BB) passant au-dessus de l'île, qui doublent l'AOD440 et portent α jusqu'à respectivement
+    0,13 ± 0,07 et 1,06 ± 0,34 en octobre. Ce résultat est confirmé par les distributions en volume des
+    tailles d'aérosols, qui montrent que le mode grossier (mode fin) domine la concentration volumique
+    totale pour une AOD440 inférieure (supérieure) à 0,2, avec un rayon moyen de 3 μm (0,15 μm). La
+    principale contribution à la variabilité de l'AOD440 à La Réunion est l'activité de combustion de
+    biomasse (67,4 ± 28,1 %), suivie des aérosols marins (16,3 ± 4,2 %) et des structures atmosphériques
+    de grande échelle (5,5 ± 1,7 %). La tendance calculée de l'AOD440 est de 0,02 ± 0,01 par décennie
+    (2,6 ± 1,3 % par an). Ces résultats constituent une base scientifique de référence pour de futures
+    études consacrées à la quantification de l'impact des émissions des feux de végétation sur la
+    composition atmosphérique et le bilan radiatif du sud-ouest de l'océan Indien.
