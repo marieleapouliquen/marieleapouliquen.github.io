@@ -1780,3 +1780,13 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
   border-radius: 3px;
 }
 
+
+/* ---------- Archives : trois cartes ---------- */
+.archive-cards { grid-template-columns: repeat(3, 1fr); }
+.archive-cards .terra-card p { font-size: 0.93rem; line-height: 1.5; }
+@media (max-width: 900px) { .archive-cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .archive-cards { grid-template-columns: 1fr; } }
+
+/* ---------- Accueil : quatre cartes en 2 × 2 ---------- */
+.home-cards--4 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) { .home-cards--4 { grid-template-columns: 1fr; } }

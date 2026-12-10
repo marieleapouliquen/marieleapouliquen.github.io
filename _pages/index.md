@@ -16,12 +16,12 @@ description: Marie-Léa Pouliquen
 
 ## Explorer mon travail
 
-<div class="home-cards">
+<div class="home-cards home-cards--4">
 
-  <a href="{{ '/blog/' | relative_url }}" class="home-card">
-    <h3>Blog</h3>
-    <p>Articles de médiation scientifique, conférences grand public.</p>
-    <span class="home-card-meta">→ Lire le blog</span>
+  <a href="{{ '/recherche/' | relative_url }}" class="home-card">
+    <h3>Recherche</h3>
+    <p>Thèse <em>Cap Nature</em> et publications.</p>
+    <span class="home-card-meta">→ Voir mes travaux</span>
   </a>
 
   <a href="{{ '/enseignement/' | relative_url }}" class="home-card">
@@ -30,10 +30,16 @@ description: Marie-Léa Pouliquen
     <span class="home-card-meta">→ Accéder aux ressources</span>
   </a>
 
-  <a href="{{ '/recherche/' | relative_url }}" class="home-card">
-    <h3>Recherche</h3>
-    <p>Thèse <em>Cap Nature</em> et publications.</p>
-    <span class="home-card-meta">→ Voir mes travaux</span>
+  <a href="{{ '/blog/' | relative_url }}" class="home-card">
+    <h3>Blog</h3>
+    <p>Articles de médiation scientifique, conférences grand public.</p>
+    <span class="home-card-meta">→ Lire le blog</span>
+  </a>
+
+  <a href="{{ '/archives/' | relative_url }}" class="home-card">
+    <h3>Archives</h3>
+    <p>Mes anciens sites pédagogiques : Terra Klima, Enviro'SYA et Géosons (2021-2024).</p>
+    <span class="home-card-meta">→ Parcourir les archives</span>
   </a>
 
 </div>
