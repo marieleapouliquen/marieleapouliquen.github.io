@@ -598,10 +598,10 @@
 .cn .acc { --acc-strip: 76px; --acc-left: max(2rem, calc((100vw - var(--max-width, 1150px)) / 2 + 2rem));
   display: flex; min-height: 62vh; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
 .cn .acc-panel { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden;
-  transition: flex-grow 1.1s cubic-bezier(.45, 0, .2, 1), flex-basis 1.1s cubic-bezier(.45, 0, .2, 1); }
+  transition: flex-grow 1.3s cubic-bezier(.4, 0, .2, 1), flex-basis 1.3s cubic-bezier(.4, 0, .2, 1), background-color 0.8s ease; }
 .cn .acc-panel + .acc-panel { border-left: 1px solid var(--color-border); }
 .cn .acc.has-active .acc-panel { flex: 0 0 var(--acc-strip); }
-.cn .acc.has-active .acc-panel.is-active { flex: 1 1 auto; }
+.cn .acc.has-active .acc-panel.is-active { flex: 1 1 0; }
 /* Couverture cliquable (photo + nom) */
 .cn .acc-cover { box-sizing: border-box; position: absolute; inset: 0; cursor: pointer; display: block; text-decoration: none; color: #fff; text-align: left;
   background-size: cover; background-position: center; }
@@ -620,9 +620,11 @@
 /* Atelier ouvert : la couverture disparaît, le contenu apparaît sur un fond coloré */
 .cn .acc-content { display: none; }
 .cn .acc-panel.is-active { background: #f4f1e6; }
-.cn .acc-panel.is-active .acc-cover { display: none; }
-.cn .acc-panel.is-active .acc-content { display: block; animation: acc-fade 0.7s ease 0.45s both; }
-@keyframes acc-fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.cn .acc-cover { transition: opacity 0.7s ease; }
+.cn .acc-panel.is-active .acc-cover { opacity: 0; pointer-events: none; }
+.cn .acc-panel.is-active .acc-content { display: block; position: relative; z-index: 1; animation: acc-fade 0.9s ease 0.7s both; }
+@keyframes acc-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .cn .acc-panel, .cn .acc-cover { transition: none; } .cn .acc-panel.is-active .acc-content { animation: none; } }
 /* Alignement sur le titre du site (« Marie-Léa Pouliquen ») */
 .cn .acc-inner { max-width: calc(var(--readw, 820px) + var(--acc-left)); padding: 2.4rem 2.5rem 3.5rem var(--acc-left); }
 .cn .acc-panel + .acc-panel .acc-inner { padding-left: max(2rem, calc(var(--acc-left) - var(--acc-strip))); max-width: calc(var(--readw, 820px) + var(--acc-left) - var(--acc-strip)); }

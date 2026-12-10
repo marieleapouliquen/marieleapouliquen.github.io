@@ -32,7 +32,7 @@
         p.querySelector('.acc-cover').setAttribute('aria-expanded', on ? 'true' : 'false');
       });
       history.replaceState(null, '', id ? '#' + id : location.pathname);
-      if (scroll) acc.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (scroll && acc.getBoundingClientRect().top < 0) acc.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
     acc.addEventListener('click', function (e) {
       var open = e.target.closest('[data-open]');
