@@ -83,17 +83,17 @@ body_class: page-accordion
 
 <div class="job-entry">
   <p class="job-period"><em>2019 — 2021</em></p>
-  <h4>Fondatrice de Terra Klima, micro-entreprise de médiation scientifique · Interventions sur le climat dans le supérieur</h4>
+  <h4>Fondatrice de Terra Klima, micro-entreprise de médiation scientifique<br>Interventions sur les processus physiques du changement climatique en établissements supérieurs</h4>
 </div>
 
 <div class="job-entry">
   <p class="job-period"><em>2017 — 2020</em></p>
-  <h4>Diplôme de l'École Normale Supérieure (Ulm), Paris · Master 1 et 2 Sciences de l'Océan, de l'Atmosphère et du Climat, parcours Météorologie, Océanographie, Climat et Observations Spatiales (SOAC, MOCIS) · Mineure Environnement (CERES, ENS)</h4>
+  <h4>Diplôme de l'École Normale Supérieure de Paris (ENS-PSL) · Master 1 et 2 Sciences de l'Océan, de l'Atmosphère et du Climat, parcours Météorologie, Océanographie, Climat et Observations Spatiales (SOAC MOCIS) · Mineure Environnement (CERES-ENS)</h4>
 </div>
 
 <div class="job-entry">
   <p class="job-period"><em>2014 — 2017</em></p>
-  <h4>Diplôme d'ingénieure généraliste · Institut Mines-Télécom Nord Europe (Mines Douai)</h4>
+  <h4>Diplôme d'ingénieure généraliste de l'Institut Mines-Télécom Nord Europe</h4>
 </div>
 
 </div>
