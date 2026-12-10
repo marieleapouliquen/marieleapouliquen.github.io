@@ -66,7 +66,10 @@ collections:
     permalink: /:path/
   syntheses:
     output: true
-    permalink: /blog/:name/
+    permalink: /mediation-scientifique/:name/
+  fiches:
+    output: true
+    permalink: /mediation-scientifique/fiches/:name/
 
 defaults:
   - scope:
@@ -74,6 +77,11 @@ defaults:
       type: syntheses
     values:
       layout: synthese
+  - scope:
+      path: ""
+      type: fiches
+    values:
+      layout: fiche
 
 # Plugins
 plugins:

@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{%- assign theme = site.data.fiches_themes | where: "id", page.theme | first -%}
+{%- assign soeurs = site.fiches | where: "theme", page.theme | sort: "date" -%}
+<p class="fiche-back"><a href="{{ '/mediation-scientifique/' | relative_url }}#fiches">← Médiation scientifique</a></p>
+<p class="fiche-eyebrow">Terra Klima · {{ theme.titre }} · {{ page.date | date: "%Y" }}</p>
+
+<div class="fiche-body">
+{{ content }}
+</div>
+
+<p class="fiche-note">Fiche publiée sur terraklima.fr en {{ page.date | date: "%Y" }}, restaurée à partir des archives. Certaines illustrations n'ont pas pu être retrouvées.</p>
+
+<nav class="fiche-nav" aria-label="Fiches du même thème">
+{%- for f in soeurs -%}
+  {%- if f.url == page.url -%}
+    {%- assign i_prev = forloop.index0 | minus: 1 -%}{%- assign i_next = forloop.index0 | plus: 1 -%}
+    {%- unless forloop.first -%}{%- assign prev = soeurs[i_prev] -%}<a class="fiche-prev" href="{{ prev.url | relative_url }}">← {{ prev.title }}</a>{%- endunless -%}
+    {%- unless forloop.last -%}{%- assign next = soeurs[i_next] -%}<a class="fiche-next" href="{{ next.url | relative_url }}">{{ next.title }} →</a>{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+</nav>
+
+{% if content contains '\(' or content contains '\[' %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.querySelector('.fiche-body'), {delimiters: [{left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}]});"></script>
+{% endif %}

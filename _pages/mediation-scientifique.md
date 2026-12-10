@@ -1,11 +1,13 @@
 ---
 layout: default
-permalink: /blog/
+permalink: /mediation-scientifique/
 title: ""
-description: Conférences et médiation scientifique
+description: Conférences, synthèses et fiches de médiation scientifique
 ---
 
-# Blog
+# Médiation scientifique
+
+## Conférences et synthèses
 
 <div class="blog-list">
 {% assign all_items = site.news | concat: site.syntheses | sort: 'date' | reverse %}
@@ -32,3 +34,20 @@ description: Conférences et médiation scientifique
   </article>
 {% endfor %}
 </div>
+
+## Fiches Terra Klima (2020) {#fiches}
+
+<p class="fiches-intro">Ces fiches de médiation sur le climat ont été publiées en 2020 sur la première version du site <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a>, dont la page présente aussi les modules de cours et les outils interactifs. Elles sont restaurées ici à partir des archives ; certaines illustrations n'ont pas pu être retrouvées.</p>
+
+<div class="fiches-themes">
+{% for t in site.data.fiches_themes %}
+  <section class="fiches-theme">
+    <h3>{{ t.titre }}</h3>
+    <ul>
+    {% assign fs = site.fiches | where: "theme", t.id | sort: "date" %}
+    {% for f in fs %}<li><a href="{{ f.url | relative_url }}">{{ f.title }}</a></li>{% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</div>
+

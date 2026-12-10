@@ -32,10 +32,10 @@ description: Marie-Léa Pouliquen
     <span class="home-card-meta">→ Browse the resources</span>
   </a>
 
-  <a href="{{ '/blog/' | relative_url }}" class="home-card">
-    <h3>Blog</h3>
-    <p>Science communication articles and public talks (in French).</p>
-    <span class="home-card-meta">→ Read the blog</span>
+  <a href="{{ '/mediation-scientifique/' | relative_url }}" class="home-card">
+    <h3>Science communication</h3>
+    <p>Public talks, research summaries and climate science explainers (in French).</p>
+    <span class="home-card-meta">→ Explore</span>
   </a>
 
   <a href="{{ '/en/archives/' | relative_url }}" class="home-card">
@@ -46,7 +46,7 @@ description: Marie-Léa Pouliquen
 
 </div>
 
-## Latest blog news (in French)
+## Latest news (in French)
 
 <table class="news-table">
 {% assign sorted_news = site.news | sort: 'date' | reverse %}
@@ -55,7 +55,7 @@ description: Marie-Léa Pouliquen
     <td class="news-date">{{ item.date | date: "%-d %b %Y" }}</td>
     <td class="news-content">
       {% if item.title %}
-        <a href="{{ '/blog/' | relative_url }}#{{ item.date | date: '%Y-%m-%d' }}" class="news-title">{{ item.title }}</a>
+        <a href="{{ '/mediation-scientifique/' | relative_url }}#{{ item.date | date: '%Y-%m-%d' }}" class="news-title">{{ item.title }}</a>
       {% endif %}
       {% if item.venue %}<span class="news-venue">{{ item.venue }}</span>{% endif %}
     </td>
