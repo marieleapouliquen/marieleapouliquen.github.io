@@ -603,7 +603,7 @@
 .cn .acc.has-active .acc-panel { flex: 0 0 var(--acc-strip); }
 .cn .acc.has-active .acc-panel.is-active { flex: 1 1 auto; }
 /* Couverture cliquable (photo + nom) */
-.cn .acc-cover { all: unset; box-sizing: border-box; position: absolute; inset: 0; cursor: pointer; display: block;
+.cn .acc-cover { box-sizing: border-box; position: absolute; inset: 0; cursor: pointer; display: block; text-decoration: none; color: #fff; text-align: left;
   background-size: cover; background-position: center; }
 .cn .acc-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,77,77,0.78), rgba(14,77,77,0.05) 60%); transition: background 0.4s ease; }
 .cn .acc-cover:hover::after { background: linear-gradient(to top, rgba(14,77,77,0.88), rgba(14,77,77,0.15) 60%); }
@@ -627,7 +627,7 @@
 .cn .acc-inner { max-width: calc(var(--readw, 820px) + var(--acc-left)); padding: 2.4rem 2.5rem 3.5rem var(--acc-left); }
 .cn .acc-panel + .acc-panel .acc-inner { padding-left: max(2rem, calc(var(--acc-left) - var(--acc-strip))); max-width: calc(var(--readw, 820px) + var(--acc-left) - var(--acc-strip)); }
 .cn .acc-title { font-size: 1.9rem; margin: 0.2rem 0 1.6rem 0; }
-.cn .acc-close { all: unset; cursor: pointer; font-size: 0.9rem; color: var(--teal); margin-bottom: 1.4rem; display: inline-block; }
+.cn .acc-close { cursor: pointer; text-decoration: none; font-size: 0.9rem; color: var(--teal); margin-bottom: 1.4rem; display: inline-block; }
 .cn .acc-close:hover { text-decoration: underline; }
 .cn .acc-content .concept-card { background: #fff; }
 .cn .atelier-eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); margin: 0; }

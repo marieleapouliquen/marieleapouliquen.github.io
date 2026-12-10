@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<link rel="stylesheet" href="{{ '/assets/cap-nature/cap-nature.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/cap-nature/cap-nature.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <div class="cn">
   <header class="cn-header">
     <div class="cn-header-inner">
@@ -25,4 +25,4 @@ layout: default
 {{ content }}
 
 </div>
-<script src="{{ '/assets/cap-nature/js/wiki.js' | relative_url }}"></script>
+<script src="{{ '/assets/cap-nature/js/wiki.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
