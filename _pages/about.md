@@ -113,7 +113,7 @@ Ma thèse étudie les conditions dans lesquelles des technologies mobiles d'obse
 
 <div class="job-entry">
   <p class="job-period"><em>2020 — 2021</em></p>
-  <h4>Formatrice aux enjeux climatiques · Institut Supérieur de l'Environnement, Versailles</h4>
+  <h4>Fondatrice d'« Écosystème Terre Climat », micro-entreprise de formation aux enjeux climatiques et interventions en établissement supérieur</h4>
 </div>
 
 <div class="job-entry">
