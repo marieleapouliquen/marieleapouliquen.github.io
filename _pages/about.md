@@ -79,12 +79,6 @@ body_class: page-accordion
 <div class="job-entry">
   <p class="job-period"><em>2021 — 2024</em></p>
   <h4>Professeure de sciences environnementales · Ecole Américaine de Rennes (School Year Abroad)</h4>
-  <ul>
-    <li>Conception et enseignement du  <a href="{{ '/sya/' | relative_url }}">programme de sciences environnementales</a> (~300 h annuelles)</li>
-    <li>Encadrement des projets de recherche <em>Capstone</em></li>
-    <li>Co-organisation des sorties pédagogiques hebdomadaires et coordination du club de sciences</li>
-    <li>Conseillère pédagogique (<em>Academic Advisor</em>)</li>
-  </ul>
 </div>
 
 <div class="job-entry">
@@ -99,7 +93,7 @@ body_class: page-accordion
 
 <div class="job-entry">
   <p class="job-period"><em>2014 — 2017</em></p>
-  <h4>Diplôme d'ingénieure généraliste · Institut Mines-Télécom Nord Europe</h4>
+  <h4>Diplôme d'ingénieure généraliste · Institut Mines-Télécom Nord Europe (Mines Douai)</h4>
 </div>
 
 </div>
