@@ -5,7 +5,7 @@ title: ""
 description: "Module 3 — Océanographie : portrait de l'océan, circulation thermohaline et formation des courants marins. Diaporama de cours Terra Klima."
 ---
 
-<p style="margin-bottom:1.2rem;"><a href="{{ '/enseignement/' | relative_url }}">← Retour à la page Enseignement</a></p>
+<p style="margin-bottom:1.2rem;"><a href="{{ '/terra-klima/' | relative_url }}">← Retour à la page Terra Klima</a></p>
 
 {% include tks-open.html id="tks-oceano" title="Océanographie" subtitle="Portrait de l'océan et circulation marine" badge="Module 3" %}
 

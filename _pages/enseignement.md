@@ -29,56 +29,7 @@ description: Cours et ressources pédagogiques
   </a>
 </div>
 
-## Initiation à la Climatologie · Niveau débutant / Tout public
-
-<div class="course-downloads">
-  <a href="{{ '/terra-klima/climatologie/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 1</span>
-    <span class="download-title">Climatologie</span>
-    <span class="download-meta">Le système climatique</span>
-  </a>
-  <a href="{{ '/terra-klima/meteorologie/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 2</span>
-    <span class="download-title">Météorologie</span>
-    <span class="download-meta">Portrait de l'atmosphère</span>
-  </a>
-  <a href="{{ '/terra-klima/oceanographie/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 3</span>
-    <span class="download-title">Océanographie</span>
-    <span class="download-meta">Portrait de l'océan</span>
-  </a>
-  <a href="{{ '/terra-klima/negociations-et-prevision/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 4</span>
-    <span class="download-title">Changement climatique </span>
-    <span class="download-meta">Négociations climatiques · Prévoir le climat futur</span>
-  </a>
-</div>
-
-## Outils interactifs
-
-Ces deux simulateurs conçus spécifiquement pour la formation vous permettent de manipuler vous-même des modèles climatiques simplifiés. 
-
-<div class="terra-cards">
-
-  <a href="{{ '/terra-klima/planetes-boucle-dor/' | relative_url }}" class="terra-card">
-    <div class="terra-card-image" style="background-image: url('{{ '/assets/img/terra-klima-1.jpg' | relative_url }}');"></div>
-    <div class="terra-card-content">
-      <span class="terra-card-num">Modèle 1</span>
-      <h3>Les planètes Boucle d'Or</h3>
-      <p>Quels paramètres déterminent la température globale d'une planète ? Un simulateur d'équilibre radiatif planétaire pour explorer le rôle de la distance au Soleil et de l'albédo.</p>
-    </div>
-  </a>
-
-  <a href="{{ '/terra-klima/co2-rechauffement/' | relative_url }}" class="terra-card">
-    <div class="terra-card-image" style="background-image: url('{{ '/assets/img/terra-klima-2.jpg' | relative_url }}');"></div>
-    <div class="terra-card-content">
-      <span class="terra-card-num">Modèle 2</span>
-      <h3>Émissions de CO₂ et réchauffement</h3>
-      <p>Projection des trajectoires climatiques à l'horizon 2100 selon différents scénarios d'émissions et différentes dates de zéro émissions nettes.</p>
-    </div>
-  </a>
-
-</div>
+<p class="teaching-note">Les modules d'initiation à la climatologie et les outils interactifs sont désormais sur la page <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a>, le projet de médiation sur le climat auquel ils appartiennent.</p>
 
 ## Ressources externes
 

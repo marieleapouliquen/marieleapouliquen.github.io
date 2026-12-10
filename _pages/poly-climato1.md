@@ -5,7 +5,7 @@ title: ""
 description: "Module 1 — Climatologie : les climats de la planète, les climats du passé, le bilan radiatif, l'effet de serre, le cycle du carbone et le changement climatique. Diaporama de cours Terra Klima."
 ---
 
-<p style="margin-bottom:1.2rem;"><a href="{{ '/enseignement/' | relative_url }}">← Retour à la page Enseignement</a></p>
+<p style="margin-bottom:1.2rem;"><a href="{{ '/terra-klima/' | relative_url }}">← Retour à la page Terra Klima</a></p>
 
 {% include tks-open.html title="Climatologie" subtitle="Physique du climat, du bilan radiatif au changement climatique" badge="Module 1" %}
 

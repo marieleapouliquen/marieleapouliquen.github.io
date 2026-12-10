@@ -38,7 +38,7 @@ description: Marie-Léa Pouliquen
 
   <a href="{{ '/archives/' | relative_url }}" class="home-card">
     <h3>Archives</h3>
-    <p>Mes anciens sites pédagogiques : Terra Klima, Enviro'SYA et Géosons (2021-2024).</p>
+    <p>Le projet de médiation Terra Klima et mes anciens sites pédagogiques : Terra Klima, Enviro'SYA et Géosons (2020-2024).</p>
     <span class="home-card-meta">→ Parcourir les archives</span>
   </a>
 

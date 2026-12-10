@@ -5,7 +5,7 @@ title: ""
 description: "Module 2 — Météorologie : l'atmosphère, la pression, cyclones et anticyclones, force de Coriolis et circulation atmosphérique générale. Diaporama de cours Terra Klima."
 ---
 
-<p style="margin-bottom:1.2rem;"><a href="{{ '/enseignement/' | relative_url }}">← Retour à la page Enseignement</a></p>
+<p style="margin-bottom:1.2rem;"><a href="{{ '/terra-klima/' | relative_url }}">← Retour à la page Terra Klima</a></p>
 
 {% include tks-open.html id="tks-meteo" title="Météorologie" subtitle="L'atmosphère, la pression et la circulation générale" badge="Module 2" %}
 

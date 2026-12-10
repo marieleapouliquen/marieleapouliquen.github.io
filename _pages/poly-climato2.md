@@ -5,7 +5,7 @@ title: ""
 description: "Module 4 — Climatologie : chronologie des négociations climatiques et prévision du climat futur. Diaporama de cours Terra Klima."
 ---
 
-<p style="margin-bottom:1.2rem;"><a href="{{ '/enseignement/' | relative_url }}">← Retour à la page Enseignement</a></p>
+<p style="margin-bottom:1.2rem;"><a href="{{ '/terra-klima/' | relative_url }}">← Retour à la page Terra Klima</a></p>
 
 {% include tks-open.html id="tks-climato2" title="Négociations &amp; prévision" subtitle="Chronologie des négociations climatiques et climat futur" badge="Module 4" %}
 
