@@ -68,7 +68,7 @@ body_class: page-accordion
 
 <div class="job-entry">
   <p class="job-period"><em>2024 — auj.</em></p>
-  <h4>Doctorante en Sciences de l'Environnement · CNRS · Université de Rennes</h4>
+  <h4>Doctorante en Sciences de la Terre et de l'Environnement · Université de Rennes (Géosciences Rennes)</h4>
 </div>
 
 <div class="job-entry">
@@ -88,8 +88,8 @@ body_class: page-accordion
 </div>
 
 <div class="job-entry">
-  <p class="job-period"><em>2020 — 2021</em></p>
-  <h4>Fondatrice d'« Écosystème Terre Climat », micro-entreprise de formation aux enjeux climatiques et interventions en établissement supérieur</h4>
+  <p class="job-period"><em>2019 — 2021</em></p>
+  <h4>Fondatrice de Terra Klima (« Écosystème Terre Climat »), micro-entreprise de médiation scientifique · Interventions sur le climat dans le supérieur</h4>
 </div>
 
 <div class="job-entry">

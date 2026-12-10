@@ -13,7 +13,7 @@ description: "Terra Klima : projet de médiation sur le climat. Comprendre le sy
   </div>
 </div>
 
-Terra Klima est le projet de médiation sur le climat que j'ai lancé en 2020. Il vise à faire passer d'une vision passive des enjeux environnementaux à une connaissance des processus climatiques fondamentaux, et à un décryptage des causes et des conséquences du changement climatique. Les modules s'adressent à un public débutant, sans prérequis.
+Terra Klima est la micro-entreprise de médiation scientifique sur le climat que j'ai créée en 2019 et animée jusqu'en 2021. Elle visait à faire passer d'une vision passive des enjeux environnementaux à une connaissance des processus climatiques fondamentaux, et à un décryptage des causes et des conséquences du changement climatique. Les modules s'adressent à un public débutant, sans prérequis.
 
 La première version du site terraklima.fr (2020-2021) en était le support. Je l'ai ensuite remanié avec le contenu des cours donnés à School Year Abroad : cette seconde version est consultable dans les <a href="{{ '/archives/' | relative_url }}">archives</a>.
 
