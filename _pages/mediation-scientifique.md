@@ -14,7 +14,7 @@ description: Le changement climatique en bref et conférences
 {% for b in serie %}  <li><a href="{{ b.url | relative_url }}">{{ b.title }}</a></li>
 {% endfor %}</ol>
 
-## Conférences
+## Conférences grand public
 
 <div class="blog-list">
 {% assign items = site.news | sort: 'date' | reverse %}
