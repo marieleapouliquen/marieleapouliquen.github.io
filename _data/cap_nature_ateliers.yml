@@ -23,15 +23,3 @@
   toc:
     - id: micro-enjeu
       label: "Pourquoi s'intéresser à la chaleur ?"
-    - id: micro-objectifs
-      label: "Objectifs pédagogiques"
-    - id: micro-outils
-      label: "Voir la chaleur : la caméra thermique"
-    - id: micro-preparation
-      label: "Avant l'atelier"
-    - id: micro-deroulement
-      label: "Déroulement de l'atelier"
-    - id: micro-physique
-      label: "Concepts de physique (pour aller + loin)"
-    - id: micro-ressources
-      label: "Ressources"
