@@ -710,5 +710,13 @@
 .cn .acc-panel.is-leaving .acc-cover { opacity: 0; }
 
 /* Titres de page au même niveau sur les 3 pages Cap Nature (même écart sous le sous-menu) */
-.cn .cn-site-main > section:first-of-type { padding-top: 2rem !important; }
+.cn .cn-site-main > section:first-of-type:not(#partenaires) { padding-top: 2rem !important; }
 .cn .page-wrapper--single { padding-top: 4rem; }
+
+/* Bloc partenaires identique sur les 3 pages : même espace au-dessus, même filet, mêmes marges */
+.cn #partenaires { margin: 3rem 0 0 0 !important; padding: 2.5rem 0 3rem 0 !important; border-top: 1px solid var(--color-border); }
+.cn .acc + #partenaires, .cn .acc ~ #partenaires { margin-top: 3rem !important; }
+.cn .page-wrapper--single { padding-bottom: 0; }
+.cn .cn-site-main > section.section-full-bleed:has(+ #partenaires) { padding-bottom: 0 !important; }
+.cn .gallery-page { padding-bottom: 0; margin-bottom: 0; }
+.cn .gallery-page .cn-gallery { margin-bottom: -2rem; }
