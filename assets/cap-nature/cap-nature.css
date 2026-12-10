@@ -622,3 +622,14 @@
 
 /* Page sans sommaire latéral (Partenaires) */
 .cn .page-wrapper--single { grid-template-columns: minmax(0, 1fr); }
+
+/* Page Partenaires : liste simple, alignée sur le titre */
+.cn .partners .partners-group { margin: 2.2rem 0 0 0; padding-top: 1.6rem; border-top: 1px solid var(--color-border); }
+.cn .partners .partners-group h2 { margin: 0 0 1rem 0; font-size: 1.35rem; }
+.cn .partners .partners-list { list-style: none; margin: 0; padding: 0; }
+.cn .partners .partners-list li { margin: 0 0 0.9rem 0; padding: 0; }
+.cn .partners .partners-list li::before { content: none; }
+.cn .partners .partners-list a { font-family: var(--font-serif); font-size: 1.12rem; color: var(--teal-dark); text-decoration: none; }
+.cn .partners .partners-list a:hover { text-decoration: underline; }
+.cn .partners .partners-list span { display: block; margin-top: 0.15rem; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); }
+.cn .partners .page-lead + .partners-group { border-top: none; margin-top: 1.2rem; padding-top: 0.6rem; }
