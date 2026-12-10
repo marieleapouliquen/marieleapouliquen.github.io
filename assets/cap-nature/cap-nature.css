@@ -708,3 +708,7 @@
 .cn .acc[style*="height"] { overflow: hidden; }
 .cn .acc-panel.is-leaving .acc-content { opacity: 0; transition: opacity 0.35s ease; animation: none; }
 .cn .acc-panel.is-leaving .acc-cover { opacity: 0; }
+
+/* Titres de page au même niveau sur les 3 pages Cap Nature (même écart sous le sous-menu) */
+.cn .cn-site-main > section:first-of-type { padding-top: 2rem !important; }
+.cn .page-wrapper--single { padding-top: 4rem; }
