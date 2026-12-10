@@ -7,7 +7,7 @@ title: ""
 description: Marie-Léa Pouliquen
 ---
 
-<a href="{{ '/en/about/' | relative_url }}" class="home-identity" title="About" aria-label="Go to the About page">
+<a href="{{ '/en/about/' | relative_url }}" class="home-identity" title="About me" aria-label="Go to the About me page">
   <header class="home-name">
     <h1>Marie-Léa Pouliquen</h1>
   </header>
