@@ -589,3 +589,7 @@
   opacity: 1;
 }
 
+
+/* Blocs ouverts (anciens dépliants) */
+.cn .cn-block { margin: 2.2rem 0 0 0; }
+.cn .cn-block > h3 { margin-top: 0; }
