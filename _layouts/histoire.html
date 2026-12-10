@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{%- assign serie = site.histoire | sort: "ordre" -%}
+<p class="fiche-back"><a href="{{ '/mediation-scientifique/' | relative_url }}#histoire">← Une histoire de la crise climatique</a></p>
+<p class="fiche-eyebrow">Une histoire de la crise climatique · {{ page.ordre }} / {{ serie.size }}</p>
+
+<div class="fiche-body">
+{{ content }}
+</div>
+
+<p class="fiche-note">Billet publié sur terraklima.fr en {{ page.date | date: "%Y" }}, restauré à partir des archives. Certaines illustrations n'ont pas pu être retrouvées.</p>
+
+<nav class="fiche-nav" aria-label="Billets de la série">
+{%- for f in serie -%}
+  {%- if f.url == page.url -%}
+    {%- assign i_prev = forloop.index0 | minus: 1 -%}{%- assign i_next = forloop.index0 | plus: 1 -%}
+    {%- unless forloop.first -%}{%- assign prev = serie[i_prev] -%}<a class="fiche-prev" href="{{ prev.url | relative_url }}">← {{ prev.title }}</a>{%- endunless -%}
+    {%- unless forloop.last -%}{%- assign next = serie[i_next] -%}<a class="fiche-next" href="{{ next.url | relative_url }}">{{ next.title }} →</a>{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+</nav>

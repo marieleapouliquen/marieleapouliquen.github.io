@@ -34,7 +34,7 @@ description: Marie-Léa Pouliquen
 
   <a href="{{ '/mediation-scientifique/' | relative_url }}" class="home-card">
     <h3>Science communication</h3>
-    <p>Public talks, research summaries and climate science explainers (in French).</p>
+    <p>Public talks, research summaries and a history of the climate crisis (in French).</p>
     <span class="home-card-meta">→ Explore</span>
   </a>
 
