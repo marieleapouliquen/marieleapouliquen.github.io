@@ -24,7 +24,9 @@
     var acc = document.querySelector('[data-acc]');
     if (!acc) return;
     var panels = acc.querySelectorAll('.acc-panel');
-    function activate(id, scroll) {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var busy = false;
+    function setState(id) {
       acc.classList.toggle('has-active', !!id);
       panels.forEach(function (p) {
         var on = p.id === id;
@@ -32,19 +34,56 @@
         p.querySelector('.acc-cover').setAttribute('aria-expanded', on ? 'true' : 'false');
       });
       history.replaceState(null, '', id ? '#' + id : location.pathname);
-      if (scroll && acc.getBoundingClientRect().top < 0) acc.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    // Transition en douceur : le contenu affiché s'efface, la hauteur de l'accordéon glisse vers la nouvelle,
+    // puis le nouveau contenu apparaît en fondu (pas de saut brusque d'un atelier à l'autre).
+    function go(id) {
+      var current = acc.querySelector('.acc-panel.is-active');
+      if (busy || (current && current.id === id) || (!current && !id)) return;
+      var narrow = window.matchMedia('(max-width: 800px)').matches;
+      if (reduce) { setState(id); return; }
+      if (narrow) {                                      // mobile : ateliers empilés, simple fondu
+        if (current) current.classList.add('is-leaving');
+        setTimeout(function () { if (current) current.classList.remove('is-leaving'); setState(id); }, current ? 300 : 0);
+        return;
+      }
+      busy = true;
+      var startH = acc.offsetHeight;
+      acc.style.height = startH + 'px';
+      if (current) current.classList.add('is-leaving');
+      setTimeout(function () {
+        if (current) current.classList.remove('is-leaving');
+        setState(id);                                    // 1) les largeurs glissent, hauteur figée
+        if (acc.getBoundingClientRect().top < 0) acc.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        var target = id ? document.getElementById(id) : panels[0];
+        var done = false;
+        function grow() {                                // 2) puis la hauteur glisse vers celle du nouveau contenu
+          if (done) return; done = true;
+          target.removeEventListener('transitionend', onEnd);
+          acc.style.height = 'auto';
+          var endH = acc.offsetHeight;
+          acc.style.height = startH + 'px';
+          acc.offsetHeight;                              // force le recalcul avant l'animation
+          acc.classList.add('is-resizing');
+          acc.style.height = endH + 'px';
+          setTimeout(function () { acc.classList.remove('is-resizing'); acc.style.height = ''; busy = false; }, 750);
+        }
+        function onEnd(e) { if (e.target === target && e.propertyName.indexOf('flex') === 0) grow(); }
+        target.addEventListener('transitionend', onEnd);
+        setTimeout(grow, 2600);                          // filet de sécurité
+      }, current ? 380 : 0);
     }
     acc.addEventListener('click', function (e) {
       var open = e.target.closest('[data-open]');
-      if (open) { e.preventDefault(); activate(open.getAttribute('data-open'), true); return; }
-      if (e.target.closest('[data-close]')) { e.preventDefault(); activate(null, true); }
+      if (open) { e.preventDefault(); go(open.getAttribute('data-open')); return; }
+      if (e.target.closest('[data-close]')) { e.preventDefault(); go(null); }
     });
     // Adresse directe : /cap-nature/#bioacoustique ou #microclimat (et ancres internes)
     var h = location.hash.replace('#', '');
     if (h) {
       var el = document.getElementById(h);
       var panel = el && el.closest('.acc-panel');
-      if (panel) activate(panel.id, true);
+      if (panel) { setState(panel.id); acc.scrollIntoView({ block: 'start' }); }
     }
   })();
 </script>
