@@ -47,4 +47,6 @@ description: "Pourquoi reconnecter les jeunes au vivant : enjeux et références
     </div>
   </section>
 
+  {% include cap-nature/partenaires.html %}
+
 </div>

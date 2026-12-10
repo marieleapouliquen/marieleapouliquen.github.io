@@ -23,3 +23,7 @@ description: "Les Ateliers Cap Nature en images : sorties d'écoute et d'observa
     </div>
   </div>
 </div>
+
+<div class="cn-site-main">
+  {% include cap-nature/partenaires.html %}
+</div>

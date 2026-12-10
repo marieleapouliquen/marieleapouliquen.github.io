@@ -22,20 +22,6 @@ title: "Les Ateliers Cap Nature"
 
 {% include cap-nature/accordeon.html %}
 
-  <section id="partenaires" class="section-full-bleed" style="background-color: #ffffff; padding: 3rem 0 3rem 0; margin: 0;">
-    <div class="cn-container">
-      <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
-        <h2 style="margin-top: 0;">Partenaires</h2>
-        <div class="partner-banner">
-          <img src="{{ '/assets/cap-nature/img/logos/geos.png' | relative_url }}" alt="Géosciences Rennes">
-          <img src="{{ '/assets/cap-nature/img/logos/univ-rennes.png' | relative_url }}" alt="Université de Rennes">
-          <img src="{{ '/assets/cap-nature/img/logos/cnrs.png' | relative_url }}" alt="CNRS">
-          <img src="{{ '/assets/cap-nature/img/logos/cdb.png' | relative_url }}" alt="Collège Doctoral de Bretagne">
-          <img src="{{ '/assets/cap-nature/img/logos/interreg.png' | relative_url }}" alt="Interreg North Sea — Blue Transition">
-          <img src="{{ '/assets/cap-nature/img/logos/terraforma.png' | relative_url }}" alt="Terra Forma">
-        </div>
-      </div>
-    </div>
-  </section>
+  {% include cap-nature/partenaires.html %}
 
 </div>
