@@ -633,3 +633,12 @@
 .cn .partners .partners-list a:hover { text-decoration: underline; }
 .cn .partners .partners-list span { display: block; margin-top: 0.15rem; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); }
 .cn .partners .page-lead + .partners-group { border-top: none; margin-top: 1.2rem; padding-top: 0.6rem; }
+
+/* Page « En images » : galerie en colonnes, sans recadrage */
+.cn .gallery-page { max-width: var(--max-width, 1150px); }
+.cn .cn-gallery { column-count: 3; column-gap: 1rem; margin-top: 1.5rem; }
+.cn .cn-gallery-item { display: block; margin: 0 0 1rem 0; break-inside: avoid; border-radius: 4px; overflow: hidden; border: 1px solid var(--color-border); }
+.cn .cn-gallery-item img { display: block; width: 100%; height: auto; transition: transform 0.3s ease; }
+.cn .cn-gallery-item:hover img { transform: scale(1.02); }
+@media (max-width: 900px) { .cn .cn-gallery { column-count: 2; } }
+@media (max-width: 560px) { .cn .cn-gallery { column-count: 1; } }
