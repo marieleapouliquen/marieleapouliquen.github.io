@@ -1,0 +1,23 @@
+# English menu (pages under /en/). Order = display order in the header.
+
+- title: Home
+  url: /en/
+
+- title: About
+  url: /en/about/
+
+- title: Publications
+  url: /en/publications/
+
+- title: Teaching
+  url: /en/teaching/
+
+- title: Blog (FR)
+  url: /blog/
+
+- title: Archives
+  url: /en/archives/
+
+- title: 2024-27 Cap Nature
+  url: https://marieleapouliquen.github.io/wiki-cap-nature/
+  external: true

@@ -1,4 +1,6 @@
 ---
+lang: fr
+ref: archives
 layout: default
 permalink: /archives/
 title: Archives

@@ -1,4 +1,6 @@
 ---
+lang: fr
+ref: about
 layout: default
 permalink: /about/
 title: ""

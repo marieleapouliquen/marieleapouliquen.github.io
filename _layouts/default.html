@@ -1,5 +1,14 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+{%- assign lang = page.lang | default: site.lang -%}
+{%- if lang == "en" -%}
+  {%- assign nav = site.data.navigation_en -%}{%- assign home_url = "/en/" -%}{%- assign other_lang = "fr" -%}
+{%- else -%}
+  {%- assign nav = site.data.navigation -%}{%- assign home_url = "/" -%}{%- assign other_lang = "en" -%}
+{%- endif -%}
+{%- assign other_page = nil -%}
+{%- if page.ref -%}{%- assign other_page = site.pages | where: "ref", page.ref | where: "lang", other_lang | first -%}{%- endif -%}
+{%- if other_page -%}{%- assign other_url = other_page.url -%}{%- elsif other_lang == "en" -%}{%- assign other_url = "/en/" -%}{%- else -%}{%- assign other_url = "/" -%}{%- endif -%}
+<html lang="{{ lang }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,19 +24,22 @@
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
 
+  {% if other_page %}<link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ other_lang }}" href="{{ other_page.url | absolute_url }}">{% endif %}
+
   {% feed_meta %}
 </head>
 <body>
 
   <header class="site-header">
     <div class="container header-inner">
-      {% unless page.url == '/' %}
-        <a href="{{ '/' | relative_url }}" class="site-brand">{{ site.title }}</a>
+      {% unless page.url == home_url %}
+        <a href="{{ home_url | relative_url }}" class="site-brand">{{ site.title }}</a>
       {% else %}
-        <a href="{{ '/' | relative_url }}" class="site-brand site-brand-hidden" aria-label="{{ site.title }}"></a>
+        <a href="{{ home_url | relative_url }}" class="site-brand site-brand-hidden" aria-label="{{ site.title }}"></a>
       {% endunless %}
-      <nav class="site-nav" aria-label="Navigation principale">
-        {% for item in site.data.navigation %}
+      <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}Navigation principale{% endif %}">
+        {% for item in nav %}
           {% if item.external %}
             <a href="{{ item.url }}" target="_blank" rel="noopener" class="nav-external">{{ item.title }} <span class="nav-arrow">↗</span></a>
           {% else %}
@@ -36,6 +48,10 @@
                {% if current == item.url %}class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
           {% endif %}
         {% endfor %}
+        <span class="lang-switch">
+          {% if lang == "en" %}<a href="{{ other_url | relative_url }}" lang="fr" hreflang="fr" title="Version française">FR</a> | <span class="lang-current" aria-current="true">EN</span>
+          {% else %}<span class="lang-current" aria-current="true">FR</span> | <a href="{{ other_url | relative_url }}" lang="en" hreflang="en" title="English version">EN</a>{% endif %}
+        </span>
       </nav>
     </div>
   </header>
@@ -57,7 +73,7 @@
   <footer class="site-footer">
     <div class="container">
       <p>© {{ site.time | date: '%Y' }} {{ site.author.name }} —
-        <a href="{{ '/licence/' | relative_url }}">Tous droits réservés</a> </p>
+        <a href="{{ '/licence/' | relative_url }}">{% if lang == "en" %}All rights reserved{% else %}Tous droits réservés{% endif %}</a> </p>
     </div>
   </footer>
   

@@ -1,4 +1,6 @@
 ---
+lang: fr
+ref: home
 layout: default
 permalink: /
 title: ""
