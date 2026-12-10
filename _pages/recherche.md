@@ -40,6 +40,11 @@ Ma thèse explore cette question à la croisée de la sociologie, de la psycholo
   </a>
 </div>
 
+## Publications
 
-
-  
+<div class="publication">
+  <p class="pub-title">Making microclimates visible: an infrared thermography field activity to support climate learning and nature connectedness on an urban campus</p>
+  <p class="pub-authors">Pouliquen, M.-L. (2026)</p>
+  <p class="pub-venue">Journal of Geoscience Education, 1–10</p>
+  <a class="external-link" href="https://doi.org/10.1080/10899995.2026.2752391" target="_blank" rel="noopener">doi:10.1080/10899995.2026.2752391 ↗</a>
+</div>
