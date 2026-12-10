@@ -89,12 +89,12 @@ body_class: page-accordion
 
 <div class="job-entry">
   <p class="job-period"><em>2019 — 2021</em></p>
-  <h4>Fondatrice de Terra Klima (« Écosystème Terre Climat »), micro-entreprise de médiation scientifique · Interventions sur le climat dans le supérieur</h4>
+  <h4>Fondatrice de Terra Klima, micro-entreprise de médiation scientifique · Interventions sur le climat dans le supérieur</h4>
 </div>
 
 <div class="job-entry">
   <p class="job-period"><em>2017 — 2020</em></p>
-  <h4>Diplôme de l'École Normale Supérieure (Ulm), Paris · MSc Sciences de l'Océan, de l'Atmosphère et du Climat</h4>
+  <h4>Diplôme de l'École Normale Supérieure (Ulm), Paris · Master 1 et 2 Sciences de l'Océan, de l'Atmosphère et du Climat, parcours Météorologie, Océanographie, Climat et Observations Spatiales (SOAC, MOCIS) · Mineure Environnement (CERES, ENS)</h4>
 </div>
 
 <div class="job-entry">
