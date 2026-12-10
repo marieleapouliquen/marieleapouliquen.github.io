@@ -14,7 +14,7 @@ body_class: page-accordion
 
     <p>Diplômée de l'<strong>Institut Mines-Télécom Nord Europe</strong> (ex-École des Mines de Douai) et de l'<strong>ENS Ulm</strong> (Master Sciences de l'Océan, de l'Atmosphère et du Climat), j'ai d'abord exercé dans l'éducation à la transition écologique : conception d'une formation pour l'<strong>Institut Supérieur de l'Environnement</strong>, puis trois ans comme <strong>enseignante à temps plein</strong> à l'<a href="{{ '/sya/' | relative_url }}">École Américaine de Rennes</a> (School Year Abroad), où j'ai élaboré et mis en œuvre un curriculum complet en sciences environnementales.</p>
 
-    <p>Actuellement, je prépare un <strong>doctorat en Sciences Environnementales</strong> à l'<strong>Université de Rennes</strong> (Géosciences Rennes, UMR 6118). Cette recherche analyse comment se construit la relation à la nature chez les adolescent·e·s et jeunes adultes, à l'heure de l'urbanisation croissante et de la numérisation des loisirs.</p>
+    <p>Actuellement, je prépare un <strong>doctorat en Sciences Environnementales</strong> à l'<strong>Université de Rennes</strong> (Géosciences Rennes, UMR 6118).</p>
 
   </div>
 
@@ -39,9 +39,9 @@ body_class: page-accordion
 
 <h2 id="recherche">Projet doctoral (2024 — auj.)</h2>
 
-### Comment les 15-25 ans se relient-ils aujourd’hui au vivant, à l’heure où les expériences directes de nature se raréfient et où le numérique s’invite partout ?
+### Comment concevoir des situations d'observation environnementale dans lesquelles les instruments scientifiques deviennent des médiateurs de l'expérience, de la connaissance et de la relation aux milieux ?
 
-Ma thèse explore cette question à la croisée de la sociologie, de la psychologie environnementale et de l’écologie sensorielle.
+Ma thèse étudie les conditions dans lesquelles des technologies mobiles d'observation environnementale peuvent devenir des médiateurs de l'expérience, de la connaissance et de la relation aux milieux urbains. Elle cherche à savoir dans quelle mesure, et à quelles conditions méthodologiques, instrumentales et didactiques, leur utilisation dans des démarches d'investigation sur le terrain permet de renouveler l'expérience de la nature urbaine, de soutenir la compréhension des processus écologiques et de contribuer à la connexion au vivant chez les 15–25 ans.
 
 ### Axes de recherche
 
