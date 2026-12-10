@@ -1,0 +1,51 @@
+<div class="acc" data-acc>
+{% for a in site.data.cap_nature_ateliers %}
+  <section class="acc-panel" id="{{ a.id }}">
+    <button type="button" class="acc-cover" data-open="{{ a.id }}" aria-expanded="false" aria-controls="{{ a.id }}-contenu" style="background-image: url('{{ a.image | relative_url }}');">
+      <span class="acc-label">
+        <span class="acc-label-name">{{ a.nom }}</span>
+        <span class="acc-label-cta">Découvrir l'atelier →</span>
+      </span>
+      <span class="visually-hidden">{{ a.alt }}</span>
+    </button>
+    <div class="acc-content" id="{{ a.id }}-contenu">
+      <div class="acc-inner">
+        <button type="button" class="acc-close" data-close>← Les deux ateliers</button>
+        <p class="atelier-eyebrow">{{ a.nom }}</p>
+        <h2 class="acc-title">{{ a.titre }}</h2>
+        {% include cap-nature/atelier-{{ a.id }}.html %}
+      </div>
+    </div>
+  </section>
+{% endfor %}
+</div>
+
+<script>
+  (function () {
+    var acc = document.querySelector('[data-acc]');
+    if (!acc) return;
+    var panels = acc.querySelectorAll('.acc-panel');
+    function activate(id, scroll) {
+      acc.classList.toggle('has-active', !!id);
+      panels.forEach(function (p) {
+        var on = p.id === id;
+        p.classList.toggle('is-active', on);
+        p.querySelector('.acc-cover').setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+      history.replaceState(null, '', id ? '#' + id : location.pathname);
+      if (scroll) acc.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    acc.addEventListener('click', function (e) {
+      var open = e.target.closest('[data-open]');
+      if (open) { activate(open.getAttribute('data-open'), true); return; }
+      if (e.target.closest('[data-close]')) activate(null, true);
+    });
+    // Adresse directe : /cap-nature/#bioacoustique ou #microclimat (et ancres internes)
+    var h = location.hash.replace('#', '');
+    if (h) {
+      var el = document.getElementById(h);
+      var panel = el && el.closest('.acc-panel');
+      if (panel) activate(panel.id, true);
+    }
+  })();
+</script>

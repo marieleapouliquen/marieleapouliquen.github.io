@@ -1,4 +1,4 @@
-# Les deux ateliers Cap Nature (page /cap-nature/ateliers/). Contenu détaillé : _includes/cap-nature/atelier-<id>.html
+# Les deux ateliers Cap Nature (accordéon de la page /cap-nature/, _includes/cap-nature/accordeon.html). Contenu détaillé : _includes/cap-nature/atelier-<id>.html
 - id: bioacoustique
   nom: "Atelier Bioacoustique"
   titre: "À l'écoute des oiseaux et du paysage sonore"

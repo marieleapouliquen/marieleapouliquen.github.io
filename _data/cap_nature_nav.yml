@@ -1,7 +1,7 @@
 # Sous-menu des pages Cap Nature (/cap-nature/)
-- title: Présentation
-  url: /cap-nature/
 - title: Les Ateliers
-  url: /cap-nature/ateliers/
+  url: /cap-nature/
+- title: Reconnecter les jeunes à la nature
+  url: /cap-nature/reconnecter-les-jeunes-a-la-nature/
 - title: En images
   url: /cap-nature/en-images/
