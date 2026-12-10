@@ -12,9 +12,9 @@ body_class: page-accordion
 
   <div class="about-narrative">
 
-    <p>Diplômée de l'<strong>Institut Mines-Télécom Nord Europe</strong> (ex-École des Mines de Douai) et de l'<strong>ENS Ulm</strong> (Master Sciences de l'Océan, de l'Atmosphère et du Climat), j'ai d'abord exercé dans l'éducation à la transition écologique : conception d'une formation pour l'<strong>Institut Supérieur de l'Environnement</strong>, puis trois ans comme <strong>enseignante à temps plein</strong> à l'<a href="{{ '/sya/' | relative_url }}">École Américaine de Rennes</a> (School Year Abroad), où j'ai élaboré et mis en œuvre un curriculum complet en sciences environnementales.</p>
+    <p>Diplômée de l'<strong>Institut Mines-Télécom Nord Europe</strong> (ex-École des Mines de Douai) et de l'<strong>ENS Ulm</strong> (Master Sciences de l'Océan, de l'Atmosphère et du Climat), j'ai d'abord exercé dans l'éducation à la transition écologique : conception d'une formation pour l'<strong>Institut Supérieur de l'Environnement</strong>, puis trois ans comme <strong>enseignante à temps plein</strong> à l'<a href="{{ '/sya/' | relative_url }}">École Américaine de Rennes</a> (School Year Abroad), où j'ai élaboré et mis en œuvre un curriculum complet en sciences environnementales. Je prépare actuellement un <strong>doctorat en Sciences de la Terre et de l'Environnement</strong> à l'<strong>Université de Rennes</strong> (Géosciences Rennes), en collaboration avec la <strong>Station d'Écologie Théorique et Expérimentale de Moulis</strong>.</p>
 
-    <p>Actuellement, je prépare un <strong>doctorat en Sciences Environnementales</strong> à l'<strong>Université de Rennes</strong> (Géosciences Rennes, UMR 6118).</p>
+    <p>À l'heure où l'exposition quotidienne à la nature se raréfie du fait de l'urbanisation et de la numérisation des loisirs, ma thèse étudie les conditions dans lesquelles des technologies mobiles peuvent contribuer à renouveler l’expérience de la nature, soutenir la compréhension des processus écologiques et contribuer à la connexion au vivant, en contexte urbain.</p>
 
   </div>
 
@@ -37,11 +37,7 @@ body_class: page-accordion
 
 </div>
 
-<h2 id="recherche">Projet doctoral (2024 — auj.)</h2>
-
-A l'heure où l'exposition quotidienne à la nature se raréfie du fait de l'urbanisation et de la numérisation des loisirs, ma thèse étudie les conditions dans lesquelles des technologies mobiles peuvent contribuer à renouveler l’expérience de la nature, soutenir la compréhension des processus écologiques et contribuer à la connexion au vivant, en contexte urbain.
-
-<div class="wiki-cta-wrapper">
+<div class="wiki-cta-wrapper" id="recherche">
   <a href="https://marieleapouliquen.github.io/wiki-cap-nature/" target="_blank" rel="noopener" class="wiki-cta">
     Accéder au Wiki du projet
     <span class="wiki-cta-arrow">↗</span>
