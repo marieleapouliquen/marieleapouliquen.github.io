@@ -18,7 +18,7 @@ description: Marie-Léa Pouliquen
 
 <div class="home-cards home-cards--4">
 
-  <a href="{{ '/recherche/' | relative_url }}" class="home-card">
+  <a href="{{ '/about/#recherche' | relative_url }}" class="home-card">
     <h3>Recherche</h3>
     <p>Thèse <em>Cap Nature</em> et publications.</p>
     <span class="home-card-meta">→ Voir mes travaux</span>
