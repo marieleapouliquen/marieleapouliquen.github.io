@@ -5,7 +5,6 @@ ordre: 3
 permalink: /mediation-scientifique/histoire-du-climat/la-theorie-astronomique-des-climats/
 ---
 
-
 Suite aux travaux d’Agassiz, des études menées sur les moraines et terrasses fluviatiles ont permis de mettre en évidence l’existence non pas d’une mais de plusieurs périodes glaciaires (travaux des frères Geickie, 1863 et 1877, Brückner, 1901 et 1909 etc.). Eduard Brückner (1862-1927), fixe une chronologie des quatres stades glaciaires de Günz, Mindel, Riss et Würm, dans son ouvrage \textit{Die Alpen im Eiszalter}. La mise en évidence d’un âge glaciaire puis, de plusieurs âges de glaciation, a fait rechercher les causes de ces phénomènes et marque la naissance de la paléoclimatologie.
 
 Une des causes évoquées dès le 19e siècle pour expliquer les phases de glaciation est l’\textit{irrégularité de l’orbite terrestre}. En effet, les caractéristiques de l’orbite terrestre varie au cours du temps et modifient le rapport Terre-Soleil, donc la répartition de l’insolation à la surface du globe.
@@ -17,8 +16,6 @@ Une des causes évoquées dès le 19e siècle pour expliquer les phases de glaci
 - **La forme de l’orbite terrestre** varie dans le temps du cercle parfait à l’ellipse. La période dominante pour ce phénomène est 100 000 ans.
 
 Les fluctuations de ces paramètres sont dues aux influences gravitationnelles mutuelles exercées par le Soleil, les planètes et la Lune.
-
-*(Illustration non conservée.)*
 
 Source : https://planet-terre.ens-lyon.fr/
 

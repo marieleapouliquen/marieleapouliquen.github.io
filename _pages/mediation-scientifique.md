@@ -2,14 +2,12 @@
 layout: default
 permalink: /mediation-scientifique/
 title: ""
-description: Conférences et une histoire de la crise climatique
+description: Le changement climatique en bref et conférences
 ---
 
 # Médiation scientifique
 
-## Une histoire de la crise climatique {#histoire}
-
-<p class="histoire-intro">Série de billets publiée en 2020 sur le blog <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a> : de la découverte des glaciations à l'émergence du GIEC, comment la science du climat a révélé le réchauffement en cours. Restaurés à partir des archives, certains billets ont perdu leurs illustrations.</p>
+## Le changement climatique en bref {#histoire}
 
 <ol class="histoire-list">
 {% assign serie = site.histoire | sort: "ordre" %}

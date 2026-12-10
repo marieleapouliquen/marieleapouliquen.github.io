@@ -5,7 +5,6 @@ ordre: 6
 permalink: /mediation-scientifique/histoire-du-climat/elevation-des-temperatures-quels-impacts/
 ---
 
-
 Les résultats de Keeling suscitent de vives inquiétudes au sein de la communauté scientifique et dans la sphère politique. On s’interroge. *Quelles seront les conséquences de l’augmentation de la concentration en gaz à effet de serre sur le climat ?*
 
 Au moment de la publication de l’étude de Keeling, Syukuro Manabe et Richard Wetherald, deux scientifiques de l’université de Princeton, élaborent l’un des premiers modèles globaux de climat. Le modèle calcule l’état de l’atmosphère en fonction du rayonnement solaire, des vents induits, des effets de topographie et du couvert nuageux, sans encore prendre en compte l’effet des courants moyens. Bien que le modèle soit une représentation simplifiée des processus climatiques, il permet au deux chercheurs de fournir la première évaluation des impacts d’un éventuel doublement de la concentration de gaz carbonique sur le climat global. D’après les auteurs, le doublement de CO2, c’est-à-dire le passage de 300 à 600 ppm, engendrerait une élévation de température globale de 2°C dans les basses couches de l’atmosphère (situées entre 0 et 17 km en moyenne) et un refroidissement au-delà.

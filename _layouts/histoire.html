@@ -2,14 +2,13 @@
 layout: default
 ---
 {%- assign serie = site.histoire | sort: "ordre" -%}
-<p class="fiche-back"><a href="{{ '/mediation-scientifique/' | relative_url }}#histoire">← Une histoire de la crise climatique</a></p>
-<p class="fiche-eyebrow">Une histoire de la crise climatique · {{ page.ordre }} / {{ serie.size }}</p>
+<p class="fiche-back"><a href="{{ '/mediation-scientifique/' | relative_url }}#histoire">← Le changement climatique en bref</a></p>
+<p class="fiche-eyebrow">Le changement climatique en bref · {{ page.ordre }} / {{ serie.size }}</p>
 
 <div class="fiche-body">
 {{ content }}
 </div>
 
-<p class="fiche-note">Billet publié sur terraklima.fr en {{ page.date | date: "%Y" }}, restauré à partir des archives. Certaines illustrations n'ont pas pu être retrouvées.</p>
 
 <nav class="fiche-nav" aria-label="Billets de la série">
 {%- for f in serie -%}

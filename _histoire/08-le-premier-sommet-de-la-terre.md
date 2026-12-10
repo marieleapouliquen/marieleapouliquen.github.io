@@ -5,7 +5,6 @@ ordre: 8
 permalink: /mediation-scientifique/histoire-du-climat/le-premier-sommet-de-la-terre/
 ---
 
-
 Les années 1970 sont marquées par une prise de conscience environnementales. Pour répondre aux inquiétudes croissantes que soulèvent la pollution et le réchauffement, les instances gouvernementales européennes et américaines lancent d’importants programmes de recherche internationaux.
 
 >> Voir : <https://www.ina.fr/ina-eclaire-actu/video/s1161287_001/stockholm-premier-sommet-de-la-terre-en-1972>

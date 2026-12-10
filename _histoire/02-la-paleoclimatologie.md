@@ -5,12 +5,9 @@ ordre: 2
 permalink: /mediation-scientifique/histoire-du-climat/la-paleoclimatologie/
 ---
 
-
 La paléoclimatologie a pour but de reconstituer l’histoire du climat et d’en comprendre les mécanismes. Cela est rendu possible par le fait que les conditions climatiques ont une influence sur les matières et sur les êtres vivants. Les moraines ne sont pas les seuls témoins des variations climatiques passées. Ainsi, les variations d’étagement de la végétation ou du niveau des rivières, les glaces et sédiments ainsi que les coraux renferment de précieuses informations sur les climats passés et les réactions du système climatique.
 
 Il faut attendre les années 1960 pour que les progrès techniques permettent d’obtenir des mesures fiables et de d’améliorer les méthodes de datation des données paléoclimatiques. De très nombreuses données ont été recueillies suite à la multiplication des programmes de sondage ou de carottages dans les sédiments océaniques. Le plus spectaculaire est le *Deep Sea Drilling Project* (1968 – 1983), coordonné par le Scripps Institution of Oceanography et l’université de Californie, San Diego. Le programme a donné lieu à des sondages profonds effectués par le navire *Glomar Challenger* et a permis de recueillir de précieuses données sur la **formation des fonds océaniques** et leur expansion. Le DSDP ne doit pas éclipser les autres carottages effectués dans des eaux moins profondes et dont l’étude a fait faire d’énormes progrès à la connaissance de l’évolution climatique du Quaternaire.
-
-*(Illustration non conservée.)*
 
 ### Les carottages en milieu polaire
 
@@ -23,8 +20,6 @@ Par-ailleurs, ces carottages apportent également des renseignements très préc
 L’extraction des bulles d’air contenues dans les glaces antarctique puis, leur analyse chimique, permit aux chercheurs de faire une découverte retentissante. La teneur en gaz carbonique de la dernière période glaciaire, entre 20 000 et 40 000 ans au moins, était inférieure d’environ 30\% à celle de la période actuelle.
 
 Dans les années 1980, ni les forages américains, ni les forages du «Dôme C» des Français ou ceux de «Dye» des Américains et des Danois au Groenland n’atteignaient des profondeurs suffisantes pour couvrir la totalité du dernier cycle glaciaire qui commença il y a environ 110 000 ans. Et, de ce fait, il était difficile de tirer des conclusions définitives sur des corrélations possibles entre l’ensoleillement, lié aux paramètres astronomiques de la théorie de Milankovitch, et ces cycles glaciaires. Le forage de Vostok en revanche, permettait d’accéder à la précédente période glaciaire avec environ 150 000 ans d’enregistrement.
-
-*(Illustration non conservée.)*
 
 La maîtrise de l’analyse de la teneur en méthane (CH4) des atmosphères passées, sa corrélation avec la teneur en gaz carbonique (CO2) et la température, reconstituée à partir des analyses isotopiques, attirèrent l’attention de la communauté scientifique internationale.
 
@@ -47,5 +42,3 @@ Ainsi ces enregistrements simultanés des variations de température et de conce
 ### Note de fin
 
 De manière générale, la précision des datations diminue à mesure que l’on remonte dans le temps et les méthodes de datation sont souvent spécifiques à certaines échelles de temps. Les enregistrements des cernes de croissance des arbres sont en général les plus précis, et offrent une précision à l’année près ou à la saison près (sur des millénaires). Il y a un ensemble d’indicateurs paléoclimatiques qui disposent également de couches annuelles (par exemple, les coraux, les sédiments varvés, certaines concrétions de grottes et certaines carottes de glace) mais les modèles d’âge associés à ces indicateurs ne sont pas toujours exacts à l’année près. Les méthodes radiométriques continent à progresser. Chaque système radiométrique est utile pour une certaine période de temps et les études paléoclimatiques publient presque toujours les incertitudes analytiques. Comme il peut y avoir des incertitudes supplémentaires, des méthodologies ont été développées pour vérifier les hypothèses et les tester avec des méthodes indépendantes. Ainsi, les variations séculaires du radiocarbone sont bien connues au cours des derniers 12 000 ans et relativement bien comprises pour les derniers 35 000 ans.
-
-*(Illustration non conservée.)*

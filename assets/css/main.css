@@ -1849,3 +1849,13 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .blog-title a { text-decoration: none; }
 .blog-title a:hover { color: var(--color-text); text-decoration: underline; text-underline-offset: 3px; }
 .blog-title-arrow { font-size: 0.7em; color: var(--color-muted); }
+
+/* Citations dans les billets « Le changement climatique en bref » */
+.fiche-body blockquote {
+  margin: 1.6rem 0; padding: 0.9rem 1.3rem 0.9rem 1.4rem;
+  border-left: 3px solid #a9d0b2; background: #f4f9f5; border-radius: 0 4px 4px 0;
+  font-family: var(--font-serif); font-size: 1.2rem; line-height: 1.55; color: var(--color-text); font-style: normal;
+}
+.fiche-body blockquote p { margin: 0 0 0.7rem 0; }
+.fiche-body blockquote p:last-child { margin-bottom: 0; }
+.fiche-body blockquote::before { content: "“"; display: block; font-size: 2.2rem; line-height: 0.6; color: #6f9a78; margin: 0.4rem 0 0.2rem -0.2rem; }
