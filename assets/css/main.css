@@ -1859,3 +1859,6 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .fiche-body blockquote p { margin: 0 0 0.7rem 0; }
 .fiche-body blockquote p:last-child { margin-bottom: 0; }
 .fiche-body blockquote::before { content: "“"; display: block; font-size: 2.2rem; line-height: 0.6; color: #6f9a78; margin: 0.4rem 0 0.2rem -0.2rem; }
+
+/* Pages pleine largeur (Cap Nature) */
+.site-main--full { padding: 0 0 3rem 0; }

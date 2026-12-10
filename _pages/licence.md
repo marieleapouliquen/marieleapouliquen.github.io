@@ -30,8 +30,8 @@ description: Conditions d'utilisation des contenus de ce site
 <p>Les contenus suivants relèvent de licences spécifiques :</p>
 
 <dl class="license-exceptions">
-  <dt>Wiki Cap Nature</dt>
-  <dd>Dépôt séparé <code>wiki-cap-nature</code> — <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) ↗</a></dd>
+  <dt>Les Ateliers Cap Nature</dt>
+  <dd>Pages <a href="{{ '/cap-nature/' | relative_url }}">Cap Nature</a> et leurs fiches — <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) ↗</a></dd>
 
   <dt>Photographies issues de banques d'images libres</dt>
   <dd>Par exemple Unsplash — licences respectives de leurs auteur·ice·s d'origine.</dd>

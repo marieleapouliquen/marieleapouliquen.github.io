@@ -45,7 +45,7 @@
           {% else %}
             {% assign current = page.url | replace: '/index.html', '/' %}
             <a href="{{ item.url | relative_url }}"
-               {% if current == item.url %}class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
+               {% assign prefix = current | slice: 0, item.url.size %}{% if current == item.url or item.section and prefix == item.url %}class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
           {% endif %}
         {% endfor %}
         <span class="lang-switch">
@@ -56,6 +56,11 @@
     </div>
   </header>
 
+  {% if page.full_width %}
+  <main class="site-main site-main--full">
+    {{ content }}
+  </main>
+  {% else %}
   <main class="site-main">
     <div class="container">
       <article class="page-content">
@@ -69,6 +74,7 @@
       </article>
     </div>
   </main>
+  {% endif %}
 
   <footer class="site-footer">
     <div class="container">

@@ -20,5 +20,5 @@
   url: /archives/
 
 - title: 2024-27 Cap Nature
-  url: https://marieleapouliquen.github.io/wiki-cap-nature/
-  external: true
+  url: /cap-nature/
+  section: true
