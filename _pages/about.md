@@ -39,29 +39,7 @@ body_class: page-accordion
 
 <h2 id="recherche">Projet doctoral (2024 — auj.)</h2>
 
-### Comment concevoir des situations d'observation environnementale dans lesquelles les instruments scientifiques deviennent des médiateurs de l'expérience, de la connaissance et de la relation aux milieux ?
-
-Ma thèse étudie les conditions dans lesquelles des technologies mobiles d'observation environnementale peuvent devenir des médiateurs de l'expérience, de la connaissance et de la relation aux milieux urbains. Elle cherche à savoir dans quelle mesure, et à quelles conditions méthodologiques, instrumentales et didactiques, leur utilisation dans des démarches d'investigation sur le terrain permet de renouveler l'expérience de la nature urbaine, de soutenir la compréhension des processus écologiques et de contribuer à la connexion au vivant chez les 15–25 ans.
-
-### Axes de recherche
-
-<div class="three-studies">
-  <div class="study">
-    <span class="study-num">01</span>
-    <h4>Enquête quantitative</h4>
-    <p>Facteurs sociaux, culturels et expérientiels qui façonnent le rapport au vivant des 15-25 ans.</p>
-  </div>
-  <div class="study">
-    <span class="study-num">02</span>
-    <h4>Revue de littérature</h4>
-    <p>Evaluation des interventions de reconnexion à la nature médiées par la technologie.</p>
-  </div>
-  <div class="study">
-    <span class="study-num">03</span>
-    <h4>Recherche-Action</h4>
-    <p>Expérimentation d'ateliers avec des capteurs environnementaux participatifs en lycées et établissements du supérieur.</p>
-  </div>
-</div>
+A l'heure où l'exposition quotidienne à la nature se raréfie du fait de l'urbanisation et de la numérisation des loisirs, ma thèse étudie les conditions dans lesquelles des technologies mobiles peuvent contribuer à renouveler l’expérience de la nature, soutenir la compréhension des processus écologiques et contribuer à la connexion au vivant, en contexte urbain.
 
 <div class="wiki-cta-wrapper">
   <a href="https://marieleapouliquen.github.io/wiki-cap-nature/" target="_blank" rel="noopener" class="wiki-cta">
