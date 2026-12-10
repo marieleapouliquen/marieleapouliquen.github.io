@@ -14,18 +14,11 @@ title: "Les Ateliers Cap Nature"
         
         <h2 style="margin-top: 0; padding-top: 0;"><strong>Cap Nature</strong> est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure, en faisant des capteurs environnementaux des outils d'attention et de découverte du milieu naturel.</h2>
 
-        <figure class="page-banner" style="margin: 3rem 0 0 0;">
-          <img src="{{ '/assets/cap-nature/img/atelier-paroi-rocheuse.jpg' | relative_url }}"
-               alt="Atelier Cap Nature avec des Secondes du Lycée Jules Lesven"
-               class="page-banner-img">
-          <figcaption class="page-banner-credit">Atelier Cap Nature avec des Secondes du Lycée Jules Lesven — © Marie-Léa Pouliquen</figcaption>
-        </figure>
-
       </div>
     </div>
   </section>
 
-  <section id="ateliers" class="section-full-bleed" style="background-color: #ffffff; padding: 3rem 0 1.5rem 0; margin: 0;">
+  <section id="ateliers" class="section-full-bleed" style="background-color: #ffffff; padding: 1.5rem 0 1.5rem 0; margin: 0;">
     <div class="cn-container">
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
         <h2 class="cn-lead-title" style="margin: 0; padding: 0;">Les Ateliers</h2>

@@ -14,6 +14,13 @@ description: "Pourquoi reconnecter les jeunes au vivant : enjeux et références
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
 
         <h1 style="margin-top: 0; padding-top: 0;">Reconnecter les jeunes à la nature</h1>
+
+        <figure class="page-banner" style="margin: 0 0 2.5rem 0;">
+          <img src="{{ '/assets/cap-nature/img/atelier-paroi-rocheuse.jpg' | relative_url }}"
+               alt="Atelier Cap Nature avec des Secondes du Lycée Jules Lesven"
+               class="page-banner-img">
+          <figcaption class="page-banner-credit">Atelier Cap Nature avec des Secondes du Lycée Jules Lesven — © Marie-Léa Pouliquen</figcaption>
+        </figure>
         <p>Dans son évaluation mondiale de 2019,<sup><a href="#ref1">1</a></sup> la Plateforme intergouvernementale sur la biodiversité et les services écosystémiques (Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services – IPBES) dressait un constat alarmant : la biodiversité décline à un rythme sans précédent dans l'histoire humaine. Son rapport <em>Nexus</em>, publié fin 2024,<sup><a href="#ref2">2</a></sup> va plus loin en montrant que biodiversité, climat, eau, alimentation et santé humaine forment <strong>cinq crises interconnectées</strong> — interdépendantes dans leurs causes, leurs effets et les réponses à y apporter. Pour enrayer cet effondrement, l'IPBES appelle à des <strong>« changements transformateurs »</strong>, qui touchent aussi, comme le souligne l'Office français de la biodiversité (OFB),<sup><a href="#ref3">3</a></sup> <strong>nos représentations et nos relations au vivant</strong>.</p>
         <p>Or, à l'heure où l'urbanisation s'intensifie et où les loisirs se numérisent, le contact direct avec la nature se raréfie. Ce phénomène nourrit ce que les chercheurs nomment l'<strong>amnésie environnementale</strong> (ou <em>shifting baseline syndrome</em>) : chaque génération prend pour « normal » l'environnement appauvri de son enfance, si bien que l'ampleur réelle des pertes passe inaperçue d'une génération à l'autre.<sup><a href="#ref4">4</a></sup></p>
         <p>Cette perte de lien n'est pas anodine. La recherche établit aujourd'hui que la <strong>connexion à la nature</strong> constitue un véritable levier de durabilité : elle prédit à la fois le bien-être des individus et l'adoption de comportements favorables à l'environnement.<sup><a href="#ref5">5</a></sup> Reconnecter les personnes au vivant est même décrit comme un « point de levier » pour promouvoir un modèle économique et social écologiquement soutenable.<sup><a href="#ref6">6</a></sup> <strong>Promouvoir le lien des jeunes au vivant</strong> est ainsi un enjeu à la fois éducatif et écologique.</p>
