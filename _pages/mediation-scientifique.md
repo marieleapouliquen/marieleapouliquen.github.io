@@ -2,7 +2,7 @@
 layout: default
 permalink: /mediation-scientifique/
 title: ""
-description: Conférences, synthèses et une histoire de la crise climatique
+description: Conférences et une histoire de la crise climatique
 ---
 
 # Médiation scientifique
@@ -16,30 +16,18 @@ description: Conférences, synthèses et une histoire de la crise climatique
 {% for b in serie %}  <li><a href="{{ b.url | relative_url }}">{{ b.title }}</a></li>
 {% endfor %}</ol>
 
-## Conférences et synthèses
+## Conférences
 
 <div class="blog-list">
-{% assign all_items = site.news | concat: site.syntheses | sort: 'date' | reverse %}
-{% for item in all_items %}
-  <article class="blog-entry{% if item.collection == 'syntheses' %} blog-entry--synthese{% endif %}" id="{{ item.date | date: '%Y-%m-%d' }}">
-    <p class="blog-date">{{ item.date | date: "%-d %B %Y" }}</p>
-
-    {% if item.collection == 'syntheses' %}
-      <h2 class="blog-title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h2>
-      {% if item.venue %}<p class="blog-venue">{{ item.venue }}</p>{% endif %}
-      {% if item.summary %}
-      <div class="blog-content">
-        <p>{{ item.summary }}</p>
-      </div>
-      {% endif %}
-      <a class="blog-readmore" href="{{ item.url | relative_url }}">Lire la synthèse</a>
-    {% else %}
-      {% if item.title %}<h2 class="blog-title">{{ item.title }}</h2>{% endif %}
-      {% if item.venue %}<p class="blog-venue">{{ item.venue }}</p>{% endif %}
-      <div class="blog-content">
-        {{ item.content | markdownify }}
-      </div>
-    {% endif %}
+{% assign items = site.news | sort: 'date' | reverse %}
+{% for item in items %}
+  <article class="blog-entry" id="{{ item.date | date: '%Y-%m-%d' }}">
+    <p class="blog-date">{% include date-fr.html date=item.date %}</p>
+    {% if item.title %}<h2 class="blog-title">{% if item.link %}<a href="{{ item.link }}" target="_blank" rel="noopener" title="Voir la présentation officielle">{{ item.title }} <span class="blog-title-arrow">↗</span></a>{% else %}{{ item.title }}{% endif %}</h2>{% endif %}
+    {% if item.venue %}<p class="blog-venue">{{ item.venue }}</p>{% endif %}
+    <div class="blog-content">
+      {{ item.content | markdownify }}
+    </div>
   </article>
 {% endfor %}
 </div>

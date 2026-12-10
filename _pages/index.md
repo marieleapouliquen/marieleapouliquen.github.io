@@ -34,7 +34,7 @@ description: Marie-Léa Pouliquen
 
   <a href="{{ '/mediation-scientifique/' | relative_url }}" class="home-card">
     <h3>Médiation scientifique</h3>
-    <p>Conférences grand public, synthèses et une histoire de la crise climatique.</p>
+    <p>Conférences grand public et une histoire de la crise climatique.</p>
     <span class="home-card-meta">→ Découvrir</span>
   </a>
 
@@ -52,7 +52,7 @@ description: Marie-Léa Pouliquen
 {% assign sorted_news = site.news | sort: 'date' | reverse %}
 {% for item in sorted_news limit:5 %}
   <tr>
-    <td class="news-date">{{ item.date | date: "%d %b %Y" }}</td>
+    <td class="news-date">{% include date-fr.html date=item.date %}</td>
     <td class="news-content">
       {% if item.title %}
         <a href="{{ '/mediation-scientifique/' | relative_url }}#{{ item.date | date: '%Y-%m-%d' }}" class="news-title">{{ item.title }}</a>

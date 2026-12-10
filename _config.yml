@@ -64,18 +64,10 @@ collections:
   pages:
     output: true
     permalink: /:path/
-  syntheses:
-    output: true
-    permalink: /mediation-scientifique/:name/
   histoire:
     output: true
 
 defaults:
-  - scope:
-      path: ""
-      type: syntheses
-    values:
-      layout: synthese
   - scope:
       path: ""
       type: histoire
