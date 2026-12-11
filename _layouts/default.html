@@ -33,11 +33,11 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      {% unless page.url == home_url %}
+      {% if page.url != home_url or page.show_brand %}
         <a href="{{ home_url | relative_url }}" class="site-brand">{{ site.title }}</a>
       {% else %}
         <a href="{{ home_url | relative_url }}" class="site-brand site-brand-hidden" aria-label="{{ site.title }}"></a>
-      {% endunless %}
+      {% endif %}
       <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}Navigation principale{% endif %}">
         {% assign current = page.url | replace: '/index.html', '/' %}
         {% for item in nav %}
