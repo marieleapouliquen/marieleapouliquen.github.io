@@ -1792,12 +1792,12 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 @media (max-width: 700px) { .home-cards--4 { grid-template-columns: 1fr; } }
 
 /* ---------- Page Terra Klima ---------- */
-.tk-project-head { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem; }
+.tk-project-head { display: flex; align-items: center; gap: 2rem; margin-bottom: 2.5rem; }
 .tk-project-head h1 { margin: 0 0 0.3rem 0; }
-.tk-project-logo { width: 110px; height: 110px; flex-shrink: 0; }
+.tk-project-logo { width: 200px; height: 200px; flex-shrink: 0; }
 .tk-project-tagline { margin: 0; color: var(--color-muted); font-style: italic; }
 .teaching-note { color: var(--color-muted); font-size: 0.95rem; margin: 2rem 0 3rem 0; }
-@media (max-width: 600px) { .tk-project-logo { width: 72px; height: 72px; } }
+@media (max-width: 600px) { .tk-project-logo { width: 120px; height: 120px; } .tk-project-head { flex-direction: column; align-items: flex-start; } }
 
 /* ---------- Page Publications ---------- */
 .pubs-year {
