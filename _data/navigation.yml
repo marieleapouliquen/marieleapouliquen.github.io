@@ -8,15 +8,11 @@
 - title: A propos
   url: /about/
 
-- title: Recherche
-  children:
-    - title: Projet doctoral
-      url: /cap-nature/
-      section: true
-    - title: Publications
-      url: /publications/
+- title: Projet doctoral
+  url: /cap-nature/
+  section: true
 
-- title: Enseignement
+- title: Enseignement et médiation scientifique
   children:
     - title: Cours universitaires
       url: /enseignement/
@@ -25,8 +21,10 @@
       section: true
     - title: School Year Abroad (2021-24)
       url: /sya/
+    - title: Conférences
+      url: /mediation-scientifique/
     - title: Archives
       url: /archives/
 
-- title: Conférences
-  url: /mediation-scientifique/
+- title: Publications
+  url: /publications/
