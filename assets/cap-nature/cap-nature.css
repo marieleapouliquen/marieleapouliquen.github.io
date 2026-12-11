@@ -744,3 +744,12 @@ html:has(.cn) { scroll-behavior: smooth; }
 @media (max-width: 860px) { .cn .acc { margin: 0 2rem; } }
 @media (max-width: 800px) { .cn .acc { margin: 0 1rem; } }
 @media (max-width: 800px) { .cn .acc { margin: 0 2rem; } }
+
+/* Page Projet doctoral : titre + sous-titre, puis sections (Reconnecter, Ateliers, En images) */
+.cn .cn-first-section { padding-top: 2.2rem !important; }
+.cn .cn-section-title--tight { margin-bottom: 0.2rem; }
+.cn #ateliers .cn-page-subtitle { margin-bottom: 1rem; }
+.cn .cn-page-title + .cn-page-subtitle { margin-bottom: 0; }
+/* Bandeau du sous-menu sans titre : onglets alignés sur le nom du site */
+.cn .cn-header-inner { justify-content: flex-start; }
+.cn .cn-header .main-nav ul { margin-left: -0.8rem; }

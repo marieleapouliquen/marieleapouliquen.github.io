@@ -3,7 +3,7 @@ lang: fr
 permalink: /cap-nature/
 full_width: true
 layout: cap-nature
-title: "Les Ateliers Cap Nature"
+title: "Projet doctoral"
 ---
 
 {%- assign photos = "cour-du-lycee|Exploration de la cour du lycée,paroi-rocheuse|Écoute des oiseaux au pied d'une paroi rocheuse,talus-arbore|Enregistrement à la parabole sur un talus arboré,sous-les-arbres|Écoute sous les arbres et mesure du niveau sonore,parc-du-campus|Écoute à la parabole dans le parc du campus,jardin-arbres|Repérage des oiseaux dans un jardin,retours-en-salle-1|Retours en salle : mise en commun des observations,retours-en-salle-2|Retours en salle : réalisation d'une carte sensible" | split: "," -%}
@@ -13,20 +13,13 @@ title: "Les Ateliers Cap Nature"
   <section class="section-full-bleed" style="background-color: #ffffff; padding: 2rem 0; margin: 0;">
     <div class="cn-container">
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
-        
-        <h1 class="cn-page-title">Les Ateliers Cap Nature</h1>
-        <p class="cn-page-subtitle">(Re)découvrir la nature avec des capteurs participatifs</p>
-        <p class="cn-page-lead"><strong>Cap Nature</strong> est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure.</p>
-
+        <h1 class="cn-page-title">Projet doctoral</h1>
+        <p class="cn-page-subtitle">mené à l'Université de Rennes (Laboratoire Géosciences Rennes)</p>
       </div>
     </div>
   </section>
 
-  <div id="ateliers" style="height: 1.5rem;"></div>
-
-{% include cap-nature/accordeon.html %}
-
-  <section id="reconnecter" class="section-full-bleed cn-merged-section">
+  <section id="reconnecter" class="section-full-bleed cn-merged-section cn-first-section">
     <div class="cn-container">
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
 
@@ -45,6 +38,20 @@ title: "Les Ateliers Cap Nature"
       </div>
     </div> 
   </section>
+
+  <section id="ateliers" class="section-full-bleed cn-merged-section">
+    <div class="cn-container">
+      <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
+        <h2 class="cn-section-title cn-section-title--tight">Les Ateliers Cap Nature</h2>
+        <p class="cn-page-subtitle">(Re)découvrir la nature avec des capteurs participatifs</p>
+        <p class="cn-page-lead"><strong>Cap Nature</strong> est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure.</p>
+      </div>
+    </div>
+  </section>
+
+  <div style="height: 1.8rem;"></div>
+
+{% include cap-nature/accordeon.html %}
 
   <section id="en-images" class="section-full-bleed cn-merged-section">
     <div class="cn-container">

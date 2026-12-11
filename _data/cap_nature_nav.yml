@@ -1,11 +1,11 @@
-# Sous-menu de la page Cap Nature (/cap-nature/) : ancres vers les sections de la page unique.
+# Sous-menu de la page Projet doctoral (/cap-nature/) : ancres vers les sections de la page unique.
 # « cible » = id de la section ; l'onglet actif suit le défilement.
-- title: Les Ateliers
-  url: /cap-nature/#ateliers
-  cible: ateliers
 - title: Reconnecter les jeunes à la nature
   url: /cap-nature/#reconnecter
   cible: reconnecter
+- title: Les Ateliers Cap Nature
+  url: /cap-nature/#ateliers
+  cible: ateliers
 - title: En images
   url: /cap-nature/#en-images
   cible: en-images
