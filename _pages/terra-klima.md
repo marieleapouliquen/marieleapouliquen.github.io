@@ -23,33 +23,6 @@ La première version du site terraklima.fr (2020-2021) en était le support. Je 
 
 **Développer une pensée systémique.** Raisonner en interactions plutôt qu'en causes isolées, en boucles plutôt qu'en chaînes, admettre qu'une grandeur puisse être à la fois effet et cause, repérer ce qui amplifie ou amortit une perturbation, distinguer les échelles de temps.
 
-## Modules
-
-<p>Diaporamas de cours · Niveau débutant / Tout public</p>
-
-<div class="course-downloads">
-  <a href="{{ '/terra-klima/climatologie/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 1</span>
-    <span class="download-title">Climatologie</span>
-    <span class="download-meta">Le système climatique</span>
-  </a>
-  <a href="{{ '/terra-klima/meteorologie/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 2</span>
-    <span class="download-title">Météorologie</span>
-    <span class="download-meta">Portrait de l'atmosphère</span>
-  </a>
-  <a href="{{ '/terra-klima/oceanographie/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 3</span>
-    <span class="download-title">Océanographie</span>
-    <span class="download-meta">Portrait de l'océan</span>
-  </a>
-  <a href="{{ '/terra-klima/negociations-et-prevision/' | relative_url }}" class="download-card">
-    <span class="download-num">Module 4</span>
-    <span class="download-title">Changement climatique </span>
-    <span class="download-meta">Négociations climatiques · Prévoir le climat futur</span>
-  </a>
-</div>
-
 ## Processus du système climatique · Initiation
 
 <p>Cours d'introduction à la complexité du système climatique · <strong>Institut Supérieur de l'Environnement</strong> · Licence 2 · 2020-2021</p>

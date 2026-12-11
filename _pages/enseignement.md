@@ -31,7 +31,7 @@ description: Cours et ressources pédagogiques
   </a>
 </div>
 
-<p class="teaching-note">Les modules d'initiation à la climatologie et les outils interactifs sont désormais sur la page <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a>, le projet de médiation sur le climat auquel ils appartiennent.</p>
+<p class="teaching-note">Les cours d'initiation et les outils interactifs sont désormais sur la page <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a>, le projet de médiation sur le climat auquel ils appartiennent.</p>
 
 ## Ressources externes
 

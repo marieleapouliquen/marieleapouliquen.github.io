@@ -31,7 +31,7 @@ description: Courses and educational resources
   </a>
 </div>
 
-<p class="teaching-note">The introductory climatology modules and the interactive tools are on the <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a> page (in French), the climate science communication project they belong to.</p>
+<p class="teaching-note">The introductory course slides and the interactive tools are on the <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a> page (in French), the climate science communication project they belong to.</p>
 
 ## External resources
 
