@@ -33,23 +33,6 @@ description: Cours et ressources pédagogiques
 
 <p class="teaching-note">Les modules d'initiation à la climatologie et les outils interactifs sont désormais sur la page <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a>, le projet de médiation sur le climat auquel ils appartiennent.</p>
 
-## Processus du système climatique · Initiation
-
-<p>Cours d'introduction à la complexité du système climatique · <strong>Institut Supérieur de l'Environnement</strong> · Licence 2 · 2020-2021</p>
-
-<div class="course-downloads">
-  <a href="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
-    <span class="download-num">Séance 1</span>
-    <span class="download-title">La Terre, ses grandes composantes et leurs interactions</span>
-    <span class="download-meta">Présentation en ligne · 19 diapositives</span>
-  </a>
-  <a href="{{ '/assets/cours/processus-climatiques-seance-2.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
-    <span class="download-num">Séance 2</span>
-    <span class="download-title">Le système climatique : énergie solaire et rayonnement</span>
-    <span class="download-meta">Présentation en ligne · 25 diapositives</span>
-  </a>
-</div>
-
 ## Ressources externes
 
 <div class="external-resources">
