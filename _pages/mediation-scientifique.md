@@ -5,7 +5,7 @@ title: ""
 description: Conférences grand public sur le climat et l'environnement
 ---
 
-# Conférences
+# Conférences grand public
 
 <div class="blog-list">
 {% assign items = site.news | sort: 'date' | reverse %}
