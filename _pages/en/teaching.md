@@ -43,6 +43,11 @@ description: Courses and educational resources
     <span class="download-title">The Earth, its main components and their interactions</span>
     <span class="download-meta">Online slides · 19 slides · in French</span>
   </a>
+  <a href="{{ '/assets/cours/processus-climatiques-seance-2.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
+    <span class="download-num">Session 2</span>
+    <span class="download-title">The climate system: solar energy and radiation</span>
+    <span class="download-meta">Online slides · 25 slides · in French</span>
+  </a>
 </div>
 
 ## External resources
