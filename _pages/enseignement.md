@@ -43,11 +43,6 @@ description: Cours et ressources pédagogiques
     <span class="download-title">La Terre, ses grandes composantes et leurs interactions</span>
     <span class="download-meta">Présentation en ligne · 19 diapositives</span>
   </a>
-  <a href="{{ '/assets/cours/processus-climatiques-seance-1.pptx' | relative_url }}" class="download-card" download>
-    <span class="download-num">Séance 1</span>
-    <span class="download-title">La Terre, ses grandes composantes et leurs interactions</span>
-    <span class="download-meta">PowerPoint · 4,7 Mo</span>
-  </a>
 </div>
 
 ## Ressources externes
