@@ -9,7 +9,7 @@ description: My former educational websites, rebuilt from archived copies
 
 Between 2021 and 2024, I ran several educational websites linked to my teaching at <a href="{{ '/sya/' | relative_url }}">School Year Abroad</a> in Rennes and to my science communication projects. These websites are no longer online at their original addresses. They have been rebuilt here from archived copies, and some images and sounds could not be recovered. All three sites are in French.
 
-<p class="archive-project">The climate science communication project <a href="{{ '/terra-klima/' | relative_url }}"><strong>Terra Klima</strong></a> (2019-2021), with its course modules and interactive tools, has its own page (in French).</p>
+<p class="archive-project">The climate science communication project <a href="{{ '/terra-klima/' | relative_url }}"><strong>Terra Klima</strong></a> (2019-2021), with its course slides and interactive tools, has its own page (in French).</p>
 
 <div class="terra-cards archive-cards">
 

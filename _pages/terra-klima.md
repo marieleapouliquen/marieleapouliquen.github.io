@@ -13,15 +13,42 @@ description: "Terra Klima : projet de médiation sur le climat. Comprendre le sy
   </div>
 </div>
 
-Terra Klima est la micro-entreprise de médiation scientifique sur le climat que j'ai créée en 2019 et animée jusqu'en 2021. Elle visait à faire passer d'une vision passive des enjeux environnementaux à une connaissance des processus climatiques fondamentaux, et à un décryptage des causes et des conséquences du changement climatique. Les modules s'adressent à un public débutant, sans prérequis.
+Terra Klima est la micro-entreprise de médiation scientifique sur le climat que j'ai créée en 2019 et animée jusqu'en 2021. Elle visait à faire passer d'une vision passive des enjeux environnementaux à une connaissance des processus climatiques fondamentaux, et à un décryptage des causes et des conséquences du changement climatique.
 
 La première version du site terraklima.fr (2020-2021) en était le support. Je l'ai ensuite remanié avec le contenu des cours donnés à School Year Abroad : cette seconde version est consultable dans les <a href="{{ '/archives/' | relative_url }}">archives</a>.
 
-## Objectifs
+## Préambule
 
-**Acquérir une connaissance générale des processus climatiques fondamentaux.** Les bases physiques pour comprendre ce qu'est le climat, comment s'établit le bilan énergétique de la planète et le principe de l'effet de serre ; les grandes circulations de l'atmosphère et de l'océan ; la variabilité climatique, naturelle puis anthropique, et ses conséquences.
+Le changement climatique n'est plus une hypothèse lointaine. Dans son sixième rapport d'évaluation, le GIEC conclut qu'« il est sans équivoque que l'influence humaine a réchauffé l'atmosphère, l'océan et les terres » (GIEC, 2021, Résumé à l'intention des décideurs, A.1). Des changements rapides et généralisés affectent déjà l'ensemble des composantes du système climatique, et l'urgence écologique est appelée à transformer en profondeur les métiers, comme l'a fait avant elle la révolution numérique (Jouzel et Abbadie, 2022).
 
-**Développer une pensée systémique.** Raisonner en interactions plutôt qu'en causes isolées, en boucles plutôt qu'en chaînes, admettre qu'une grandeur puisse être à la fois effet et cause, repérer ce qui amplifie ou amortit une perturbation, distinguer les échelles de temps.
+Face à cet enjeu, l'enseignement supérieur a un rôle central à jouer. En France, le groupe de travail présidé par Jean Jouzel a recommandé en 2022 de former tous les étudiants aux enjeux de la transition écologique, en priorité au niveau Bac+2 et quel que soit leur cursus (Jouzel et Abbadie, 2022). Ingénieurs, urbanistes, juristes, gestionnaires ou décideurs : les étudiants d'aujourd'hui exerceront leur métier dans un climat qui change. Comprendre les mécanismes physiques qui le gouvernent leur permettra de distinguer les faits établis des incertitudes, d'évaluer les solutions proposées et de prendre part de manière éclairée au débat public.
+
+Terra Klima propose une introduction aux processus qui gouvernent le système climatique et à leur complexité. Cette formation s'inscrit dans une volonté de rendre la science du climat accessible au plus grand nombre. Au fil des leçons, il apparaît essentiel de penser le climat comme un ensemble de mécanismes en interaction, dont nous ne détenons pas encore toutes les clés. À la croisée de multiples échelles de temps et d'espace, le système climatique est d'une grande complexité.
+
+Cette formation donne des clés pour comprendre les processus climatiques et apprendre à raisonner sur un système complexe. Son ambition est de faire mieux comprendre le fonctionnement du système climatique, d'éveiller la curiosité et de donner à chacun les moyens de contribuer, dans son futur métier, aux réponses à apporter au changement climatique.
+
+## Syllabus de formation
+
+La formation Terra Klima vise à répondre à la nécessité de former les futurs professionnels de tous secteurs à une compréhension générale du système climatique. La climatologie a pour but non seulement de caractériser les climats terrestres, mais aussi de comprendre leur évolution passée et à venir. Discipline de synthèse, elle mobilise la météorologie, l'océanographie, la géographie physique, la physique, la chimie et la biologie. La formation conduit les participants des fondamentaux (qu'est-ce que le climat, comment fonctionne la « machine climatique ») jusqu'aux enjeux contemporains du dérèglement climatique.
+
+### Objectifs pédagogiques
+
+**Acquérir une connaissance générale des processus climatiques fondamentaux.** La formation donne les bases physiques nécessaires pour comprendre ce qu'est le climat, comment s'établit le bilan énergétique de la planète et le principe de l'effet de serre. Elle aborde ensuite les grandes circulations de l'atmosphère et de l'océan, qui jouent un rôle fondamental dans l'équilibre climatique. Elle traite enfin de la variabilité climatique, naturelle puis anthropique, et des conséquences qui en découlent.
+
+**Développer une pensée systémique.** Comprendre le climat suppose de raisonner autrement : en interactions plutôt qu'en causes isolées, en boucles plutôt qu'en chaînes, en admettant qu'une grandeur puisse être à la fois effet et cause. S'y ajoutent l'identification de ce qui amplifie ou amortit une perturbation, et la distinction des échelles de temps. Une manière de penser transposable à tout système complexe.
+
+### Thématiques
+
+Définition du système climatique · Bilan radiatif et effet de serre · La circulation générale de l'atmosphère · La circulation générale de l'océan · La variabilité climatique · Le cycle du carbone · Conséquences du changement climatique
+
+### Méthode pédagogique
+
+La formation s'appuie sur une pédagogie active, notamment par des projets de recherche menés en groupe : chaque séance part d'un problème avant tout apport théorique, et les étudiants s'emparent en autonomie de sujets non traités en cours. Son contenu s'appuie sur des travaux de recherche reconnus à l'international. En particulier, les données relatives au changement climatique sont alignées sur le dernier rapport d'évaluation du GIEC.
+
+### Évaluation
+
+- **Examen écrit (60 %)** : restitution des connaissances et exercices d'analyse
+- **Contrôle continu (40 %)** : participation aux cours, restitutions orales des exposés
 
 ## Processus du système climatique · Initiation
 
