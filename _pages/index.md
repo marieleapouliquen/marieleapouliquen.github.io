@@ -20,7 +20,7 @@ description: Marie-Léa Pouliquen
 <a href="{{ '/terra-klima/' | relative_url }}" class="home-tk" aria-label="Découvrir la formation Terra Klima">
   <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="home-tk-logo">
   <div class="home-tk-text">
-    <p class="home-tk-eyebrow">Formation · Médiation scientifique</p>
+    <p class="home-tk-eyebrow">Formation</p>
     <h2>Terra Klima</h2>
     <p class="home-tk-tagline">Comprendre le système climatique à l'heure de l'Anthropocène</p>
     <p>Une introduction aux processus climatiques fondamentaux et à la pensée systémique, pour former les futurs professionnels de tous secteurs. Présentations des séances et outils interactifs en ligne.</p>
