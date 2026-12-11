@@ -33,6 +33,23 @@ description: Courses and educational resources
 
 <p class="teaching-note">The introductory climatology modules and the interactive tools are on the <a href="{{ '/terra-klima/' | relative_url }}">Terra Klima</a> page (in French), the climate science communication project they belong to.</p>
 
+## Climate system processes · Introductory level
+
+<p>Introduction to the complexity of the climate system · <strong>Institut Supérieur de l'Environnement</strong> (Paris) · Second-year undergraduates · 2020-2021. Materials in French.</p>
+
+<div class="course-downloads">
+  <a href="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
+    <span class="download-num">Session 1</span>
+    <span class="download-title">The Earth, its main components and their interactions</span>
+    <span class="download-meta">Online slides · 19 slides · in French</span>
+  </a>
+  <a href="{{ '/assets/cours/processus-climatiques-seance-1.pptx' | relative_url }}" class="download-card" download>
+    <span class="download-num">Session 1</span>
+    <span class="download-title">The Earth, its main components and their interactions</span>
+    <span class="download-meta">PowerPoint · 4.7 MB · in French</span>
+  </a>
+</div>
+
 ## External resources
 
 <div class="external-resources">
