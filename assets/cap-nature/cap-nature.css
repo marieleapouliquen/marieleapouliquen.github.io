@@ -720,3 +720,12 @@
 .cn .cn-site-main > section.section-full-bleed:has(+ #partenaires) { padding-bottom: 0 !important; }
 .cn .gallery-page { padding-bottom: 0; margin-bottom: 0; }
 .cn .gallery-page .cn-gallery { margin-bottom: -2rem; }
+
+/* ---------- Page unique Cap Nature : sections fusionnées ---------- */
+.cn .cn-merged-section { padding: 4rem 0 0 0 !important; margin: 0; background: #fff; }
+.cn .cn-section-title { font-size: 1.9rem; margin: 0 0 1.4rem 0; padding: 0; }
+.cn .cn-section-title--small { font-size: 1.35rem; }
+.cn #reconnecter .page-banner { margin: 0 0 2.2rem 0; }
+.cn #en-images .cn-gallery { margin-top: 0; }
+.cn #ateliers, .cn .cn-merged-section, .cn #partenaires { scroll-margin-top: 90px; }
+html:has(.cn) { scroll-behavior: smooth; }

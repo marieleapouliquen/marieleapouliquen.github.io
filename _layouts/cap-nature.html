@@ -15,7 +15,7 @@ layout: default
       <nav class="main-nav" aria-label="Pages Cap Nature">
         <ul>
           {%- for item in site.data.cap_nature_nav -%}
-          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          <li><a href="{{ item.url | relative_url }}" data-cible="{{ item.cible }}"{% if forloop.first %} class="active" aria-current="true"{% endif %}>{{ item.title }}</a></li>
           {%- endfor -%}
         </ul>
       </nav>
@@ -25,4 +25,30 @@ layout: default
 {{ content }}
 
 </div>
+<script>
+  // Sous-menu en ancres : l'onglet actif suit la section visible à l'écran.
+  (function () {
+    var links = document.querySelectorAll('.cn .main-nav a[data-cible]');
+    var secs = [].map.call(links, function (a) { return document.getElementById(a.getAttribute('data-cible')); }).filter(Boolean);
+    if (!secs.length) return;
+    function update() {
+      var y = window.scrollY + window.innerHeight * 0.3, cur = secs[0];
+      secs.forEach(function (s) { if (s.getBoundingClientRect().top + window.scrollY <= y) cur = s; });
+      links.forEach(function (a) {
+        var on = a.getAttribute('data-cible') === cur.id;
+        a.classList.toggle('active', on);
+        if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+    }
+    // Arrivée avec une ancre (#reconnecter, #en-images…) : se placer sur la section une fois la page chargée
+    window.addEventListener('load', function () {
+      var t = location.hash && document.getElementById(location.hash.slice(1));
+      if (t && !t.closest('.acc-panel')) t.scrollIntoView({ behavior: 'instant', block: 'start' });
+      update();
+    });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>
 <script src="{{ '/assets/cap-nature/js/wiki.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
