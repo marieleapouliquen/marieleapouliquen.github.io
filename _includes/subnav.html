@@ -1,0 +1,30 @@
+{%- assign subnav_items = site.data[page.subnav] -%}
+<nav class="subnav" aria-label="Sections de la page">
+  <div class="container">
+    <ul>
+      {%- for item in subnav_items -%}
+      <li><a href="#{{ item.cible }}" data-cible="{{ item.cible }}"{% if forloop.first %} class="active" aria-current="true"{% endif %}>{{ item.title }}</a></li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</nav>
+<script>
+  // Sous-menu en ancres : l'onglet actif suit la section visible à l'écran.
+  (function () {
+    var links = document.querySelectorAll('.subnav a[data-cible]');
+    function secs() { return [].map.call(links, function (a) { return document.getElementById(a.getAttribute('data-cible')); }).filter(Boolean); }
+    function update() {
+      var s = secs(); if (!s.length) return;
+      var y = window.scrollY + window.innerHeight * 0.3, cur = s[0];
+      s.forEach(function (e) { if (e.getBoundingClientRect().top + window.scrollY <= y) cur = e; });
+      links.forEach(function (a) {
+        var on = a.getAttribute('data-cible') === cur.id;
+        a.classList.toggle('active', on);
+        if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+  })();
+</script>

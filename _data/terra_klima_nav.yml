@@ -1,0 +1,10 @@
+# Sous-menu de la page Terra Klima (/terra-klima/) : ancres vers les sections de la page.
+# « cible » = id de la section ; l'onglet actif suit le défilement.
+- title: Préambule
+  cible: preambule
+- title: Syllabus de formation
+  cible: syllabus
+- title: Processus du système climatique
+  cible: cours
+- title: Outils interactifs
+  cible: outils

@@ -2,6 +2,7 @@
 layout: default
 permalink: /terra-klima/
 title: ""
+subnav: terra_klima_nav
 description: "Terra Klima : projet de médiation sur le climat. Comprendre le système climatique à l'heure de l'Anthropocène."
 ---
 
@@ -13,7 +14,7 @@ description: "Terra Klima : projet de médiation sur le climat. Comprendre le sy
   <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="tk-project-logo">
 </div>
 
-## Préambule
+## Préambule {#preambule}
 
 Le changement climatique n'est plus une hypothèse lointaine. Dans son sixième rapport d'évaluation, le GIEC conclut qu'« il est sans équivoque que l'influence humaine a réchauffé l'atmosphère, l'océan et les terres » (GIEC, 2021, Résumé à l'intention des décideurs, A.1). Des changements rapides et généralisés affectent déjà l'ensemble des composantes du système climatique, et l'urgence écologique est appelée à transformer en profondeur les métiers, comme l'a fait avant elle la révolution numérique (Jouzel et Abbadie, 2022).
 
@@ -23,7 +24,9 @@ Terra Klima propose une introduction aux processus qui gouvernent le système cl
 
 Cette formation donne des clés pour comprendre les processus climatiques et apprendre à raisonner sur un système complexe. Son ambition est de faire mieux comprendre le fonctionnement du système climatique, d'éveiller la curiosité et de donner à chacun les moyens de contribuer, dans son futur métier, aux réponses à apporter au changement climatique.
 
-## Syllabus de formation
+<p class="tk-ref"><strong>Référence</strong> · Jouzel J. et Abbadie L. (dir.), 2022. <em>Sensibiliser et former aux enjeux de la transition écologique et du développement durable dans l'enseignement supérieur</em>. Rapport du groupe de travail remis à la ministre de l'Enseignement supérieur, de la Recherche et de l'Innovation, février 2022. <a href="https://www.enseignementsup-recherche.gouv.fr/fr/sensibiliser-et-former-aux-enjeux-de-la-transition-ecologique-dans-l-enseignement-superieur-83888" target="_blank" rel="noopener">Consulter le rapport</a></p>
+
+## Syllabus de formation {#syllabus}
 
 La formation Terra Klima vise à répondre à la nécessité de former les futurs professionnels de tous secteurs à une compréhension générale du système climatique. La climatologie a pour but non seulement de caractériser les climats terrestres, mais aussi de comprendre leur évolution passée et à venir. Discipline de synthèse, elle mobilise la météorologie, l'océanographie, la géographie physique, la physique, la chimie et la biologie. La formation conduit les participants des fondamentaux (qu'est-ce que le climat, comment fonctionne la « machine climatique ») jusqu'aux enjeux contemporains du dérèglement climatique.
 
@@ -41,9 +44,7 @@ Définition du système climatique · Bilan radiatif et effet de serre · La cir
 
 La formation s'appuie sur une pédagogie active, notamment par des projets de recherche menés en groupe : chaque séance part d'un problème avant tout apport théorique, et les étudiants s'emparent en autonomie de sujets non traités en cours. Son contenu s'appuie sur des travaux de recherche reconnus à l'international. En particulier, les données relatives au changement climatique sont alignées sur le dernier rapport d'évaluation du GIEC.
 
-**Coût de la formation :** sur devis · **Contact :** [marieleapouliquen@gmail.com](mailto:marieleapouliquen@gmail.com)
-
-## Processus du système climatique
+## Processus du système climatique {#cours}
 
 <p>Support des premières séances de formation</p>
 
@@ -60,7 +61,7 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
   </a>
 </div>
 
-## Outils interactifs
+## Outils interactifs {#outils}
 
 <div class="terra-cards">
 
@@ -83,3 +84,9 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
   </a>
 
 </div>
+
+### Coût de la formation
+
+Sur devis
+
+Contact : [marieleapouliquen@gmail.com](mailto:marieleapouliquen@gmail.com)

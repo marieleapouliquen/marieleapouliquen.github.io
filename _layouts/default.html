@@ -67,6 +67,8 @@
     </div>
   </header>
 
+  {% if page.subnav %}{% include subnav.html %}{% endif %}
+
   {% if page.full_width %}
   <main class="site-main site-main--full">
     {{ content }}
