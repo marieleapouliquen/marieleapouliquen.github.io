@@ -1884,3 +1884,12 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 @media (hover: hover) { .nav-group:hover .nav-dropdown, .nav-group:focus-within .nav-dropdown { opacity: 1; visibility: visible; transform: none; } .nav-group:hover .nav-caret { transform: rotate(180deg); } }
 .nav-group.is-open .nav-dropdown { opacity: 1; visibility: visible; transform: none; }
 .nav-group.is-open .nav-caret { transform: rotate(180deg); }
+
+/* ---------- Onglet actif du menu principal : pastille vert clair (comme FR | EN et le sous-menu) ---------- */
+.site-nav { gap: 0.9rem; align-items: center; }
+.site-nav > a, .nav-group-label { padding: 0.3rem 0.75rem; border: 1px solid transparent; border-radius: 999px; transition: background 0.15s ease, color 0.15s ease; }
+.site-nav > a:hover, .nav-group-label:hover { background: #f3f8f4; color: #1d4a26; }
+.site-nav > a.active, .nav-group-label.active { background: #eaf4ec; border-color: #a9d0b2; color: #1d4a26; font-weight: 600; text-decoration: none; }
+.nav-dropdown { left: 0; }
+.site-nav .lang-switch { margin-left: 0.4rem; }
+@media (max-width: 700px) { .site-nav { gap: 0.3rem; } .site-nav > a, .nav-group-label { padding: 0.25rem 0.55rem; } }
