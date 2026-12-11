@@ -1954,10 +1954,6 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .etc-hero-inner { position: relative; width: 100%; max-width: 1070px; margin: 0 auto; padding: 0 2rem 16vh; color: #fff; }
 .etc-hero-title { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.8rem, 6.5vw, 5rem); letter-spacing: 0.03em; line-height: 1.05; color: #fff; }
 .etc-hero-sub { margin: 1rem 0 0; font-family: var(--font-sans); font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.3rem); color: #fff; }
-.etc-hero-title, .etc-hero-sub { animation: etc-rise 1.6s ease both; }
-.etc-hero-sub { animation-delay: 0.4s; }
-@keyframes etc-rise { from { opacity: 0; transform: translateY(16px); letter-spacing: 0.14em; } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .etc-hero-title, .etc-hero-sub { animation: none; } }
 
 .etc-band { background: #fcf7f5; padding: 3.5rem 0; }
 .etc-cols { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1070px; }
@@ -1978,3 +1974,23 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
   .etc-col, .etc-col:first-child { border-left: 0; padding: 1.4rem 0; border-top: 1px solid #e3e3e3; }
   .etc-col:first-child { border-top: 0; }
 }
+
+/* Accueil : menu transparent posé sur la photo */
+.header-overlay .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; background: transparent; border-bottom: 0; }
+.header-overlay .etc-hero { height: 100vh; max-height: none; }
+@media (max-width: 800px) { .header-overlay .etc-hero { height: 80vh; } }
+.header-overlay .etc-hero::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 170px; background: linear-gradient(180deg, rgba(20, 25, 45, 0.45) 0%, rgba(20, 25, 45, 0) 100%); pointer-events: none; }
+.header-overlay .site-brand, .header-overlay .site-nav > a, .header-overlay .nav-group-label { color: #fff; }
+.header-overlay .site-nav > a:hover, .header-overlay .nav-group-label:hover { color: #fff; background: rgba(255, 255, 255, 0.18); }
+.header-overlay .site-nav > a.active, .header-overlay .nav-group-label.active { color: #fff; background: rgba(255, 255, 255, 0.22); border-color: rgba(255, 255, 255, 0.55); }
+.header-overlay .lang-switch { background: rgba(255, 255, 255, 0.18); border-color: rgba(255, 255, 255, 0.55); color: rgba(255, 255, 255, 0.8); }
+.header-overlay .site-nav .lang-switch a, .header-overlay .lang-switch .lang-current { color: #fff; }
+.header-overlay .nav-toggle { color: #fff; border-color: rgba(255, 255, 255, 0.6); }
+
+/* Accueil : nom animé en haut à gauche (lettres qui apparaissent une à une, comme le titre d'ETC) */
+.header-overlay .site-brand--anim { font-size: 2.1rem; line-height: 1.1; letter-spacing: 0.01em; white-space: nowrap; }
+.site-brand--anim span { display: inline-block; opacity: 0; animation: brand-in 0.6s ease forwards; animation-delay: calc(var(--i) * 55ms + 150ms); }
+@keyframes brand-in { from { opacity: 0; transform: translateY(0.25em); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .site-brand--anim span { opacity: 1; animation: none; } }
+@media (max-width: 700px) { .header-overlay .site-brand--anim { font-size: 1.6rem; } }
+.header-overlay .site-main--full { padding-bottom: 0; }

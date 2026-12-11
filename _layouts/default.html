@@ -29,11 +29,13 @@
 
   {% feed_meta %}
 </head>
-<body{% if page.accent %} class="accent-{{ page.accent }}"{% endif %}>
+<body class="{% if page.accent %}accent-{{ page.accent }}{% endif %}{% if page.header_overlay %} header-overlay{% endif %}">
 
   <header class="site-header">
     <div class="container header-inner">
-      {% if page.url != home_url or page.show_brand %}
+      {% if page.header_overlay %}
+        <a href="{{ home_url | relative_url }}" class="site-brand site-brand--anim" aria-label="{{ site.title }}">{%- assign brand_chars = site.title | split: "" -%}{%- for ch in brand_chars -%}<span aria-hidden="true" style="--i:{{ forloop.index0 }}">{% if ch == " " %}&nbsp;{% else %}{{ ch }}{% endif %}</span>{%- endfor -%}</a>
+      {% elsif page.url != home_url or page.show_brand %}
         <a href="{{ home_url | relative_url }}" class="site-brand">{{ site.title }}</a>
       {% else %}
         <a href="{{ home_url | relative_url }}" class="site-brand site-brand-hidden" aria-label="{{ site.title }}"></a>
