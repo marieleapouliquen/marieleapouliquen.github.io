@@ -1952,8 +1952,8 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .etc-hero { position: relative; height: calc(100vh - 80px); min-height: 460px; max-height: 900px; background: #7a8ed6 url("/assets/img/banner.jpg") center / cover no-repeat; display: flex; align-items: flex-end; overflow: hidden; }
 .etc-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(176deg, #ffefef 20%, #7a8ed6 60%); opacity: 0.6; }
 .etc-hero-inner { position: relative; width: 100%; max-width: 1070px; margin: 0 auto; padding: 0 2rem 16vh; color: #fff; }
-.etc-hero-title { margin: 0; font-family: 'Catamaran', var(--font-sans); font-weight: 300; font-size: clamp(2.8rem, 6.5vw, 5rem); letter-spacing: 0.03em; line-height: 1.05; color: #fff; }
-.etc-hero-sub { margin: 1rem 0 0; font-family: 'Catamaran', var(--font-sans); font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.3rem); color: #fff; }
+.etc-hero-title { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.8rem, 6.5vw, 5rem); letter-spacing: 0.03em; line-height: 1.05; color: #fff; }
+.etc-hero-sub { margin: 1rem 0 0; font-family: var(--font-sans); font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.3rem); color: #fff; }
 .etc-hero-title, .etc-hero-sub { animation: etc-rise 1.6s ease both; }
 .etc-hero-sub { animation-delay: 0.4s; }
 @keyframes etc-rise { from { opacity: 0; transform: translateY(16px); letter-spacing: 0.14em; } to { opacity: 1; transform: none; } }
@@ -1964,14 +1964,12 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .etc-col { display: block; padding: 1rem 2.2rem 1.2rem; border-left: 1px solid #e3e3e3; text-decoration: none; color: inherit; }
 .etc-col:first-child { border-left: 0; padding-left: 0; }
 .etc-icon { display: inline-flex; color: #86bfe8; margin-bottom: 1rem; transition: color 0.2s ease; }
-.etc-col h2 { font-family: 'Comfortaa', var(--font-sans); font-size: 1.15rem; font-weight: 700; color: #86bfe8; margin: 0 0 1rem; padding: 0; border: 0; line-height: 1.4; transition: color 0.2s ease; }
-.etc-col p { color: #777; font-family: 'Catamaran', var(--font-sans); font-size: 1.02rem; line-height: 1.8; margin: 0 0 1rem; }
-.etc-more { font-family: 'Catamaran', var(--font-sans); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: #d0d0d0; transition: color 0.2s ease; }
+.etc-col h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; color: #86bfe8; margin: 0 0 1rem; padding: 0; border: 0; line-height: 1.4; transition: color 0.2s ease; }
+.etc-col p { color: #6b6b6b; font-family: var(--font-sans); font-size: 0.95rem; line-height: 1.75; margin: 0 0 1rem; }
+.etc-more { font-family: var(--font-sans); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: #d0d0d0; transition: color 0.2s ease; }
 .etc-col:hover h2, .etc-col:hover .etc-icon { color: #91d660; }
 .etc-col:hover .etc-more { color: #86bfe8; }
 
-.etc-news { max-width: 1070px; padding-top: 3rem; padding-bottom: 1rem; }
-.etc-news h2 { font-family: 'Comfortaa', var(--font-sans); font-weight: 700; font-size: 1.15rem; color: #13315c; margin: 0 0 1.2rem; }
 
 @media (max-width: 800px) {
   .etc-hero { height: 70vh; }

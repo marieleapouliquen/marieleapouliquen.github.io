@@ -38,21 +38,3 @@ description: Marie-Léa Pouliquen
     </a>
   </div>
 </section>
-
-<section class="container etc-news">
-<h2>Dernières actualités</h2>
-<table class="news-table">
-{% assign sorted_news = site.news | sort: 'date' | reverse %}
-{% for item in sorted_news limit:5 %}
-  <tr>
-    <td class="news-date">{% include date-fr.html date=item.date %}</td>
-    <td class="news-content">
-      {% if item.title %}
-        <a href="{{ '/mediation-scientifique/' | relative_url }}#{{ item.date | date: '%Y-%m-%d' }}" class="news-title">{{ item.title }}</a>
-      {% endif %}
-      {% if item.venue %}<span class="news-venue">{{ item.venue }}</span>{% endif %}
-    </td>
-  </tr>
-{% endfor %}
-</table>
-</section>
