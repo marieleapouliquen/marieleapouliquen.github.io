@@ -8,11 +8,11 @@ description: "Terra Klima : projet de médiation sur le climat. Comprendre le sy
 ---
 
 <div class="tk-project-head">
+  <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="tk-project-logo">
   <div>
     <h1>Terra Klima</h1>
     <p class="tk-project-tagline">Comprendre le système climatique à l'heure de l'Anthropocène</p>
   </div>
-  <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="tk-project-logo">
 </div>
 
 ## Préambule {#preambule}

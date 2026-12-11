@@ -1,0 +1,11 @@
+# Sous-menu de la page Cours universitaires (/enseignement/) : ancres vers les sections.
+- title: Présentation
+  cible: presentation
+- title: Objectifs pédagogiques
+  cible: objectifs
+- title: Organisation du cours
+  cible: organisation
+- title: Supports de cours
+  cible: supports
+- title: Ressources externes
+  cible: ressources

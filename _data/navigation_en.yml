@@ -15,19 +15,17 @@
     - title: Publications
       url: /en/publications/
 
-- title: Science communication
-  children:
-    - title: <em>Terra Klima</em> training (FR)
-      url: /terra-klima/
-      section: true
-    - title: Public talks (FR)
-      url: /mediation-scientifique/
-
 - title: Teaching
   children:
-    - title: University courses
+    - title: Advanced course <em>Climate and fluid envelope dynamics</em>
       url: /en/teaching/
+    - title: General course <em>Terra Klima</em> (FR)
+      url: /terra-klima/
+      section: true
     - title: School Year Abroad (FR)
       url: /sya/
     - title: Archives
       url: /en/archives/
+
+- title: Public talks (FR)
+  url: /mediation-scientifique/

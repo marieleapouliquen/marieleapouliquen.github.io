@@ -16,19 +16,17 @@
     - title: Publications
       url: /publications/
 
-- title: Médiation scientifique
-  children:
-    - title: Formation <em>Terra Klima</em>
-      url: /terra-klima/
-      section: true
-    - title: Conférences grand public
-      url: /mediation-scientifique/
-
 - title: Enseignement
   children:
-    - title: Cours universitaires
+    - title: Formation avancée <em>Climat et dynamique des enveloppes fluides</em>
       url: /enseignement/
+    - title: Formation généraliste <em>Terra Klima</em>
+      url: /terra-klima/
+      section: true
     - title: School Year Abroad (2021-24)
       url: /sya/
     - title: Archives
       url: /archives/
+
+- title: Conférences grand public
+  url: /mediation-scientifique/

@@ -2014,3 +2014,21 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .header-overlay .site-footer { opacity: 0; animation: footer-fade 1.4s ease 1.3s forwards; }
 @keyframes footer-fade { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .header-overlay .site-footer { opacity: 1; animation: none; } }
+
+/* ---------- Page Cours universitaires ---------- */
+.course-facts { color: var(--color-muted); font-size: 0.92rem; margin-top: -0.3rem; }
+.course-goals, .course-parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 1rem 0 0.5rem; }
+.course-goals > div, .course-parts > div { border: 1px solid var(--color-border); border-radius: 8px; padding: 1rem 1.2rem; background: #fff; }
+.course-goals h3, .course-parts h3 { font-size: 1.15rem; margin: 0 0 0.6rem; }
+.course-goals ul, .course-parts ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; line-height: 1.5; }
+.course-goals li, .course-parts li { margin-bottom: 0.35rem; }
+.course-part-num { margin: 0 0 0.2rem; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-muted); }
+.deck-frame--pdf { aspect-ratio: 4 / 3; background: #f4f4f4; }
+@media (max-width: 800px) { .course-goals, .course-parts { grid-template-columns: 1fr; } }
+.site-nav .nav-group:last-of-type .nav-dropdown { left: auto; right: -0.9rem; }
+/* Terra Klima : le globe flotte à droite, le Préambule remonte sous le titre et s'enroule autour */
+.tk-project-head { display: block; margin-bottom: 0; }
+.tk-project-head .tk-project-logo { float: right; margin: 0 0 1rem 2.5rem; }
+.tk-project-head + h2, .tk-project-head ~ h2#preambule { margin-top: 1.8rem; }
+#syllabus { clear: both; }
+@media (max-width: 600px) { .tk-project-head .tk-project-logo { width: 110px; height: 110px; margin-left: 1rem; } }
