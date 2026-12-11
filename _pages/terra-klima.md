@@ -3,6 +3,7 @@ layout: default
 permalink: /terra-klima/
 title: ""
 subnav: terra_klima_nav
+accent: teal
 description: "Terra Klima : projet de médiation sur le climat. Comprendre le système climatique à l'heure de l'Anthropocène."
 ---
 
@@ -48,18 +49,29 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
 
 <p>Support des premières séances de formation</p>
 
-<div class="course-downloads">
-  <a href="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
-    <span class="download-num">Séance 1</span>
-    <span class="download-title">La Terre, ses grandes composantes et leurs interactions</span>
-    <span class="download-meta">Présentation en ligne · 19 diapositives</span>
-  </a>
-  <a href="{{ '/assets/cours/processus-climatiques-seance-2.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
-    <span class="download-num">Séance 2</span>
-    <span class="download-title">Le système climatique : énergie solaire et rayonnement</span>
-    <span class="download-meta">Présentation en ligne · 25 diapositives</span>
-  </a>
+<div class="deck-viewer">
+  <div class="deck-tabs" role="tablist">
+    <button type="button" role="tab" class="active" aria-selected="true" data-src="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}"><span>Séance 1</span> La Terre, ses grandes composantes et leurs interactions</button>
+    <button type="button" role="tab" aria-selected="false" data-src="{{ '/assets/cours/processus-climatiques-seance-2.html' | relative_url }}"><span>Séance 2</span> Le système climatique : énergie solaire et rayonnement</button>
+  </div>
+  <div class="deck-frame">
+    <iframe src="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}" title="Présentation de la séance" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+  </div>
+  <p class="deck-help">Cliquez sur la diapositive pour avancer (sur son tiers gauche pour revenir), ou utilisez les flèches du clavier. <a class="deck-full" href="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}" target="_blank" rel="noopener">Ouvrir en plein écran ↗</a></p>
 </div>
+
+<script>
+  (function () {
+    var v = document.querySelector('.deck-viewer'); if (!v) return;
+    var f = v.querySelector('iframe'), full = v.querySelector('.deck-full');
+    v.querySelectorAll('.deck-tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        v.querySelectorAll('.deck-tabs button').forEach(function (o) { o.classList.toggle('active', o === b); o.setAttribute('aria-selected', o === b); });
+        f.src = b.dataset.src; full.href = b.dataset.src;
+      });
+    });
+  })();
+</script>
 
 ## Outils interactifs {#outils}
 
@@ -89,4 +101,6 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
 
 Sur devis
 
-Contact : [marieleapouliquen@gmail.com](mailto:marieleapouliquen@gmail.com)
+### Contact
+
+[marieleapouliquen@gmail.com](mailto:marieleapouliquen@gmail.com)
