@@ -9,21 +9,22 @@ show_brand: true
 description: Marie-Léa Pouliquen
 ---
 
-<div class="container home-v2">
+<div class="container home-v3">
 
-<div class="home-banner home-banner--wide" role="img" aria-label="Paysage forestier"></div>
-
-<section class="home-band home-band--mint">
-<div class="home-panel">
-<h2>À propos</h2>
-{% include about-bio.html %}
+<div class="hv-hero" role="img" aria-label="Paysage forestier">
+  <div class="hv-hero-text">
+    <p class="hv-hero-kicker">Université de Rennes · Géosciences Rennes</p>
+    <p class="hv-hero-title">Doctorante en sciences de la Terre et de l'environnement</p>
+  </div>
 </div>
+
+<section class="hv-section hv-about">
+<p class="hv-label">À propos</p>
+{% include about-bio.html %}
 </section>
 
-<section class="home-band home-band--sage">
-<div class="home-panel home-panel--title">
-<h2>Explorer mon travail</h2>
-</div>
+<section class="hv-section hv-explore">
+<p class="hv-label">Explorer mon travail</p>
 <div class="home-tk-wrap">
 <a href="{{ '/terra-klima/' | relative_url }}" class="home-tk" aria-label="Découvrir la formation Terra Klima">
   <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="home-tk-logo">
@@ -65,9 +66,8 @@ description: Marie-Léa Pouliquen
 </div>
 </section>
 
-<section class="home-band home-band--mint">
-<div class="home-panel">
-<h2>Dernières actualités</h2>
+<section class="hv-section hv-news">
+<p class="hv-label">Dernières actualités</p>
 <table class="news-table">
 {% assign sorted_news = site.news | sort: 'date' | reverse %}
 {% for item in sorted_news limit:5 %}
@@ -82,7 +82,6 @@ description: Marie-Léa Pouliquen
   </tr>
 {% endfor %}
 </table>
-</div>
 </section>
 
 </div>
