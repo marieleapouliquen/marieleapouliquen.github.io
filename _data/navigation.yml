@@ -16,16 +16,19 @@
     - title: Publications
       url: /publications/
 
-- title: Enseignement et médiation scientifique
+- title: Médiation scientifique
+  children:
+    - title: Formation <em>Terra Klima</em>
+      url: /terra-klima/
+      section: true
+    - title: Conférences grand public
+      url: /mediation-scientifique/
+
+- title: Enseignement
   children:
     - title: Cours universitaires
       url: /enseignement/
-    - title: Terra Klima
-      url: /terra-klima/
-      section: true
     - title: School Year Abroad (2021-24)
       url: /sya/
-    - title: Conférences
-      url: /mediation-scientifique/
     - title: Archives
       url: /archives/
