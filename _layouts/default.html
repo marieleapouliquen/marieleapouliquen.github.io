@@ -29,7 +29,8 @@
 
   {% feed_meta %}
 </head>
-<body>
+{%- assign url_debut = page.url | slice: 0, 12 -%}
+<body{% if url_debut == '/cap-nature/' %} class="menu-compact"{% endif %}>
 
   <header class="site-header">
     <div class="container header-inner">
