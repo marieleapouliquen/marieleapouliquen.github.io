@@ -735,3 +735,12 @@ html:has(.cn) { scroll-behavior: smooth; }
 .cn .cn-page-subtitle { margin: 0.35rem 0 1.6rem 0; font-size: 1.05rem; font-weight: 500; color: var(--green); }
 .cn .cn-page-lead { margin: 0; font-family: var(--font-serif); font-size: 1.4rem; line-height: 1.4; color: var(--teal-dark); max-width: none; }
 .cn .cn-page-lead strong { color: var(--color-text); }
+
+/* ---------- Même largeur de contenu que les autres pages du site (colonne centrée de 780 px) ---------- */
+.cn { --readw: 780px; --cn-left: max(2rem, calc((100% - var(--readw)) / 2)); }
+.cn .cn-container, .cn .section-full-bleed > .cn-container { padding: 0 max(2rem, calc((100% - var(--readw)) / 2)); }
+.cn .cn-page-content, .cn .section-full-bleed .cn-page-content { max-width: var(--readw); margin: 0 auto; }
+.cn .acc { max-width: var(--readw); margin: 0 auto; }
+@media (max-width: 860px) { .cn .acc { margin: 0 2rem; } }
+@media (max-width: 800px) { .cn .acc { margin: 0 1rem; } }
+@media (max-width: 800px) { .cn .acc { margin: 0 2rem; } }
