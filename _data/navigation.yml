@@ -16,13 +16,13 @@
     - title: Publications
       url: /publications/
 
-- title: Archives
+- title: Médiation scientifique
   children:
-    - title: Formation généraliste <em>Terra Klima</em>
+    - title: Formation <em>Terra Klima</em>
       url: /terra-klima/
       section: true
-    - title: Anciens sites pédagogiques
-      url: /archives/
+    - title: Conférences grand public
+      url: /mediation-scientifique/
 
-- title: Conférences grand public
-  url: /mediation-scientifique/
+- title: Archives
+  url: /archives/

@@ -18,7 +18,7 @@ Entre 2021 et 2024, j'ai animé plusieurs sites pédagogiques, liés à mon ense
     <div class="terra-card-content">
       <span class="terra-card-num">2021-2024 · terraklima.fr</span>
       <h3>Terra Klima</h3>
-      <p>Blog consacré à l'enseignement des sciences de la Terre et du climat : carnets de sciences (écologie, géologie, climatologie, océanographie, atmosphère), activités en ligne et médiation scientifique.</p>
+      <p>Blog consacré à l'enseignement des sciences de la Terre et du climat : activités en ligne et médiation scientifique.</p>
     </div>
   </a>
 
@@ -27,7 +27,7 @@ Entre 2021 et 2024, j'ai animé plusieurs sites pédagogiques, liés à mon ense
     <div class="terra-card-content">
       <span class="terra-card-num">2021-2024 · envirosya.fr</span>
       <h3>Enviro'SYA</h3>
-      <p>Blog de classe et de l'Enviro'Club de School Year Abroad France : travaux d'élèves, sorties pédagogiques, évènements et station météo.</p>
+      <p>Blog de classe et de l'Enviro'Club de School Year Abroad France : fiches de cours, travaux d'élèves, sorties pédagogiques, évènements et station météo.</p>
     </div>
   </a>
 

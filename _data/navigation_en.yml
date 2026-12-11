@@ -15,13 +15,13 @@
     - title: Publications
       url: /en/publications/
 
-- title: Archives
+- title: Science communication
   children:
-    - title: General course <em>Terra Klima</em> (FR)
+    - title: <em>Terra Klima</em> course (FR)
       url: /terra-klima/
       section: true
-    - title: Former educational websites
-      url: /en/archives/
+    - title: Public talks (FR)
+      url: /mediation-scientifique/
 
-- title: Public talks (FR)
-  url: /mediation-scientifique/
+- title: Archives
+  url: /en/archives/
