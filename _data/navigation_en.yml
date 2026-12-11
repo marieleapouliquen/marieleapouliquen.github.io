@@ -1,4 +1,5 @@
 # English menu (pages under /en/). Order = display order in the header.
+# An item with "children" becomes a dropdown tab.
 
 - title: Home
   url: /en/
@@ -6,8 +7,13 @@
 - title: About me
   url: /en/about/
 
-- title: Publications
-  url: /en/publications/
+- title: Research
+  children:
+    - title: PhD project (FR)
+      url: /cap-nature/
+      section: true
+    - title: Publications
+      url: /en/publications/
 
 - title: Teaching
   url: /en/teaching/
@@ -17,7 +23,3 @@
 
 - title: Archives
   url: /en/archives/
-
-- title: 2024-27 Cap Nature (FR)
-  url: /cap-nature/
-  section: true

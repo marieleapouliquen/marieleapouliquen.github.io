@@ -1873,3 +1873,22 @@ body.menu-compact .site-brand { font-size: 1.1rem; }
 body.menu-compact .site-nav { gap: 1.3rem; }
 body.menu-compact .site-nav a { font-size: 0.82rem; }
 body.menu-compact .lang-switch { font-size: 0.75rem; padding: 0.15rem 0.55rem; }
+
+/* ---------- Onglet déroulant (Recherche : Projet doctoral, Publications) ---------- */
+.nav-group { position: relative; display: inline-flex; }
+.nav-group-label { font: inherit; font-family: var(--font-sans); font-size: 0.95rem; color: var(--color-muted); background: none; border: none; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 0.3rem; }
+.nav-group-label:hover { color: var(--color-text); }
+.nav-group-label.active { color: #1d4a26; font-weight: 600; text-decoration: underline; text-decoration-color: #a9d0b2; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.nav-caret { font-size: 0.7em; transition: transform 0.2s ease; }
+.nav-dropdown { position: absolute; top: 100%; left: -0.9rem; z-index: 300; min-width: 190px; padding: 0.5rem 0; margin-top: 0.6rem;
+  background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: flex; flex-direction: column; opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s; }
+.nav-dropdown::before { content: ""; position: absolute; top: -0.7rem; left: 0; right: 0; height: 0.7rem; }   /* pont pour garder le survol */
+.site-nav .nav-dropdown a { padding: 0.45rem 0.9rem; white-space: nowrap; }
+.site-nav .nav-dropdown a:hover { background: #eaf4ec; color: #1d4a26; }
+.site-nav .nav-dropdown a.active { text-decoration: none; background: #eaf4ec; }
+@media (hover: hover) { .nav-group:hover .nav-dropdown, .nav-group:focus-within .nav-dropdown { opacity: 1; visibility: visible; transform: none; } .nav-group:hover .nav-caret { transform: rotate(180deg); } }
+.nav-group.is-open .nav-dropdown { opacity: 1; visibility: visible; transform: none; }
+.nav-group.is-open .nav-caret { transform: rotate(180deg); }
+body.menu-compact .nav-group-label { font-size: 0.82rem; }
+body.menu-compact .site-nav .nav-dropdown a { font-size: 0.85rem; }

@@ -1,5 +1,6 @@
 # Menu principal du site
-# L'ordre ici détermine l'ordre d'affichage dans le header
+# L'ordre ici détermine l'ordre d'affichage dans le header.
+# Un élément avec « children » devient un onglet déroulant ; « section: true » le garde actif sur les sous-pages.
 
 - title: Accueil
   url: /
@@ -7,8 +8,13 @@
 - title: A propos
   url: /about/
 
-- title: Publications
-  url: /publications/
+- title: Recherche
+  children:
+    - title: Projet doctoral
+      url: /cap-nature/
+      section: true
+    - title: Publications
+      url: /publications/
 
 - title: Enseignement
   url: /enseignement/
@@ -18,7 +24,3 @@
 
 - title: Archives
   url: /archives/
-
-- title: 2024-27 Cap Nature
-  url: /cap-nature/
-  section: true

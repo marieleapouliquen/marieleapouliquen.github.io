@@ -40,11 +40,22 @@
         <a href="{{ home_url | relative_url }}" class="site-brand site-brand-hidden" aria-label="{{ site.title }}"></a>
       {% endunless %}
       <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}Navigation principale{% endif %}">
+        {% assign current = page.url | replace: '/index.html', '/' %}
         {% for item in nav %}
-          {% if item.external %}
+          {% if item.children %}
+            {% assign group_active = false %}
+            {% for c in item.children %}{% assign prefix = current | slice: 0, c.url.size %}{% if current == c.url or c.section and prefix == c.url %}{% assign group_active = true %}{% endif %}{% endfor %}
+            <div class="nav-group{% if group_active %} is-current{% endif %}">
+              <button type="button" class="nav-group-label{% if group_active %} active{% endif %}" aria-expanded="false" aria-haspopup="true">{{ item.title }} <span class="nav-caret" aria-hidden="true">▾</span></button>
+              <div class="nav-dropdown">
+                {% for c in item.children %}{% assign prefix = current | slice: 0, c.url.size %}
+                <a href="{{ c.url | relative_url }}"{% if current == c.url or c.section and prefix == c.url %} class="active" aria-current="page"{% endif %}>{{ c.title }}</a>
+                {% endfor %}
+              </div>
+            </div>
+          {% elsif item.external %}
             <a href="{{ item.url }}" target="_blank" rel="noopener" class="nav-external">{{ item.title }} <span class="nav-arrow">↗</span></a>
           {% else %}
-            {% assign current = page.url | replace: '/index.html', '/' %}
             <a href="{{ item.url | relative_url }}"
                {% assign prefix = current | slice: 0, item.url.size %}{% if current == item.url or item.section and prefix == item.url %}class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
           {% endif %}
@@ -84,5 +95,23 @@
     </div>
   </footer>
   
+  <script>
+    (function () {
+      var groups = document.querySelectorAll('.nav-group');
+      function closeAll(except) { groups.forEach(function (g) { if (g !== except) { g.classList.remove('is-open'); g.querySelector('.nav-group-label').setAttribute('aria-expanded', 'false'); } }); }
+      groups.forEach(function (g) {
+        var btn = g.querySelector('.nav-group-label');
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var open = !g.classList.contains('is-open');
+          closeAll(g);
+          g.classList.toggle('is-open', open);
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      });
+      document.addEventListener('click', function () { closeAll(null); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(null); });
+    })();
+  </script>
 </body>
 </html>
