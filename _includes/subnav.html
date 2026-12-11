@@ -17,6 +17,7 @@
       var s = secs(); if (!s.length) return;
       var y = window.scrollY + window.innerHeight * 0.3, cur = s[0];
       s.forEach(function (e) { if (e.getBoundingClientRect().top + window.scrollY <= y) cur = e; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) cur = s[s.length - 1];
       links.forEach(function (a) {
         var on = a.getAttribute('data-cible') === cur.id;
         a.classList.toggle('active', on);

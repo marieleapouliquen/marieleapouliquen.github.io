@@ -47,7 +47,7 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
 
 ## Processus du système climatique {#cours}
 
-<p>Support des premières séances de formation</p>
+<p>Support des premières séances de formation dispensée à l'Institut Supérieur de l'Environnement, campus de Versailles, sept. 2020 - mars 2021</p>
 
 <div class="deck-viewer">
   <div class="deck-tabs" role="tablist">
@@ -97,7 +97,9 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
 
 </div>
 
-### Coût de la formation
+<hr class="tk-sep">
+
+### Coût de la formation {#cout}
 
 Sur devis
 

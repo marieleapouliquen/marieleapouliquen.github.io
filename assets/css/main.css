@@ -1931,3 +1931,5 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 /* Bandeau d'ancres aligné à droite (sur le sélecteur FR | EN) */
 .subnav ul { justify-content: flex-end; margin: 0; }
 @media (max-width: 600px) { .subnav ul { justify-content: flex-start; } }
+.tk-sep { border: 0; border-top: 1px solid var(--color-border); margin: 3rem 0 1.5rem; }
+.page-content h3[id] { scroll-margin-top: 5rem; }
