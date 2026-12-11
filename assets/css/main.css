@@ -1867,12 +1867,6 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 /* Onglet actif du menu principal en vert (même vert que le sélecteur FR | EN) */
 .site-nav a.active { color: #1d4a26; font-weight: 600; text-decoration: underline; text-decoration-color: #a9d0b2; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
-/* Pages Cap Nature : menu principal réduit, pour laisser la place au sous-menu */
-body.menu-compact .site-header { padding: 0.55rem 0; }
-body.menu-compact .site-brand { font-size: 1.1rem; }
-body.menu-compact .site-nav { gap: 1.3rem; }
-body.menu-compact .site-nav a { font-size: 0.82rem; }
-body.menu-compact .lang-switch { font-size: 0.75rem; padding: 0.15rem 0.55rem; }
 
 /* ---------- Onglet déroulant (Recherche : Projet doctoral, Publications) ---------- */
 .nav-group { position: relative; display: inline-flex; }
@@ -1890,5 +1884,3 @@ body.menu-compact .lang-switch { font-size: 0.75rem; padding: 0.15rem 0.55rem; }
 @media (hover: hover) { .nav-group:hover .nav-dropdown, .nav-group:focus-within .nav-dropdown { opacity: 1; visibility: visible; transform: none; } .nav-group:hover .nav-caret { transform: rotate(180deg); } }
 .nav-group.is-open .nav-dropdown { opacity: 1; visibility: visible; transform: none; }
 .nav-group.is-open .nav-caret { transform: rotate(180deg); }
-body.menu-compact .nav-group-label { font-size: 0.82rem; }
-body.menu-compact .site-nav .nav-dropdown a { font-size: 0.85rem; }
