@@ -16,10 +16,20 @@
       url: /en/publications/
 
 - title: Teaching
-  url: /en/teaching/
+  children:
+    - title: University courses
+      url: /en/teaching/
+    - title: School Year Abroad (FR)
+      url: /sya/
 
-- title: Science communication (FR)
-  url: /mediation-scientifique/
+- title: Science communication
+  children:
+    - title: Talks and resources (FR)
+      url: /mediation-scientifique/
+      section: true
+    - title: Terra Klima (FR)
+      url: /terra-klima/
+      section: true
 
 - title: Archives
   url: /en/archives/

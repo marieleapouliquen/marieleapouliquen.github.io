@@ -17,10 +17,20 @@
       url: /publications/
 
 - title: Enseignement
-  url: /enseignement/
+  children:
+    - title: Cours universitaires
+      url: /enseignement/
+    - title: School Year Abroad (2021-24)
+      url: /sya/
 
 - title: Médiation scientifique
-  url: /mediation-scientifique/
+  children:
+    - title: Conférences et ressources
+      url: /mediation-scientifique/
+      section: true
+    - title: Terra Klima (2019-21)
+      url: /terra-klima/
+      section: true
 
 - title: Archives
   url: /archives/

@@ -1893,3 +1893,4 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .nav-dropdown { left: 0; }
 .site-nav .lang-switch { margin-left: 0.4rem; }
 @media (max-width: 700px) { .site-nav { gap: 0.3rem; } .site-nav > a, .nav-group-label { padding: 0.25rem 0.55rem; } }
+.nav-caret { font-size: 0.95em; line-height: 1; opacity: 0.8; }
