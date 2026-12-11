@@ -758,3 +758,7 @@ html:has(.cn) { scroll-behavior: smooth; }
 .cn .partner-banner img[alt="Terra Forma"] { height: 88px; max-width: 120px; opacity: 0.9; }
 .cn .partner-banner { gap: 1.6rem; flex-wrap: nowrap; }
 @media (max-width: 800px) { .cn .partner-banner { flex-wrap: wrap; } }
+
+/* Bandeau d'ancres aligné à droite (sur le sélecteur FR | EN), comme Terra Klima */
+.cn .cn-header-inner { justify-content: flex-end; }
+.cn .cn-header .main-nav ul { margin-left: 0; justify-content: flex-end; }
