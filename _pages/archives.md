@@ -13,15 +13,6 @@ Entre 2021 et 2024, j'ai animé plusieurs sites pédagogiques, liés à mon ense
 
 <div class="terra-cards archive-cards">
 
-  <a href="/terraklima/" class="terra-card">
-    <div class="terra-card-image" style="background-image: url('{{ '/assets/img/archives/terraklima.jpg' | relative_url }}'); background-position: top left;"></div>
-    <div class="terra-card-content">
-      <span class="terra-card-num">2021-2024 · terraklima.fr</span>
-      <h3>Terra Klima</h3>
-      <p>Blog consacré à l'enseignement des sciences de la Terre et du climat : activités en ligne et médiation scientifique.</p>
-    </div>
-  </a>
-
   <a href="/envirosya/" class="terra-card">
     <div class="terra-card-image" style="background-image: url('{{ '/assets/img/archives/envirosya.jpg' | relative_url }}'); background-position: top left;"></div>
     <div class="terra-card-content">
