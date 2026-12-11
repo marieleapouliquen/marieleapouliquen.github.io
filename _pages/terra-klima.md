@@ -6,16 +6,12 @@ description: "Terra Klima : projet de médiation sur le climat. Comprendre le sy
 ---
 
 <div class="tk-project-head">
-  <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="tk-project-logo">
   <div>
     <h1>Terra Klima</h1>
     <p class="tk-project-tagline">Comprendre le système climatique à l'heure de l'Anthropocène</p>
   </div>
+  <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="tk-project-logo">
 </div>
-
-Terra Klima est la micro-entreprise de médiation scientifique sur le climat que j'ai créée en 2019 et animée jusqu'en 2021. Elle visait à faire passer d'une vision passive des enjeux environnementaux à une connaissance des processus climatiques fondamentaux, et à un décryptage des causes et des conséquences du changement climatique.
-
-La première version du site terraklima.fr (2020-2021) en était le support. Je l'ai ensuite remanié avec le contenu des cours donnés à School Year Abroad : cette seconde version est consultable dans les <a href="{{ '/archives/' | relative_url }}">archives</a>.
 
 ## Préambule
 
@@ -45,14 +41,11 @@ Définition du système climatique · Bilan radiatif et effet de serre · La cir
 
 La formation s'appuie sur une pédagogie active, notamment par des projets de recherche menés en groupe : chaque séance part d'un problème avant tout apport théorique, et les étudiants s'emparent en autonomie de sujets non traités en cours. Son contenu s'appuie sur des travaux de recherche reconnus à l'international. En particulier, les données relatives au changement climatique sont alignées sur le dernier rapport d'évaluation du GIEC.
 
-### Évaluation
+**Coût de la formation :** sur devis · **Contact :** [marieleapouliquen@gmail.com](mailto:marieleapouliquen@gmail.com)
 
-- **Examen écrit (60 %)** : restitution des connaissances et exercices d'analyse
-- **Contrôle continu (40 %)** : participation aux cours, restitutions orales des exposés
+## Processus du système climatique
 
-## Processus du système climatique · Initiation
-
-<p>Cours d'introduction à la complexité du système climatique · <strong>Institut Supérieur de l'Environnement</strong> · Licence 2 · 2020-2021</p>
+<p>Support des premières séances de formation</p>
 
 <div class="course-downloads">
   <a href="{{ '/assets/cours/processus-climatiques-seance-1.html' | relative_url }}" class="download-card" target="_blank" rel="noopener">
@@ -68,8 +61,6 @@ La formation s'appuie sur une pédagogie active, notamment par des projets de re
 </div>
 
 ## Outils interactifs
-
-Ces deux simulateurs conçus pour Terra Klima permettent de manipuler soi-même des modèles climatiques simplifiés.
 
 <div class="terra-cards">
 

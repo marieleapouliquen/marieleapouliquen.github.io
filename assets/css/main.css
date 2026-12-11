@@ -1794,6 +1794,7 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 /* ---------- Page Terra Klima ---------- */
 .tk-project-head { display: flex; align-items: center; gap: 2rem; margin-bottom: 2.5rem; }
 .tk-project-head h1 { margin: 0 0 0.3rem 0; }
+.tk-project-head > div { flex: 1; }
 .tk-project-logo { width: 200px; height: 200px; flex-shrink: 0; }
 .tk-project-tagline { margin: 0; color: var(--color-muted); font-style: italic; }
 .teaching-note { color: var(--color-muted); font-size: 0.95rem; margin: 2rem 0 3rem 0; }
