@@ -2,7 +2,7 @@
 layout: default
 permalink: /terra-klima/co2-rechauffement/
 title: ""
-accent: teal
+accent: terra-klima
 description: "Projection du climat jusqu'en 2100 selon différents scénarios — Terra Klima"
 ---
 

@@ -3,7 +3,7 @@ layout: default
 permalink: /terra-klima/
 title: ""
 subnav: terra_klima_nav
-accent: teal
+accent: terra-klima
 description: "Terra Klima : projet de médiation sur le climat. Comprendre le système climatique à l'heure de l'Anthropocène."
 ---
 

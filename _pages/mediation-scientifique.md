@@ -2,19 +2,10 @@
 layout: default
 permalink: /mediation-scientifique/
 title: ""
-description: Le changement climatique en bref et conférences
+description: Conférences grand public sur le climat et l'environnement
 ---
 
-# Médiation scientifique
-
-## Le changement climatique en bref {#histoire}
-
-<ol class="histoire-list">
-{% assign serie = site.histoire | sort: "ordre" %}
-{% for b in serie %}  <li><a href="{{ b.url | relative_url }}">{{ b.title }}</a></li>
-{% endfor %}</ol>
-
-## Conférences grand public
+# Conférences
 
 <div class="blog-list">
 {% assign items = site.news | sort: 'date' | reverse %}

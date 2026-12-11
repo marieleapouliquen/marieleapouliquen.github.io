@@ -64,15 +64,6 @@ collections:
   pages:
     output: true
     permalink: /:path/
-  histoire:
-    output: true
-
-defaults:
-  - scope:
-      path: ""
-      type: histoire
-    values:
-      layout: histoire
 
 # Plugins
 plugins:

@@ -33,8 +33,8 @@ description: Marie-Léa Pouliquen
   </a>
 
   <a href="{{ '/mediation-scientifique/' | relative_url }}" class="home-card">
-    <h3>Médiation scientifique</h3>
-    <p>« Le changement climatique en bref » et conférences grand public.</p>
+    <h3>Conférences</h3>
+    <p>Conférences grand public sur le climat et l'environnement.</p>
     <span class="home-card-meta">→ Découvrir</span>
   </a>
 

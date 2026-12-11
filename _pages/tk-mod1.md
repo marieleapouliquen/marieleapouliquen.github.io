@@ -2,7 +2,7 @@
 layout: default
 permalink: /terra-klima/planetes-boucle-dor/
 title: ""
-accent: teal
+accent: terra-klima
 description: "Modèle interactif d'équilibre radiatif planétaire — Terra Klima"
 ---
 
