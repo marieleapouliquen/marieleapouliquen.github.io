@@ -7,9 +7,13 @@
 - title: About me
   url: /en/about/
 
-- title: PhD project (FR)
-  url: /cap-nature/
-  section: true
+- title: Research
+  children:
+    - title: PhD project (FR)
+      url: /cap-nature/
+      section: true
+    - title: Publications
+      url: /en/publications/
 
 - title: Teaching and science communication
   children:
@@ -24,6 +28,3 @@
       url: /mediation-scientifique/
     - title: Archives
       url: /en/archives/
-
-- title: Publications
-  url: /en/publications/

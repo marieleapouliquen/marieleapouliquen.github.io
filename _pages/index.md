@@ -9,65 +9,38 @@ show_brand: true
 description: Marie-Léa Pouliquen
 ---
 
-<div class="container home-v3">
-
-<div class="hv-hero" role="img" aria-label="Paysage forestier">
-  <div class="hv-hero-text">
-    <p class="hv-hero-kicker">Université de Rennes · Géosciences Rennes</p>
-    <p class="hv-hero-title">Doctorante en sciences de la Terre et de l'environnement</p>
+<section class="etc-hero" role="img" aria-label="Paysage forestier">
+  <div class="etc-hero-inner">
+    <h1 class="etc-hero-title">Marie-Léa Pouliquen</h1>
+    <p class="etc-hero-sub">Doctorante en sciences de la Terre et de l'environnement · Université de Rennes</p>
   </div>
-</div>
-
-<section class="hv-section hv-about">
-<p class="hv-label">À propos</p>
-{% include about-bio.html %}
 </section>
 
-<section class="hv-section hv-explore">
-<p class="hv-label">Explorer mon travail</p>
-<div class="home-tk-wrap">
-<a href="{{ '/terra-klima/' | relative_url }}" class="home-tk" aria-label="Découvrir la formation Terra Klima">
-  <img src="{{ '/assets/img/terra-klima-globe.png' | relative_url }}" alt="" class="home-tk-logo">
-  <div class="home-tk-text">
-    <p class="home-tk-eyebrow">Formation</p>
-    <h2>Terra Klima</h2>
-    <p class="home-tk-tagline">Comprendre le système climatique à l'heure de l'Anthropocène</p>
-    <p>Une introduction aux processus climatiques fondamentaux et à la pensée systémique, pour former les futurs professionnels de tous secteurs. Présentations des séances et outils interactifs en ligne.</p>
-    <span class="home-tk-cta">Découvrir la formation →</span>
+<section class="etc-band">
+  <div class="container etc-cols">
+    <a class="etc-col" href="{{ '/about/' | relative_url }}">
+      <span class="etc-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+      <h2>À propos</h2>
+      <p>Titulaire d'un double diplôme en ingénierie et en géosciences, je me suis d'abord spécialisée dans l'étude des processus physiques atmosphériques et océaniques, puis j'ai enseigné les sciences de la Terre et de l'environnement…</p>
+      <span class="etc-more">Lire la suite</span>
+    </a>
+    <a class="etc-col" href="{{ '/cap-nature/' | relative_url }}">
+      <span class="etc-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"/><path d="M5 19l7-7"/></svg></span>
+      <h2>Projet doctoral</h2>
+      <p>À l'heure où l'exposition quotidienne à la nature se raréfie, ma thèse examine les conditions dans lesquelles des technologies mobiles peuvent contribuer à renouveler l'expérience de la nature et la connexion au vivant, en contexte urbain…</p>
+      <span class="etc-more">Lire la suite</span>
+    </a>
+    <a class="etc-col" href="{{ '/terra-klima/' | relative_url }}">
+      <span class="etc-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span>
+      <h2>Terra Klima</h2>
+      <p>Une formation pour comprendre le système climatique à l'heure de l'Anthropocène : processus climatiques fondamentaux et pensée systémique, à destination des futurs professionnels de tous secteurs…</p>
+      <span class="etc-more">Lire la suite</span>
+    </a>
   </div>
-</a>
-</div>
-<div class="home-cards home-cards--4">
-
-  <a href="{{ '/about/#recherche' | relative_url }}" class="home-card">
-    <h3>Recherche</h3>
-    <p>Thèse <em>Cap Nature</em> et publications.</p>
-    <span class="home-card-meta">→ Voir mes travaux</span>
-  </a>
-
-  <a href="{{ '/enseignement/' | relative_url }}" class="home-card">
-    <h3>Enseignement</h3>
-    <p>Cours de climatologie en licence et ressources pédagogiques en libre accès.</p>
-    <span class="home-card-meta">→ Accéder aux ressources</span>
-  </a>
-
-  <a href="{{ '/mediation-scientifique/' | relative_url }}" class="home-card">
-    <h3>Conférences</h3>
-    <p>Conférences grand public sur le climat et l'environnement.</p>
-    <span class="home-card-meta">→ Découvrir</span>
-  </a>
-
-  <a href="{{ '/archives/' | relative_url }}" class="home-card">
-    <h3>Archives</h3>
-    <p>Mes anciens sites pédagogiques : Terra Klima, Enviro'SYA et Géosons (2019-2024).</p>
-    <span class="home-card-meta">→ Parcourir les archives</span>
-  </a>
-
-</div>
 </section>
 
-<section class="hv-section hv-news">
-<p class="hv-label">Dernières actualités</p>
+<section class="container etc-news">
+<h2>Dernières actualités</h2>
 <table class="news-table">
 {% assign sorted_news = site.news | sort: 'date' | reverse %}
 {% for item in sorted_news limit:5 %}
@@ -83,5 +56,3 @@ description: Marie-Léa Pouliquen
 {% endfor %}
 </table>
 </section>
-
-</div>

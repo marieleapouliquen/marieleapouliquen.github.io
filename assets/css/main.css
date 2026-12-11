@@ -1945,44 +1945,38 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 @media (max-width: 700px) { .home-tk { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem; } .home-tk-logo { width: 100px; height: 100px; } }
 
 /* ============================================================================
-   ACCUEIL : héros photo, sections aérées, cartes arrondies
+   ACCUEIL façon ETC. (2020, thème Esotera) : grande photo sous un voile
+   dégradé rose → bleu, titre en surimpression, blocs à trois colonnes
+   Palette relevée sur le site ETC : #86bfe8 (bleu), #91d660 (vert), #fcf7f5
    ============================================================================ */
-.home-v3 { padding-top: 1.5rem; }
-.hv-hero { position: relative; aspect-ratio: 16 / 6; border-radius: 18px; overflow: hidden; background: #2b3a2e url("/assets/img/banner.jpg") center / cover no-repeat; display: flex; align-items: flex-end; }
-.hv-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 25, 15, 0) 35%, rgba(10, 25, 15, 0.72) 100%); }
-.hv-hero-text { position: relative; z-index: 1; padding: 2.4rem 2.8rem; color: #fff; max-width: 760px; }
-.hv-hero-kicker { margin: 0 0 0.5rem; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
-.hv-hero-title { margin: 0; font-family: var(--font-serif); font-size: 2.6rem; line-height: 1.1; letter-spacing: -0.01em; }
+.etc-hero { position: relative; height: calc(100vh - 80px); min-height: 460px; max-height: 900px; background: #7a8ed6 url("/assets/img/banner.jpg") center / cover no-repeat; display: flex; align-items: flex-end; overflow: hidden; }
+.etc-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(176deg, #ffefef 20%, #7a8ed6 60%); opacity: 0.6; }
+.etc-hero-inner { position: relative; width: 100%; max-width: 1070px; margin: 0 auto; padding: 0 2rem 16vh; color: #fff; }
+.etc-hero-title { margin: 0; font-family: 'Catamaran', var(--font-sans); font-weight: 300; font-size: clamp(2.8rem, 6.5vw, 5rem); letter-spacing: 0.03em; line-height: 1.05; color: #fff; }
+.etc-hero-sub { margin: 1rem 0 0; font-family: 'Catamaran', var(--font-sans); font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.3rem); color: #fff; }
+.etc-hero-title, .etc-hero-sub { animation: etc-rise 1.6s ease both; }
+.etc-hero-sub { animation-delay: 0.4s; }
+@keyframes etc-rise { from { opacity: 0; transform: translateY(16px); letter-spacing: 0.14em; } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .etc-hero-title, .etc-hero-sub { animation: none; } }
 
-.hv-section { padding: 4rem 0 0; }
-.hv-label { display: inline-block; margin: 0 0 1.6rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #3f6b48; }
-.hv-label::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #8fbf98; margin-right: 0.6rem; vertical-align: 1px; }
+.etc-band { background: #fcf7f5; padding: 3.5rem 0; }
+.etc-cols { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1070px; }
+.etc-col { display: block; padding: 1rem 2.2rem 1.2rem; border-left: 1px solid #e3e3e3; text-decoration: none; color: inherit; }
+.etc-col:first-child { border-left: 0; padding-left: 0; }
+.etc-icon { display: inline-flex; color: #86bfe8; margin-bottom: 1rem; transition: color 0.2s ease; }
+.etc-col h2 { font-family: 'Comfortaa', var(--font-sans); font-size: 1.15rem; font-weight: 700; color: #86bfe8; margin: 0 0 1rem; padding: 0; border: 0; line-height: 1.4; transition: color 0.2s ease; }
+.etc-col p { color: #777; font-family: 'Catamaran', var(--font-sans); font-size: 1.02rem; line-height: 1.8; margin: 0 0 1rem; }
+.etc-more { font-family: 'Catamaran', var(--font-sans); font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: #d0d0d0; transition: color 0.2s ease; }
+.etc-col:hover h2, .etc-col:hover .etc-icon { color: #91d660; }
+.etc-col:hover .etc-more { color: #86bfe8; }
 
-.hv-about .about-layout { grid-template-columns: 1fr 230px; gap: 3.5rem; margin: 0; max-width: none; }
-.hv-about .about-narrative { max-width: 70ch; }
-.hv-about .about-narrative p { font-size: 1rem; line-height: 1.75; }
-.hv-about .about-sidebar .about-photo { border-radius: 14px; margin-bottom: 1.5rem; }
+.etc-news { max-width: 1070px; padding-top: 3rem; padding-bottom: 1rem; }
+.etc-news h2 { font-family: 'Comfortaa', var(--font-sans); font-weight: 700; font-size: 1.15rem; color: #13315c; margin: 0 0 1.2rem; }
 
-.hv-explore { margin-top: 4rem; padding: 3rem; background: #f3f6f1; border-radius: 22px; }
-.hv-explore .home-tk { margin: 0 0 1.4rem; background: #fff; border: 1px solid #e3eae6; border-radius: 16px; box-shadow: 0 1px 2px rgba(20, 33, 53, 0.04); }
-.hv-explore .home-tk:hover { border-color: #8db8c9; box-shadow: 0 10px 28px rgba(20, 33, 53, 0.10); }
-.hv-explore .home-cards { grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin: 0; }
-.hv-explore .home-card { background: #fff; border: 1px solid #e5eae2; border-radius: 14px; padding: 1.4rem 1.4rem 1.2rem; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03); }
-.hv-explore .home-card:hover { border-color: #a9c9ae; transform: translateY(-3px); box-shadow: 0 10px 24px rgba(30, 60, 35, 0.10); }
-.hv-explore .home-card h3 { font-size: 1.35rem; font-weight: 500; }
-.hv-explore .home-card p { color: var(--color-muted); font-size: 0.9rem; }
-.hv-explore .home-card .home-card-meta { font-style: normal; font-weight: 600; color: #3f6b48; }
-
-.hv-news .news-table { margin: 0; }
-
-@media (max-width: 1000px) { .hv-explore .home-cards { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 700px) {
-  .home-v3 { padding-top: 0.8rem; }
-  .hv-hero { aspect-ratio: 4 / 3; border-radius: 14px; }
-  .hv-hero-text { padding: 1.4rem; }
-  .hv-hero-title { font-size: 1.7rem; }
-  .hv-section { padding-top: 2.8rem; }
-  .hv-about .about-layout { grid-template-columns: 1fr; gap: 1.5rem; }
-  .hv-explore { padding: 1.4rem; border-radius: 16px; margin-top: 2.8rem; }
-  .hv-explore .home-cards { grid-template-columns: 1fr; }
+@media (max-width: 800px) {
+  .etc-hero { height: 70vh; }
+  .etc-hero-inner { padding-bottom: 10vh; }
+  .etc-cols { grid-template-columns: 1fr; }
+  .etc-col, .etc-col:first-child { border-left: 0; padding: 1.4rem 0; border-top: 1px solid #e3e3e3; }
+  .etc-col:first-child { border-top: 0; }
 }
