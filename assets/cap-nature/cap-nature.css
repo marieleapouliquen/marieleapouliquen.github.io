@@ -753,3 +753,8 @@ html:has(.cn) { scroll-behavior: smooth; }
 /* Bandeau du sous-menu sans titre : onglets alignés sur le nom du site */
 .cn .cn-header-inner { justify-content: flex-start; }
 .cn .cn-header .main-nav ul { margin-left: -0.8rem; }
+
+/* Logo Terra Forma : dessin fin, un peu plus haut que les autres logos pour rester lisible */
+.cn .partner-banner img[alt="Terra Forma"] { height: 88px; max-width: 120px; opacity: 0.9; }
+.cn .partner-banner { gap: 1.6rem; flex-wrap: nowrap; }
+@media (max-width: 800px) { .cn .partner-banner { flex-wrap: wrap; } }
