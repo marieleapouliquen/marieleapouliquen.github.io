@@ -16,13 +16,6 @@
     - title: Publications
       url: /publications/
 
-- title: Enseignement
-  children:
-    - title: Cours universitaires
-      url: /enseignement/
-    - title: School Year Abroad (2021-24)
-      url: /sya/
-
 - title: Médiation scientifique
   children:
     - title: Conférences
@@ -32,5 +25,11 @@
       url: /terra-klima/
       section: true
 
-- title: Archives
-  url: /archives/
+- title: Enseignement
+  children:
+    - title: Cours universitaires
+      url: /enseignement/
+    - title: School Year Abroad (2021-24)
+      url: /sya/
+    - title: Archives
+      url: /archives/
