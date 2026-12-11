@@ -16,16 +16,12 @@
     - title: Publications
       url: /publications/
 
-- title: Enseignement
+- title: Archives
   children:
-    - title: Formation avancée <em>Climat et dynamique des enveloppes fluides</em>
-      url: /enseignement/
     - title: Formation généraliste <em>Terra Klima</em>
       url: /terra-klima/
       section: true
-    - title: School Year Abroad (2021-24)
-      url: /sya/
-    - title: Archives
+    - title: Anciens sites pédagogiques
       url: /archives/
 
 - title: Conférences grand public

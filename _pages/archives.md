@@ -7,7 +7,7 @@ title: Archives
 description: Mes anciens sites pédagogiques, reconstitués à partir des archives
 ---
 
-Entre 2021 et 2024, j'ai animé plusieurs sites pédagogiques, liés à mon enseignement à l'<a href="{{ '/sya/' | relative_url }}">École Américaine de Rennes</a> (School Year Abroad) et à mes projets de médiation scientifique. Ces sites ne sont plus en ligne sous leur adresse d'origine. Ils ont été reconstitués ici à partir des archives : certaines images et certains sons n'ont pas pu être retrouvés.
+Entre 2021 et 2024, j'ai animé plusieurs sites pédagogiques, liés à mon enseignement à l'École Américaine de Rennes (School Year Abroad) et à mes projets de médiation scientifique. Ces sites ne sont plus en ligne sous leur adresse d'origine. Ils ont été reconstitués ici à partir des archives : certaines images et certains sons n'ont pas pu être retrouvés.
 
 <p class="archive-project">Le projet de médiation sur le climat <a href="{{ '/terra-klima/' | relative_url }}"><strong>Terra Klima</strong></a> (2019-2021), avec ses cours et ses outils interactifs, a sa propre page.</p>
 

@@ -15,16 +15,12 @@
     - title: Publications
       url: /en/publications/
 
-- title: Teaching
+- title: Archives
   children:
-    - title: Advanced course <em>Climate and fluid envelope dynamics</em>
-      url: /en/teaching/
     - title: General course <em>Terra Klima</em> (FR)
       url: /terra-klima/
       section: true
-    - title: School Year Abroad (FR)
-      url: /sya/
-    - title: Archives
+    - title: Former educational websites
       url: /en/archives/
 
 - title: Public talks (FR)

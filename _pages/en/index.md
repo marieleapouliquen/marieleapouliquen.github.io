@@ -18,7 +18,7 @@ description: Marie-Léa Pouliquen
 
 ## Explore my work
 
-<div class="home-cards home-cards--4">
+<div class="home-cards">
 
   <a href="{{ '/en/about/#research' | relative_url }}" class="home-card">
     <h3>Research</h3>
@@ -26,15 +26,9 @@ description: Marie-Léa Pouliquen
     <span class="home-card-meta">→ See my work</span>
   </a>
 
-  <a href="{{ '/en/teaching/' | relative_url }}" class="home-card">
-    <h3>Teaching</h3>
-    <p>Undergraduate climate science courses and open educational resources.</p>
-    <span class="home-card-meta">→ Browse the resources</span>
-  </a>
-
   <a href="{{ '/mediation-scientifique/' | relative_url }}" class="home-card">
     <h3>Science communication</h3>
-    <p>“Climate change in brief” and public talks (in French).</p>
+    <p>Public talks on climate and the environment (in French).</p>
     <span class="home-card-meta">→ Explore</span>
   </a>
 
