@@ -1932,3 +1932,14 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 @media (max-width: 600px) { .subnav ul { justify-content: flex-start; } }
 .tk-sep { border: 0; border-top: 1px solid var(--color-border); margin: 3rem 0 1.5rem; }
 .page-content h3[id] { scroll-margin-top: 5rem; }
+
+/* ---------- Accueil : mise en avant de Terra Klima ---------- */
+.home-tk { display: flex; align-items: center; gap: 2.2rem; margin: 2.5rem 0 1rem; padding: 2rem 2.2rem; border: 1px solid #c9dde6; border-radius: 6px; background: #f3f8fa; text-decoration: none; color: var(--color-text); transition: all 0.15s ease; }
+.home-tk:hover { border-color: #8db8c9; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(20, 33, 53, 0.08); }
+.home-tk-logo { width: 150px; height: 150px; flex-shrink: 0; }
+.home-tk-eyebrow { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: #5d8597; font-weight: 600; margin: 0 0 0.3rem; }
+.home-tk h2 { font-family: var(--font-serif); color: #142135; font-size: 1.9rem; margin: 0 0 0.2rem; border: 0; padding: 0; }
+.home-tk-tagline { color: #c98a3e; font-style: italic; margin: 0 0 0.8rem; }
+.home-tk-text > p:not([class]) { font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.9rem; }
+.home-tk-cta { font-size: 0.9rem; font-weight: 600; color: #142135; }
+@media (max-width: 700px) { .home-tk { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.5rem; } .home-tk-logo { width: 100px; height: 100px; } }

@@ -17,11 +17,11 @@
 
 - title: Science communication
   children:
-    - title: Talks (FR)
-      url: /mediation-scientifique/
-      section: true
     - title: Terra Klima (FR)
       url: /terra-klima/
+      section: true
+    - title: Talks (FR)
+      url: /mediation-scientifique/
       section: true
 
 - title: Teaching

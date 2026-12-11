@@ -18,11 +18,11 @@
 
 - title: Médiation scientifique
   children:
+    - title: Terra Klima
+      url: /terra-klima/
+      section: true
     - title: Conférences
       url: /mediation-scientifique/
-      section: true
-    - title: Terra Klima (2019-21)
-      url: /terra-klima/
       section: true
 
 - title: Enseignement
