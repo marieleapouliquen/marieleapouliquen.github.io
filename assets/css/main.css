@@ -1983,8 +1983,8 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 
 /* Accueil : menu transparent posé sur la photo */
 .header-overlay .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; background: transparent; border-bottom: 0; }
-.header-overlay .etc-hero { height: 100vh; max-height: none; }
-@media (max-width: 800px) { .header-overlay .etc-hero { height: 80vh; } }
+/* pleine hauteur à toutes les largeurs ; svh tient compte de la barre d'adresse des téléphones */
+.header-overlay .etc-hero { height: 100vh; height: 100svh; max-height: none; }
 .header-overlay .etc-hero::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 170px; background: linear-gradient(180deg, rgba(20, 25, 45, 0.45) 0%, rgba(20, 25, 45, 0) 100%); pointer-events: none; }
 .header-overlay .site-brand, .header-overlay .site-nav > a, .header-overlay .nav-group-label { color: #fff; }
 .header-overlay .site-nav > a:hover, .header-overlay .nav-group-label:hover { color: #fff; background: rgba(255, 255, 255, 0.18); }
@@ -2038,3 +2038,6 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 .tk-project-head + h2, .tk-project-head ~ h2#preambule { margin-top: 1.8rem; }
 #syllabus { clear: both; }
 @media (max-width: 600px) { .tk-project-head .tk-project-logo { width: 110px; height: 110px; margin-left: 1rem; } }
+
+/* Petits écrans : le sous-menu « Recherche » s'ouvre vers la gauche pour ne pas dépasser du bord */
+@media (min-width: 341px) and (max-width: 420px) { .site-nav .nav-group:not(:last-of-type) .nav-dropdown { left: auto; right: 0; } }
