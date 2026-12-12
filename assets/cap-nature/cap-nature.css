@@ -733,8 +733,6 @@ html:has(.cn) { scroll-behavior: smooth; }
 /* En-tête de la page Cap Nature : titre, sous-titre, phrase d'introduction */
 .cn .cn-page-title { margin: 0; padding: 0; }
 .cn .cn-page-subtitle { margin: 0.35rem 0 1.6rem 0; font-size: 1.05rem; font-weight: 500; color: var(--green); }
-.cn .cn-page-lead { margin: 0; font-family: var(--font-serif); font-size: 1.4rem; line-height: 1.4; color: var(--teal-dark); max-width: none; }
-.cn .cn-page-lead strong { color: var(--color-text); }
 
 /* ---------- Même largeur de contenu que les autres pages du site (colonne centrée de 780 px) ---------- */
 .cn { --readw: 780px; --cn-left: max(2rem, calc((100% - var(--readw)) / 2)); }

@@ -44,7 +44,7 @@ title: "Projet doctoral"
       <div class="cn-page-content" style="padding-top: 0; padding-bottom: 0;">
         <h2 class="cn-section-title cn-section-title--tight">Les Ateliers Cap Nature</h2>
         <p class="cn-page-subtitle">(Re)découvrir la nature avec des capteurs participatifs</p>
-        <p class="cn-page-lead"><strong>Cap Nature</strong> est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure.</p>
+        <p>Cap Nature est un dispositif d'ateliers participatifs qui invite les jeunes à renouer avec la nature qui les entoure.</p>
       </div>
     </div>
   </section>
