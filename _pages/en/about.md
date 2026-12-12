@@ -42,39 +42,3 @@ body_class: page-accordion
   </div>
 
 </div>
-
-## Background
-
-<div class="job-list">
-
-<div class="job-entry">
-  <p class="job-period"><em>2024 — present</em></p>
-  <h4>PhD candidate in Earth and Environmental Sciences · University of Rennes (Géosciences Rennes)</h4>
-</div>
-
-<div class="job-entry">
-  <p class="job-period"><em>Oct. 2023</em></p>
-  <h4>Awarded the <a href="https://www.ametsoc.org/index.cfm/ams/education-careers/careers/ams-professional-certification-programs/certified-ams-teacher-program-cat/">American Meteorological Society's Certified AMS Teacher (CAT) designation</a></h4>
-</div>
-
-<div class="job-entry">
-  <p class="job-period"><em>2021 — 2024</em></p>
-  <h4>Environmental science teacher · School Year Abroad, Rennes</h4>
-</div>
-
-<div class="job-entry">
-  <p class="job-period"><em>2019 — 2021</em></p>
-  <h4>Founder of Terra Klima, science communication micro-enterprise<br>Classes on the physical processes of climate change in higher education</h4>
-</div>
-
-<div class="job-entry">
-  <p class="job-period"><em>2017 — 2020</em></p>
-  <h4>Diploma of the École Normale Supérieure, Paris (ENS-PSL) · MSc (M1 and M2) in Ocean, Atmosphere and Climate Sciences, track in Meteorology, Oceanography, Climate and Space Observation (SOAC MOCIS) · Minor in Environment (CERES-ENS)</h4>
-</div>
-
-<div class="job-entry">
-  <p class="job-period"><em>2014 — 2017</em></p>
-  <h4>General engineering degree, Institut Mines-Télécom Nord Europe</h4>
-</div>
-
-</div>
