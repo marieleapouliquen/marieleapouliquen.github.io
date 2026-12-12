@@ -12,9 +12,8 @@ description: My former educational website, rebuilt from archived copies
   <a href="/envirosya/" class="terra-card" target="_blank" rel="noopener">
     <div class="terra-card-image" style="background-image: url('{{ '/assets/img/archives/envirosya.jpg' | relative_url }}'); background-position: top left;"></div>
     <div class="terra-card-content">
-      <span class="terra-card-num">2021-2024 · envirosya.fr</span>
-      <h3>Enviro'SYA</h3>
-      <p>Class blog of the Enviro'Club at School Year Abroad France: student work, field trips, events and weather station.</p>
+      <h3>Enviro'SYA (2021–2024)</h3>
+      <p>Educational blog of School Year Abroad France devoted to the teaching of environmental science and the activities of the Enviro'Club: student work, field trips, group projects, teaching resources and environmental observations.</p>
     </div>
   </a>
 
