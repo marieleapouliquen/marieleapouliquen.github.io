@@ -1782,10 +1782,16 @@ body.page-accordion .cv-header h1 { margin: 0 0 0.5rem 0; }
 
 
 /* ---------- Archives : trois cartes ---------- */
-.archive-cards { grid-template-columns: repeat(3, 1fr); }
-.archive-cards .terra-card p { font-size: 0.93rem; line-height: 1.5; }
-@media (max-width: 900px) { .archive-cards { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 600px) { .archive-cards { grid-template-columns: 1fr; } }
+.archive-cards { grid-template-columns: 1fr; }
+.archive-cards .terra-card { display: grid; grid-template-columns: 46% 1fr; align-items: stretch; }
+.archive-cards .terra-card-image { height: auto; min-height: 226px; aspect-ratio: auto; }
+.archive-cards .terra-card-content { padding: 26px 30px; align-self: center; }
+.archive-cards .terra-card h3 { font-size: 1.5rem; }
+.archive-cards .terra-card p { font-size: 1rem; line-height: 1.6; }
+@media (max-width: 700px) {
+  .archive-cards .terra-card { grid-template-columns: 1fr; }
+  .archive-cards .terra-card-image { min-height: 200px; }
+}
 
 /* ---------- Accueil : quatre cartes en 2 × 2 ---------- */
 .home-cards--4 { grid-template-columns: repeat(2, 1fr); }
