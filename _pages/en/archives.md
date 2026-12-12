@@ -4,12 +4,8 @@ ref: archives
 layout: default
 permalink: /en/archives/
 title: Archives
-description: My former educational websites, rebuilt from archived copies
+description: My former educational website, rebuilt from archived copies
 ---
-
-Between 2021 and 2024, I ran several educational websites linked to my teaching at School Year Abroad in Rennes and to my science communication projects. These websites are no longer online at their original addresses. They have been rebuilt here from archived copies, and some images and sounds could not be recovered. Both sites are in French.
-
-<p class="archive-project">The climate science communication project <a href="{{ '/terra-klima/' | relative_url }}"><strong>Terra Klima</strong></a> (2019-2021), with its course slides and interactive tools, has its own page (in French).</p>
 
 <div class="terra-cards archive-cards">
 
@@ -19,15 +15,6 @@ Between 2021 and 2024, I ran several educational websites linked to my teaching 
       <span class="terra-card-num">2021-2024 · envirosya.fr</span>
       <h3>Enviro'SYA</h3>
       <p>Class blog of the Enviro'Club at School Year Abroad France: student work, field trips, events and weather station.</p>
-    </div>
-  </a>
-
-  <a href="/geosons/" class="terra-card">
-    <div class="terra-card-image" style="background-image: url('{{ '/assets/img/archives/geosons.jpg' | relative_url }}'); background-position: top left;"></div>
-    <div class="terra-card-content">
-      <span class="terra-card-num">2021-2024 · geosons.fr</span>
-      <h3>Géosons</h3>
-      <p>Educational blog on soundscapes: acoustic ecology, geopoetics and nature education.</p>
     </div>
   </a>
 

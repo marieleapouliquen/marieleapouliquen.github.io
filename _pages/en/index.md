@@ -34,7 +34,7 @@ description: Marie-Léa Pouliquen
 
   <a href="{{ '/en/archives/' | relative_url }}" class="home-card">
     <h3>Archives</h3>
-    <p>My former educational websites: Enviro'SYA and Géosons (2021-2024).</p>
+    <p>My former educational website: Enviro'SYA (2021-2024).</p>
     <span class="home-card-meta">→ Browse the archives</span>
   </a>
 
