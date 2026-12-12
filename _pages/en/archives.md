@@ -9,7 +9,7 @@ description: My former educational website, rebuilt from archived copies
 
 <div class="terra-cards archive-cards">
 
-  <a href="/envirosya/" class="terra-card">
+  <a href="/envirosya/" class="terra-card" target="_blank" rel="noopener">
     <div class="terra-card-image" style="background-image: url('{{ '/assets/img/archives/envirosya.jpg' | relative_url }}'); background-position: top left;"></div>
     <div class="terra-card-content">
       <span class="terra-card-num">2021-2024 · envirosya.fr</span>
