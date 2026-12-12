@@ -20,7 +20,7 @@ body_class: page-accordion
 
     <p>I then taught Environmental Science at School Year Abroad France, in Rennes. There I designed and taught a course combining geosciences, climatology and ecology, based on inquiry, group projects and field observation. I also supervised research projects carried out by the students and coordinated the school’s science club.</p>
 
-    <p id="research">I am now working on a PhD in Earth and Environmental Sciences at the University of Rennes, within Géosciences Rennes. My research focuses on experiences of nature mediated by portable, low-cost environmental observation technologies, such as bioacoustic parabolic microphones and thermal cameras. I am particularly interested in how these tools can renew the ways we observe and explore the environment, and (re)awaken curiosity about nature.</p>
+    <p id="research">I am now working on a PhD in Earth and Environmental Sciences at the University of Rennes, within Géosciences Rennes. My research focuses on how instrumented observation of the local environment can (re)awaken young city dwellers’ curiosity and sense of wonder about nature.</p>
 
   </div>
 
