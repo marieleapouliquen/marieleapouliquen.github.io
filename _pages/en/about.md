@@ -14,7 +14,7 @@ body_class: page-accordion
 
   <div class="about-narrative">
 
-    <p>My background lies at the crossroads of environmental science, geosciences and education. Trained as an engineer, I gradually specialised in the study of Earth systems and environmental change, before turning more specifically to the ways in which we observe, understand and relate to the environments around us. After an engineering degree and then a master’s degree in geophysics, I first developed a passion for how the climate system works, and for the study of the atmosphere, the ocean and their interactions.</p>
+    <p>My background lies at the crossroads of environmental science, geosciences and education. Trained as an engineer, I gradually specialised in the study of Earth systems and environmental change, before turning more specifically to the ways in which we observe, understand and relate to the environments around us. After a double degree in engineering (Institut Mines-Télécom Nord-Europe) and geophysics (École Normale Supérieure PSL), I first developed a passion for how the climate system works, and for the study of the atmosphere, the ocean and their interactions.</p>
 
     <p>In 2019, I founded Terra Klima, a science communication activity devoted to climate science. This experience led me to develop ways of sharing scientific knowledge with non-specialist audiences, particularly in higher education.</p>
 
