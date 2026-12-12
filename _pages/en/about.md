@@ -14,11 +14,9 @@ body_class: page-accordion
 
   <div class="about-narrative">
 
-    <p>My background lies at the crossroads of environmental science, geosciences and education. After a double degree in engineering (Institut Mines-Télécom Nord-Europe) and geophysics (École Normale Supérieure PSL), I first developed a passion for how the climate system works, and for the study of the atmosphere, the ocean and their interactions. I then turned more specifically to the ways in which we observe, understand and relate to the environments around us.</p>
+    <p>My background lies at the crossroads of environmental science, climate science and education. After a double degree in engineering (Institut Mines-Télécom Nord-Europe) and geophysics (École Normale Supérieure PSL), I first developed a passion for how the climate system works, and for the study of the atmosphere, the ocean and their interactions. Then, in 2019, I founded Terra Klima, a science communication activity devoted to climate science. This experience led me to develop ways of sharing scientific knowledge with non-specialist audiences, particularly in higher education.</p>
 
-    <p>In 2019, I founded Terra Klima, a science communication activity devoted to climate science. This experience led me to develop ways of sharing scientific knowledge with non-specialist audiences, particularly in higher education.</p>
-
-    <p>I then taught Environmental Science at School Year Abroad France, in Rennes. There I designed and taught a course combining geosciences, climatology and ecology, based on inquiry, group projects and field observation. I also supervised research projects carried out by the students and coordinated the school’s science club.</p>
+    <p>I then taught environmental science at a French-American secondary school. There I designed and taught a course combining geosciences, climatology and ecology, based on active and collaborative learning. I also supervised research projects carried out by the students and coordinated the school’s science club.</p>
 
     <p id="research">I am now working on a PhD in Earth and Environmental Sciences at the University of Rennes, within Géosciences Rennes. My research focuses on how instrumented observation of the local environment can (re)awaken young city dwellers’ curiosity and sense of wonder about nature.</p>
 
